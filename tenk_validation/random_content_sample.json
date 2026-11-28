@@ -1,0 +1,642 @@
+[
+  {
+    "key": "t2019_1",
+    "group": "tuning",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001363829_2019-12-31_ESGR_Enstar Group LTD_10-K_2020-02-27.html",
+    "header_offset": 836772250,
+    "eligible_members": 6684,
+    "sha256": "559d5e1315ca25199d3f5e591da6550d710783d2e76547ccd976f53869126ceb"
+  },
+  {
+    "key": "t2019_2",
+    "group": "tuning",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001356104_2019-12-31_MLNX_Mellanox Technologies, Ltd._10-K_2020-02-20.html",
+    "header_offset": 828783360,
+    "eligible_members": 6684,
+    "sha256": "7ccbe49bfb393ad9c67322654d902c354aacdce47ac053d9ae606db58ea1ff9d"
+  },
+  {
+    "key": "t2019_3",
+    "group": "tuning",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001173420_2019-11-30_NG_NOVAGOLD RESOURCES INC_10-K_2020-01-22.html",
+    "header_offset": 708231974,
+    "eligible_members": 6684,
+    "sha256": "13bc684ad6e51a9f0fb443d2199d4fef3be1922943a326623be4e679a11ce276"
+  },
+  {
+    "key": "t2020_1",
+    "group": "tuning",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0001710495_2020-01-31_PNXP_MINARO CORP_10-K_2020-06-05.html",
+    "header_offset": 1391279468,
+    "eligible_members": 6901,
+    "sha256": "57ad6689eb0e520edcfccb968daeb1bbe17d711388f80d76d15242571ae4976e"
+  },
+  {
+    "key": "t2020_2",
+    "group": "tuning",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0000764478_2020-02-01_BBY_BEST BUY CO INC_10-K_2020-03-23.html",
+    "header_offset": 315246661,
+    "eligible_members": 6901,
+    "sha256": "7e2e117579788be0ce2cac2d7cdfceb68f4b879509b3cf72ef9b44904e1e5bc1"
+  },
+  {
+    "key": "t2020_3",
+    "group": "tuning",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0001700849_2020-11-30_VADP_VADO CORP._10-K_2021-02-03.html",
+    "header_offset": 1374593653,
+    "eligible_members": 6901,
+    "sha256": "876508d14af972ae38be2d74352724b1f3d85e8bd5ef52a62dfc28b3530e7a10"
+  },
+  {
+    "key": "t2021_1",
+    "group": "tuning",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001841925_2021-12-31_INDI_indie Semiconductor, Inc._10-K_2022-04-11.html",
+    "header_offset": 1688139455,
+    "eligible_members": 7631,
+    "sha256": "0111aa62b0dba08bc00b30c2b9db327d72fe86d973f4d67b324a2175eb7a9db1"
+  },
+  {
+    "key": "t2021_2",
+    "group": "tuning",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001863428_2021-12-31_SCMA_Seaport Calibre Materials Acquisition Corp._10-K_2022-03-31.html",
+    "header_offset": 1748054237,
+    "eligible_members": 7631,
+    "sha256": "a9aef5f92fa8ee05f22a97519743f2a891a1da2a81ff18bf192b0a3ce6c26772"
+  },
+  {
+    "key": "t2021_3",
+    "group": "tuning",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0000045876_2021-12-31_HSC_HARSCO CORP_10-K_2022-02-24.html",
+    "header_offset": 87421667,
+    "eligible_members": 7631,
+    "sha256": "b3567af7aad35a254bfce09fb87f4880e1e1aecee8b3321890e1cc820aa67b07"
+  },
+  {
+    "key": "t2022_1",
+    "group": "tuning",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001061027_2022-12-31_VIRX_Viracta Therapeutics, Inc._10-K_2023-03-14.html",
+    "header_offset": 631919243,
+    "eligible_members": 7366,
+    "sha256": "7b8db978760f5b8c0088546081d468df99f9aa7f89a9221ffe2757ad79a7ede2"
+  },
+  {
+    "key": "t2022_2",
+    "group": "tuning",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001793667_2022-12-31_None_Ally Auto Receivables Trust 2019-4_10-K_2023-03-24.html",
+    "header_offset": 1521543673,
+    "eligible_members": 7366,
+    "sha256": "995fa734f1df4f846a97da19ca497b974915db2e8a5864ccb3e598608000dbc6"
+  },
+  {
+    "key": "t2022_3",
+    "group": "tuning",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001481582_2022-12-31_RYI_Ryerson Holding Corp_10-K_2023-02-22.html",
+    "header_offset": 1040957433,
+    "eligible_members": 7366,
+    "sha256": "b89ae43a2e6d657a4b203120e4380b2e3989366853f8724920541092a10f34e4"
+  },
+  {
+    "key": "t2023_1",
+    "group": "tuning",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001866368_2023-12-31_CWAN_Clearwater Analytics Holdings, Inc._10-K_2024-02-29.html",
+    "header_offset": 1355624977,
+    "eligible_members": 6831,
+    "sha256": "78a3590b4653c0a7242e1ad45da876f90306e8aa4151a329974336cce2038844"
+  },
+  {
+    "key": "t2023_2",
+    "group": "tuning",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001326706_2023-12-31_NAOV_NanoVibronix, Inc._10-K_2024-04-08.html",
+    "header_offset": 647252932,
+    "eligible_members": 6831,
+    "sha256": "d2788d8948776a38a32a7e6c72f2797aa223f5d6f147798708936c009a13f8a7"
+  },
+  {
+    "key": "t2023_3",
+    "group": "tuning",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001847360_2023-12-31_BCOW_1895 Bancorp of Wisconsin, Inc. MD_10-K_2024-03-29.html",
+    "header_offset": 1314448701,
+    "eligible_members": 6831,
+    "sha256": "c20b7e8dc712c62d0c3caf96c47a7a0a319963b804798d156ad1cc28e5630850"
+  },
+  {
+    "key": "t2024_1",
+    "group": "tuning",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0000923601_2024-12-31_RIME_Algorhythm Holdings, Inc._10-K_2025-04-15.html",
+    "header_offset": 367996396,
+    "eligible_members": 6575,
+    "sha256": "d6c6562dc2003680ac8a8a971f273590ff0fb2a7f1c03a47d98a0516c66db213"
+  },
+  {
+    "key": "t2024_2",
+    "group": "tuning",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001885855_2024-12-31_None_Benchmark 2021-B30 Mortgage Trust_10-K_2025-03-13.html",
+    "header_offset": 1315503033,
+    "eligible_members": 6575,
+    "sha256": "cd89de17fd643c656029afd29e87436f65462f6ea059980babaa7f55bbea5c3e"
+  },
+  {
+    "key": "t2024_3",
+    "group": "tuning",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001402328_2024-12-31_SBFM_Sunshine Biopharma Inc._10-K_2025-04-01.html",
+    "header_offset": 693128369,
+    "eligible_members": 6575,
+    "sha256": "f2c515fdb8b0d68c4a557e25bc317da6e9c8cc30296ec94725b2b713166268f2"
+  },
+  {
+    "key": "t2025_1",
+    "group": "tuning",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001441236_2025-12-31_CLW_Clearwater Paper Corp_10-K_2026-02-18.html",
+    "header_offset": 701476414,
+    "eligible_members": 6515,
+    "sha256": "a5ea3190bd6c24cd43138f4c3bad1a87d8392496d86f1d5565fd9938e5dc1488"
+  },
+  {
+    "key": "t2025_2",
+    "group": "tuning",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001895567_2025-12-31_None_BANK 2021-BNK38_10-K_2026-03-23.html",
+    "header_offset": 1265130140,
+    "eligible_members": 6515,
+    "sha256": "37f5ea8d7ab7f3e464d10582109d553fa373f4a9341b7d9a0e5fcab3ff5dce78"
+  },
+  {
+    "key": "t2025_3",
+    "group": "tuning",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001532619_2025-12-31_PW_Power REIT_10-K_2026-03-31.html",
+    "header_offset": 788623078,
+    "eligible_members": 6515,
+    "sha256": "8a44f4cb94f32f48f7abbed1e8127b510aa6d028ffe3d7641206a30f2d1b618f"
+  },
+  {
+    "key": "t2026_1",
+    "group": "tuning",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0000110621_2026-05-31_RPM_RPM INTERNATIONAL INCDE_10-K_2026-07-22.html",
+    "header_offset": 21383464,
+    "eligible_members": 805,
+    "sha256": "903eafdc2b53410c7061841a38319e5525986780132cb8603d5f01a421bdc3b9"
+  },
+  {
+    "key": "t2026_2",
+    "group": "tuning",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0002003263_2026-02-28_None_CarMax Auto Owner Trust 2024-1_10-K_2026-05-27.html",
+    "header_offset": 143787163,
+    "eligible_members": 805,
+    "sha256": "0fc9a03ea13aacea97e063d994875739eaf6a2ab8a88e269c0f1896689545bae"
+  },
+  {
+    "key": "t2026_3",
+    "group": "tuning",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0001697884_2026-01-31_None_VITASPRING BIOMEDICAL CO. LTD._10-K_2026-06-17.html",
+    "header_offset": 115563396,
+    "eligible_members": 805,
+    "sha256": "12e595e74235947f4e9f899c9f91917de2d5f1bc87215ec87c69c3a5b128e2cc"
+  },
+  {
+    "key": "h2019_1",
+    "group": "holdout",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001777393_2019-12-31_SBE_Switchback Energy Acquisition Corp_10-K_2020-03-30.html",
+    "header_offset": 1374198189,
+    "eligible_members": 6681,
+    "sha256": "dc685eef5dd376d77d42a09775e0ea645b2a3765e83566ddecfab9e0635e2214"
+  },
+  {
+    "key": "h2019_2",
+    "group": "holdout",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001017491_2019-12-31_SEEL_SEELOS THERAPEUTICS, INC._10-K_2020-03-17.html",
+    "header_offset": 517300962,
+    "eligible_members": 6681,
+    "sha256": "08643c6e51d1359f39aeda6ca1d22d6d85f308521fa7b7cb9fe960d2ded564e0"
+  },
+  {
+    "key": "h2020_1",
+    "group": "holdout",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0000744218_2020-12-31_CLDX_Celldex Therapeutics, Inc._10-K_2021-03-29.html",
+    "header_offset": 299991543,
+    "eligible_members": 6898,
+    "sha256": "5a8d0bc7216aabb5d633ef1a613a14b02becde2f7791eeae79e520d69b014e50"
+  },
+  {
+    "key": "h2020_2",
+    "group": "holdout",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0000010456_2020-12-31_BAX_BAXTER INTERNATIONAL INC_10-K_2021-02-11.html",
+    "header_offset": 27892133,
+    "eligible_members": 6898,
+    "sha256": "44493a39125b7eb4288a315f68bab16959d889c820e316ad3cdf0891e9ddd543"
+  },
+  {
+    "key": "h2021_1",
+    "group": "holdout",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0000921183_2021-12-31_HMNF_HMN FINANCIAL INC_10-K_2022-03-04.html",
+    "header_offset": 496109722,
+    "eligible_members": 7628,
+    "sha256": "3cfb4934621b24bf0a76142ed0d8d15323e5ca31835ffb49fa37f3538b78dd37"
+  },
+  {
+    "key": "h2021_2",
+    "group": "holdout",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001487931_2021-12-31_FSSN_FISION Corp_10-K_2023-01-03.html",
+    "header_offset": 1057111969,
+    "eligible_members": 7628,
+    "sha256": "ad1b03b64792b676e2a2ef8f1d563210be02f226d98baebb46e6782bb453f0aa"
+  },
+  {
+    "key": "h2022_1",
+    "group": "holdout",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001003815_2022-12-31_None_BCTC IV ASSIGNOR CORP_10-K_2023-03-22.html",
+    "header_offset": 542515794,
+    "eligible_members": 7363,
+    "sha256": "22e43510636d510e2ce49d72d804f6fe89ce9737ed03bd4ec747186888c187b3"
+  },
+  {
+    "key": "h2022_2",
+    "group": "holdout",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001326706_2022-12-31_NAOV_NanoVibronix, Inc._10-K_2023-04-17.html",
+    "header_offset": 847633455,
+    "eligible_members": 7363,
+    "sha256": "e40f31b1f3f4fa8e8fee856518c936842f4ccdd5e05038912a6fc648ce182091"
+  },
+  {
+    "key": "h2023_1",
+    "group": "holdout",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001850502_2023-12-31_NFYS_Enphys Acquisition Corp._10-K_2024-04-16.html",
+    "header_offset": 1323813952,
+    "eligible_members": 6828,
+    "sha256": "52d95dbe99c1a71b89be8f153b21b346af9e8d60af77d128441072786c851720"
+  },
+  {
+    "key": "h2023_2",
+    "group": "holdout",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001735948_2023-12-31_GBNHF_Greenbrook TMS Inc._10-K_2024-04-26.html",
+    "header_offset": 1121435723,
+    "eligible_members": 6828,
+    "sha256": "52cf156822fc55eeee12fc35cbc0b07873e5868b4bf638a96ecffbbca8a91254"
+  },
+  {
+    "key": "h2024_1",
+    "group": "holdout",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0000881453_2024-12-31_None_FORTITUDE LIFE INSURANCE & ANNUITY CO_10-K_2025-03-27.html",
+    "header_offset": 305799384,
+    "eligible_members": 6572,
+    "sha256": "5e7ba0bb6eff8a4534d0fbb7779b0afd8a303b5d3023d4fe42e07de3f31603ff"
+  },
+  {
+    "key": "h2024_2",
+    "group": "holdout",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001494582_2024-12-31_BOC_BOSTON OMAHA Corp_10-K_2025-03-28.html",
+    "header_offset": 781339620,
+    "eligible_members": 6572,
+    "sha256": "4666de62cd9b1d23226f6953e294818998ebb01055de4be5741a1ede4ce20845"
+  },
+  {
+    "key": "h2025_1",
+    "group": "holdout",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0002033362_2025-12-31_None_Audax Private Credit Fund, LLC_10-K_2026-03-24.html",
+    "header_offset": 1397516074,
+    "eligible_members": 6512,
+    "sha256": "09059011017bbd5940198e9cb206f4e49278cbafef9a0281ca3e146b9ec63e91"
+  },
+  {
+    "key": "h2025_2",
+    "group": "holdout",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0000845877_2025-12-31_AGM_FEDERAL AGRICULTURAL MORTGAGE CORP_10-K_2026-02-19.html",
+    "header_offset": 267428669,
+    "eligible_members": 6512,
+    "sha256": "7f10c88404b54499256b9215de6bb76790993444526b9a3ee1425d9bac0ad014"
+  },
+  {
+    "key": "h2026_1",
+    "group": "holdout",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0001070524_2026-06-30_GCBC_GREENE COUNTY BANCORP INC_10-K_2026-09-09.html",
+    "header_offset": 64138246,
+    "eligible_members": 802,
+    "sha256": "56381c959d81d97cbd349574aadd0ca26e1580408f7a01599a93659cf39776a2"
+  },
+  {
+    "key": "h2026_2",
+    "group": "holdout",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0001603793_2026-02-28_NRIS_Norris Industries, Inc._10-K_2026-05-29.html",
+    "header_offset": 104066342,
+    "eligible_members": 802,
+    "sha256": "989c84a060c628ef61ac70f608759bb3a53b596c25dfcbacc34bbe4e013f41d0"
+  },
+  {
+    "key": "f2019_1",
+    "group": "confirmation",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001560241_2019-12-31_GTHX_G1 Therapeutics, Inc._10-K_2020-02-26.html",
+    "header_offset": 1084837454,
+    "eligible_members": 6679,
+    "sha256": "4e5c57ec6424427c27ea5c01044c9502ee77bab281e62b5946250e03882461c3"
+  },
+  {
+    "key": "f2019_2",
+    "group": "confirmation",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0000060977_2019-12-31_LDL_LYDALL INC DE_10-K_2020-02-26.html",
+    "header_offset": 106413511,
+    "eligible_members": 6679,
+    "sha256": "68f8c87e3c219392ff6f30f064077b9497907e82f96c04cb19e3c8893b259bf3"
+  },
+  {
+    "key": "f2020_1",
+    "group": "confirmation",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0000039020_2020-04-30_FEIM_FREQUENCY ELECTRONICS INC_10-K_2020-07-29.html",
+    "header_offset": 83462552,
+    "eligible_members": 6896,
+    "sha256": "9db3d49abd6d87201a180efadd662b6eae1e8654244383f340377c76a2d183ea"
+  },
+  {
+    "key": "f2020_2",
+    "group": "confirmation",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0001089143_2020-06-30_CLCT_COLLECTORS UNIVERSE INC_10-K_2020-08-26.html",
+    "header_offset": 672846458,
+    "eligible_members": 6896,
+    "sha256": "9728a3c92a02f5c5d21e5c06c9ca56a5171861d2e639fc8edccdf822d0eaa007"
+  },
+  {
+    "key": "f2021_1",
+    "group": "confirmation",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001490054_2021-04-30_VBHI_VERDE BIO HOLDINGS, INC._10-K_2021-09-15.html",
+    "header_offset": 1059468889,
+    "eligible_members": 7626,
+    "sha256": "263800f92cb82e4c1bd31e4578c5663523b7844f9dadf8142f304fb168d20d1f"
+  },
+  {
+    "key": "f2021_2",
+    "group": "confirmation",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001437750_2021-06-30_TRXA_Trex Acquisition Corp._10-K_2021-10-06.html",
+    "header_offset": 998564388,
+    "eligible_members": 7626,
+    "sha256": "35042b43fe978be7e94a86807fda1880a7bd582087fed6f848aa20f9a191bcac"
+  },
+  {
+    "key": "f2022_1",
+    "group": "confirmation",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001857951_2022-09-30_WEBR_Weber Inc._10-K_2022-12-14.html",
+    "header_offset": 1707776009,
+    "eligible_members": 7361,
+    "sha256": "ef048d8f4d952e098e173d3083c6882236a1add36bb5322cfc591cd8989235d1"
+  },
+  {
+    "key": "f2022_2",
+    "group": "confirmation",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001759631_2022-12-31_HYLN_Hyliion Holdings Corp._10-K_2023-02-28.html",
+    "header_offset": 1472753057,
+    "eligible_members": 7361,
+    "sha256": "d1dec36d696a64627321da4e1b316160af88c1754e4cb61f1dad3dc4055c1827"
+  },
+  {
+    "key": "f2023_1",
+    "group": "confirmation",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001883085_2023-12-31_PGY_Pagaya Technologies Ltd._10-K_2024-04-25.html",
+    "header_offset": 1376628802,
+    "eligible_members": 6826,
+    "sha256": "fa98e43619945d7c6ba8ca9732482c2539aa5d24cf6ad82da57cba421b86da60"
+  },
+  {
+    "key": "f2023_2",
+    "group": "confirmation",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001014052_2023-07-31_DTGI_Digerati Technologies, Inc._10-K_2023-11-24.html",
+    "header_offset": 423405136,
+    "eligible_members": 6826,
+    "sha256": "0660df36b91b027f106d79275a40986a352018047d4bd4fc9ceb58b347b7991d"
+  },
+  {
+    "key": "f2024_1",
+    "group": "confirmation",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001757925_2024-12-31_None_CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6_10-K_2025-03-31.html",
+    "header_offset": 1101844176,
+    "eligible_members": 6570,
+    "sha256": "7d31a665a5551ab65a14ee99b2d705709fbf4ad1fb55023aaa5c591dbd514e94"
+  },
+  {
+    "key": "f2024_2",
+    "group": "confirmation",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001683489_2024-12-31_None_Wells Fargo Commercial Mortgage Trust 2016-NXS6_10-K_2025-03-11.html",
+    "header_offset": 1015896270,
+    "eligible_members": 6570,
+    "sha256": "9c1d695dc8194e72888b5d37009f239c1e64a86f97efc4c6e6ccdf80059782f1"
+  },
+  {
+    "key": "f2025_1",
+    "group": "confirmation",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001631282_2025-06-30_DTSS_DATASEA INC._10-K_2025-09-26.html",
+    "header_offset": 896992543,
+    "eligible_members": 6510,
+    "sha256": "7a4eaee9dbf2d4003fd0a559d86d16f95493ac8a958859a98c668c46051c8afd"
+  },
+  {
+    "key": "f2025_2",
+    "group": "confirmation",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001871181_2025-12-31_FOFA_FAMILY OFFICE OF AMERICA, INC._10-K_2026-04-16.html",
+    "header_offset": 1239116492,
+    "eligible_members": 6510,
+    "sha256": "eeb2c7f0ae02469614e46b09dc03ba6b3c98441d6495726f257f653264a50788"
+  },
+  {
+    "key": "f2026_1",
+    "group": "confirmation",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0000826253_2026-02-28_AUSI_AURA SYSTEMS INC_10-K_2026-09-10.html",
+    "header_offset": 36551701,
+    "eligible_members": 800,
+    "sha256": "857b3f1db56034549dcf829d23a57b5921a056affde40aa688324e643c7c58f0"
+  },
+  {
+    "key": "f2026_2",
+    "group": "confirmation",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0001638826_2026-01-31_TTAN_ServiceTitan, Inc._10-K_2026-03-25.html",
+    "header_offset": 109809596,
+    "eligible_members": 800,
+    "sha256": "db9ea46405a6adcba3395108ee0657ae64567945541eae29793e45c0c3787d4f"
+  },
+  {
+    "key": "n2019_1",
+    "group": "fresh",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001640384_2019-12-31_LMFA_LM FUNDING AMERICA, INC._10-K_2020-04-14.html",
+    "header_offset": 1214825223,
+    "eligible_members": 6677,
+    "sha256": "db8e9cbd5daa01ed54a9a6d1be8b8de0727888165c2c68a142970aede0ba5058"
+  },
+  {
+    "key": "n2020_1",
+    "group": "fresh",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0000025743_2020-12-31_TXMD_TherapeuticsMD, Inc._10-K_2021-03-04.html",
+    "header_offset": 57214882,
+    "eligible_members": 6894,
+    "sha256": "31c037ea7c08e04497b6defca7a8b57acd980efb1f63441a9d76609fd2b6bf43"
+  },
+  {
+    "key": "n2021_1",
+    "group": "fresh",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001287032_2021-06-30_PBB_PROSPECT CAPITAL CORP_10-K_2021-08-25.html",
+    "header_offset": 813233654,
+    "eligible_members": 7624,
+    "sha256": "c9c0f3d930b762ba99ece02a23e193693e2f73668440ced9022fa4868734afcb"
+  },
+  {
+    "key": "n2022_1",
+    "group": "fresh",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0000882095_2022-12-31_GILD_GILEAD SCIENCES, INC._10-K_2023-02-22.html",
+    "header_offset": 420371873,
+    "eligible_members": 7359,
+    "sha256": "bce1283adfc034888e8f4ae45da8f19d25dc51dc8e83604e093bed7119e59401"
+  },
+  {
+    "key": "n2023_1",
+    "group": "fresh",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001825384_2023-12-31_None_Stone Point Credit Corp_10-K_2024-03-22.html",
+    "header_offset": 1257810686,
+    "eligible_members": 6824,
+    "sha256": "be402929ee8256cb4dfea7dd4ddb0e564acc6f7a01e941a27b1a5203a5745762"
+  },
+  {
+    "key": "n2024_1",
+    "group": "fresh",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001825079_2024-12-31_VLDX_Velo3D, Inc._10-K_2025-03-31.html",
+    "header_offset": 1203334111,
+    "eligible_members": 6568,
+    "sha256": "99e01940d2333fbcfa22dd1f2ca695ce5fa5b81cafab3a6e9764bf49fb3ea7f8"
+  },
+  {
+    "key": "n2025_1",
+    "group": "fresh",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001984086_2025-12-31_SEPN_Septerna, Inc._10-K_2026-03-09.html",
+    "header_offset": 1349145684,
+    "eligible_members": 6508,
+    "sha256": "338b7fcb21ee5f1387b3c51393e50298cbd11fca5d792dd0c6f9c350ea033da8"
+  },
+  {
+    "key": "n2026_1",
+    "group": "fresh",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0001006655_2026-06-30_EPM_EVOLUTION PETROLEUM CORP_10-K_2026-09-16.html",
+    "header_offset": 54745363,
+    "eligible_members": 798,
+    "sha256": "fd7aea8c5fc1fd902185f2dbf77fbb97e75d81d605ec30eb8c368d4bebce6e81"
+  }
+]

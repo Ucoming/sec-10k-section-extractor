@@ -1,0 +1,2522 @@
+{
+  "group": "tuning",
+  "counts": {
+    "exact": 107,
+    "correct_absent": 13
+  },
+  "errors": {},
+  "rows": [
+    {
+      "key": "t2019_1",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        10863,
+        121413
+      ],
+      "offsets": [
+        12035,
+        126489
+      ],
+      "outcome": "exact",
+      "reference_characters": 110549,
+      "extracted_characters": 110549,
+      "reference_sha256": "8cf44c5a3143807db8c73d41adb49ea3134bcd433b382993425901fbad5ef922",
+      "extracted_sha256": "8cf44c5a3143807db8c73d41adb49ea3134bcd433b382993425901fbad5ef922"
+    },
+    {
+      "key": "t2019_1",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        121413,
+        224174
+      ],
+      "offsets": [
+        126489,
+        230395
+      ],
+      "outcome": "exact",
+      "reference_characters": 102760,
+      "extracted_characters": 102760,
+      "reference_sha256": "bb58b54b9d752d7b86635bdbe3736c8b5108a62a796e1111ae9cebafb5c1c85f",
+      "extracted_sha256": "bb58b54b9d752d7b86635bdbe3736c8b5108a62a796e1111ae9cebafb5c1c85f"
+    },
+    {
+      "key": "t2019_1",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        224174,
+        224225
+      ],
+      "offsets": [
+        230395,
+        230450
+      ],
+      "outcome": "exact",
+      "reference_characters": 50,
+      "extracted_characters": 50,
+      "reference_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae",
+      "extracted_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae"
+    },
+    {
+      "key": "t2019_1",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2019_1",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        234847,
+        458535
+      ],
+      "offsets": [
+        245313,
+        514908
+      ],
+      "outcome": "exact",
+      "reference_characters": 223687,
+      "extracted_characters": 223687,
+      "reference_sha256": "73c4b8a51d5e32419089adff39fda54bb0c4fa3ef7a1d6c91aefa8b516738cd4",
+      "extracted_sha256": "73c4b8a51d5e32419089adff39fda54bb0c4fa3ef7a1d6c91aefa8b516738cd4"
+    },
+    {
+      "key": "t2019_2",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        8417,
+        67748
+      ],
+      "offsets": [
+        9388,
+        69934
+      ],
+      "outcome": "exact",
+      "reference_characters": 59330,
+      "extracted_characters": 59330,
+      "reference_sha256": "193787d3a1f7b603936f36765171e43449ad41dd0b9b79519f7a1892d8235ee0",
+      "extracted_sha256": "193787d3a1f7b603936f36765171e43449ad41dd0b9b79519f7a1892d8235ee0"
+    },
+    {
+      "key": "t2019_2",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        67748,
+        165636
+      ],
+      "offsets": [
+        69934,
+        169808
+      ],
+      "outcome": "exact",
+      "reference_characters": 97887,
+      "extracted_characters": 97887,
+      "reference_sha256": "cd44e43f6af39d021a13e9b64d65f22f6b2ac9832faf8d7022af778d9f91d34f",
+      "extracted_sha256": "cd44e43f6af39d021a13e9b64d65f22f6b2ac9832faf8d7022af778d9f91d34f"
+    },
+    {
+      "key": "t2019_2",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        165636,
+        165676
+      ],
+      "offsets": [
+        169808,
+        169852
+      ],
+      "outcome": "exact",
+      "reference_characters": 39,
+      "extracted_characters": 39,
+      "reference_sha256": "94fbe8847eb47f3cf6b865cc83a501858338285d8eb55efb4caa44b64534b86b",
+      "extracted_sha256": "94fbe8847eb47f3cf6b865cc83a501858338285d8eb55efb4caa44b64534b86b"
+    },
+    {
+      "key": "t2019_2",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2019_2",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        172835,
+        226830
+      ],
+      "offsets": [
+        178695,
+        236744
+      ],
+      "outcome": "exact",
+      "reference_characters": 53994,
+      "extracted_characters": 53994,
+      "reference_sha256": "57d8988f96eeb7637faa6331cbf4310b40b1211afe85fdf04fd838b7ff197a1d",
+      "extracted_sha256": "57d8988f96eeb7637faa6331cbf4310b40b1211afe85fdf04fd838b7ff197a1d"
+    },
+    {
+      "key": "t2019_3",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        36349,
+        50510
+      ],
+      "offsets": [
+        40818,
+        55794
+      ],
+      "outcome": "exact",
+      "reference_characters": 14160,
+      "extracted_characters": 14160,
+      "reference_sha256": "aa0098b66f5083b662a4c8cd14e4108fa7dbe5c603074e43041a9640b8afc591",
+      "extracted_sha256": "aa0098b66f5083b662a4c8cd14e4108fa7dbe5c603074e43041a9640b8afc591"
+    },
+    {
+      "key": "t2019_3",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        50510,
+        106794
+      ],
+      "offsets": [
+        55794,
+        114386
+      ],
+      "outcome": "exact",
+      "reference_characters": 56283,
+      "extracted_characters": 56283,
+      "reference_sha256": "0a68d9fd45fefee8f661894141aa82828a99e4f6afeb52239a4ea95d575e2c4c",
+      "extracted_sha256": "0a68d9fd45fefee8f661894141aa82828a99e4f6afeb52239a4ea95d575e2c4c"
+    },
+    {
+      "key": "t2019_3",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        106794,
+        106862
+      ],
+      "offsets": [
+        114386,
+        114505
+      ],
+      "outcome": "exact",
+      "reference_characters": 67,
+      "extracted_characters": 67,
+      "reference_sha256": "f98d4b84db28d89e6c98c6060ae6a22545ed55e86b12a8e23951e9b2312f7449",
+      "extracted_sha256": "f98d4b84db28d89e6c98c6060ae6a22545ed55e86b12a8e23951e9b2312f7449"
+    },
+    {
+      "key": "t2019_3",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2019_3",
+      "year": 2019,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        175325,
+        196728
+      ],
+      "offsets": [
+        189310,
+        213184
+      ],
+      "outcome": "exact",
+      "reference_characters": 21402,
+      "extracted_characters": 21402,
+      "reference_sha256": "7f3a05bfc63ca47dc63fe6c6adc61d997fafbaa5b995fdf8b852c72443caac57",
+      "extracted_sha256": "7f3a05bfc63ca47dc63fe6c6adc61d997fafbaa5b995fdf8b852c72443caac57"
+    },
+    {
+      "key": "t2020_1",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        3869,
+        17426
+      ],
+      "offsets": [
+        5110,
+        19498
+      ],
+      "outcome": "exact",
+      "reference_characters": 13556,
+      "extracted_characters": 13556,
+      "reference_sha256": "60e2c6ea7f0f5d50557b2feadcbe2ce981c02575838f20fd54d2caa6445335d2",
+      "extracted_sha256": "60e2c6ea7f0f5d50557b2feadcbe2ce981c02575838f20fd54d2caa6445335d2"
+    },
+    {
+      "key": "t2020_1",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        17426,
+        17495
+      ],
+      "offsets": [
+        19498,
+        19579
+      ],
+      "outcome": "exact",
+      "reference_characters": 68,
+      "extracted_characters": 68,
+      "reference_sha256": "a31cc8e5fedd3c71b0e045da3b68571d595d2ac93a634443f16710583cf1f7a1",
+      "extracted_sha256": "a31cc8e5fedd3c71b0e045da3b68571d595d2ac93a634443f16710583cf1f7a1"
+    },
+    {
+      "key": "t2020_1",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        17495,
+        17577
+      ],
+      "offsets": [
+        19579,
+        19676
+      ],
+      "outcome": "exact",
+      "reference_characters": 81,
+      "extracted_characters": 81,
+      "reference_sha256": "31479efe4a5effd456aaba31f5974723e12746b99a3a14962f77d0220f8928f4",
+      "extracted_sha256": "31479efe4a5effd456aaba31f5974723e12746b99a3a14962f77d0220f8928f4"
+    },
+    {
+      "key": "t2020_1",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2020_1",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        20737,
+        26248
+      ],
+      "offsets": [
+        23067,
+        28772
+      ],
+      "outcome": "exact",
+      "reference_characters": 5510,
+      "extracted_characters": 5510,
+      "reference_sha256": "ba6045027dfa19bd757a8621497a2eabed6f04979aaa075c074c207abb7088a4",
+      "extracted_sha256": "ba6045027dfa19bd757a8621497a2eabed6f04979aaa075c074c207abb7088a4"
+    },
+    {
+      "key": "t2020_2",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        6763,
+        21850
+      ],
+      "offsets": [
+        7508,
+        22865
+      ],
+      "outcome": "exact",
+      "reference_characters": 15086,
+      "extracted_characters": 15086,
+      "reference_sha256": "4c4bd76b90f3e7d4dc46be5f0eeedcd14cc3860b4f6a58745ee27568d3099ae7",
+      "extracted_sha256": "4c4bd76b90f3e7d4dc46be5f0eeedcd14cc3860b4f6a58745ee27568d3099ae7"
+    },
+    {
+      "key": "t2020_2",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        21850,
+        73057
+      ],
+      "offsets": [
+        22865,
+        74700
+      ],
+      "outcome": "exact",
+      "reference_characters": 51206,
+      "extracted_characters": 51206,
+      "reference_sha256": "92dfe03c9be1904a7c0a7e614b24271f17138062d103265588a8321e6e3cd268",
+      "extracted_sha256": "92dfe03c9be1904a7c0a7e614b24271f17138062d103265588a8321e6e3cd268"
+    },
+    {
+      "key": "t2020_2",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "toc_anchor",
+      "expected_range": [
+        73057,
+        73132
+      ],
+      "offsets": [
+        74700,
+        74807
+      ],
+      "outcome": "exact",
+      "reference_characters": 74,
+      "extracted_characters": 74,
+      "reference_sha256": "83c1fcd3806a198d31e5c54df46c3e9a5eecb4f0d6df067d5b74c2728a7b3037",
+      "extracted_sha256": "83c1fcd3806a198d31e5c54df46c3e9a5eecb4f0d6df067d5b74c2728a7b3037"
+    },
+    {
+      "key": "t2020_2",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2020_2",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        98356,
+        154371
+      ],
+      "offsets": [
+        112317,
+        178641
+      ],
+      "outcome": "exact",
+      "reference_characters": 56014,
+      "extracted_characters": 56014,
+      "reference_sha256": "9d13ac841878400d76333210975c5f7365ddfa10264378430120aded62bba980",
+      "extracted_sha256": "9d13ac841878400d76333210975c5f7365ddfa10264378430120aded62bba980"
+    },
+    {
+      "key": "t2020_3",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        5125,
+        11628
+      ],
+      "offsets": [
+        6723,
+        13359
+      ],
+      "outcome": "exact",
+      "reference_characters": 6502,
+      "extracted_characters": 6502,
+      "reference_sha256": "2a60952e4a072d84f95d9e41396c1e27b05c3a3c75e78d4e725fad3c05fff0ce",
+      "extracted_sha256": "2a60952e4a072d84f95d9e41396c1e27b05c3a3c75e78d4e725fad3c05fff0ce"
+    },
+    {
+      "key": "t2020_3",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        11628,
+        47433
+      ],
+      "offsets": [
+        13359,
+        50032
+      ],
+      "outcome": "exact",
+      "reference_characters": 35804,
+      "extracted_characters": 35804,
+      "reference_sha256": "e5db6d748d565ac732e4f2b886a7a165554d2e6b93bf51ac5521194f21ba33de",
+      "extracted_sha256": "e5db6d748d565ac732e4f2b886a7a165554d2e6b93bf51ac5521194f21ba33de"
+    },
+    {
+      "key": "t2020_3",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        47433,
+        47485
+      ],
+      "offsets": [
+        50032,
+        50096
+      ],
+      "outcome": "exact",
+      "reference_characters": 51,
+      "extracted_characters": 51,
+      "reference_sha256": "cfaa2ddd35e7d164e7e2eaa564b0b63f855b5670de798c928ff57b88d7706beb",
+      "extracted_sha256": "cfaa2ddd35e7d164e7e2eaa564b0b63f855b5670de798c928ff57b88d7706beb"
+    },
+    {
+      "key": "t2020_3",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2020_3",
+      "year": 2020,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        49703,
+        61230
+      ],
+      "offsets": [
+        53017,
+        64806
+      ],
+      "outcome": "exact",
+      "reference_characters": 11526,
+      "extracted_characters": 11526,
+      "reference_sha256": "a2638a21c20b5ada2ad4783afbcbfb6552ba8c64fb09732d53a0f4227b7f3428",
+      "extracted_sha256": "a2638a21c20b5ada2ad4783afbcbfb6552ba8c64fb09732d53a0f4227b7f3428"
+    },
+    {
+      "key": "t2021_1",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        8347,
+        45856
+      ],
+      "offsets": [
+        9151,
+        47324
+      ],
+      "outcome": "exact",
+      "reference_characters": 37508,
+      "extracted_characters": 37508,
+      "reference_sha256": "23416a8d23a53e0b1d0ab94c20bd20f83c3a8c9f2087756f3cfbf1d9322e2ec6",
+      "extracted_sha256": "23416a8d23a53e0b1d0ab94c20bd20f83c3a8c9f2087756f3cfbf1d9322e2ec6"
+    },
+    {
+      "key": "t2021_1",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        45856,
+        163453
+      ],
+      "offsets": [
+        47324,
+        165822
+      ],
+      "outcome": "exact",
+      "reference_characters": 117596,
+      "extracted_characters": 117596,
+      "reference_sha256": "0eed7f7d029dd3db37f49ca8d9ca71de61a73642b8589c4cfad1d9cefd01c22c",
+      "extracted_sha256": "0eed7f7d029dd3db37f49ca8d9ca71de61a73642b8589c4cfad1d9cefd01c22c"
+    },
+    {
+      "key": "t2021_1",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "toc_anchor",
+      "expected_range": [
+        163453,
+        163504
+      ],
+      "offsets": [
+        165822,
+        165877
+      ],
+      "outcome": "exact",
+      "reference_characters": 50,
+      "extracted_characters": 50,
+      "reference_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae",
+      "extracted_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae"
+    },
+    {
+      "key": "t2021_1",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2021_1",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        165956,
+        211270
+      ],
+      "offsets": [
+        168500,
+        215468
+      ],
+      "outcome": "exact",
+      "reference_characters": 45313,
+      "extracted_characters": 45313,
+      "reference_sha256": "197df9522eee13e2dfe59634a6eb672c3c859095fae7943d081a1767c4656892",
+      "extracted_sha256": "197df9522eee13e2dfe59634a6eb672c3c859095fae7943d081a1767c4656892"
+    },
+    {
+      "key": "t2021_2",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        12374,
+        134915
+      ],
+      "offsets": [
+        13196,
+        136472
+      ],
+      "outcome": "exact",
+      "reference_characters": 122540,
+      "extracted_characters": 122540,
+      "reference_sha256": "a1c1488d8ec7e3e55d03df88782595ce34ee8323ebca4d1c6be7f66a38c3ccd8",
+      "extracted_sha256": "a1c1488d8ec7e3e55d03df88782595ce34ee8323ebca4d1c6be7f66a38c3ccd8"
+    },
+    {
+      "key": "t2021_2",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        134915,
+        142155
+      ],
+      "offsets": [
+        136472,
+        143883
+      ],
+      "outcome": "exact",
+      "reference_characters": 7239,
+      "extracted_characters": 7239,
+      "reference_sha256": "d43be2d3ba25592e956a61841627d91a71fab4b0492a5f58c6cd5c4e7a2c5cd1",
+      "extracted_sha256": "d43be2d3ba25592e956a61841627d91a71fab4b0492a5f58c6cd5c4e7a2c5cd1"
+    },
+    {
+      "key": "t2021_2",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        142155,
+        142196
+      ],
+      "offsets": [
+        143883,
+        143935
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+      "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+    },
+    {
+      "key": "t2021_2",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2021_2",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        145650,
+        170895
+      ],
+      "offsets": [
+        147531,
+        173000
+      ],
+      "outcome": "exact",
+      "reference_characters": 25244,
+      "extracted_characters": 25244,
+      "reference_sha256": "cd954a0f2145c114cb27b4bcd07a0c1c4919a25aa0fb046bb0b9b3ee79ebccfd",
+      "extracted_sha256": "cd954a0f2145c114cb27b4bcd07a0c1c4919a25aa0fb046bb0b9b3ee79ebccfd"
+    },
+    {
+      "key": "t2021_3",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        7743,
+        45867
+      ],
+      "offsets": [
+        8816,
+        47543
+      ],
+      "outcome": "exact",
+      "reference_characters": 38123,
+      "extracted_characters": 38123,
+      "reference_sha256": "1b5dcfdbb5a23820417c376a1623103dfb062a1f931d84e565f08bbe71b72080",
+      "extracted_sha256": "1b5dcfdbb5a23820417c376a1623103dfb062a1f931d84e565f08bbe71b72080"
+    },
+    {
+      "key": "t2021_3",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        45867,
+        102302
+      ],
+      "offsets": [
+        47543,
+        104529
+      ],
+      "outcome": "exact",
+      "reference_characters": 56434,
+      "extracted_characters": 56434,
+      "reference_sha256": "de298a98ab94245e59d905ab35f013dd3ce60455a29f44ac569c446a0ea527c0",
+      "extracted_sha256": "de298a98ab94245e59d905ab35f013dd3ce60455a29f44ac569c446a0ea527c0"
+    },
+    {
+      "key": "t2021_3",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        102302,
+        102347
+      ],
+      "offsets": [
+        104529,
+        104595
+      ],
+      "outcome": "exact",
+      "reference_characters": 44,
+      "extracted_characters": 44,
+      "reference_sha256": "7ce50ae15a57e7a72abce8d293cb1b706835ce30921a80c1b9e8ad2af05f0997",
+      "extracted_sha256": "7ce50ae15a57e7a72abce8d293cb1b706835ce30921a80c1b9e8ad2af05f0997"
+    },
+    {
+      "key": "t2021_3",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2021_3",
+      "year": 2021,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        112112,
+        186743
+      ],
+      "offsets": [
+        115174,
+        193655
+      ],
+      "outcome": "exact",
+      "reference_characters": 74630,
+      "extracted_characters": 74630,
+      "reference_sha256": "f48b53352cd1a3e84e77585e5ce1d37c62663e5356c77d983cc58a66ad50b0f3",
+      "extracted_sha256": "f48b53352cd1a3e84e77585e5ce1d37c62663e5356c77d983cc58a66ad50b0f3"
+    },
+    {
+      "key": "t2022_1",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        13403,
+        134254
+      ],
+      "offsets": [
+        14591,
+        137070
+      ],
+      "outcome": "exact",
+      "reference_characters": 120850,
+      "extracted_characters": 120850,
+      "reference_sha256": "abdf3d82ef096102db355ecfca60b2a3da95867e6959f67c788b7fce925c4365",
+      "extracted_sha256": "abdf3d82ef096102db355ecfca60b2a3da95867e6959f67c788b7fce925c4365"
+    },
+    {
+      "key": "t2022_1",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        134254,
+        451825
+      ],
+      "offsets": [
+        137070,
+        456962
+      ],
+      "outcome": "exact",
+      "reference_characters": 317570,
+      "extracted_characters": 317570,
+      "reference_sha256": "9b874f5ff710eb292a52ea76aeaa060227ceacd73825530417d3985739286c68",
+      "extracted_sha256": "9b874f5ff710eb292a52ea76aeaa060227ceacd73825530417d3985739286c68"
+    },
+    {
+      "key": "t2022_1",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        451825,
+        451877
+      ],
+      "offsets": [
+        456962,
+        457018
+      ],
+      "outcome": "exact",
+      "reference_characters": 51,
+      "extracted_characters": 51,
+      "reference_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+      "extracted_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc"
+    },
+    {
+      "key": "t2022_1",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2022_1",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        454483,
+        485467
+      ],
+      "offsets": [
+        459688,
+        491685
+      ],
+      "outcome": "exact",
+      "reference_characters": 30983,
+      "extracted_characters": 30983,
+      "reference_sha256": "f7504d9368327445734242f7145dfcc5a3ad8f15fa967bede27455760912c6fd",
+      "extracted_sha256": "f7504d9368327445734242f7145dfcc5a3ad8f15fa967bede27455760912c6fd"
+    },
+    {
+      "key": "t2022_2",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "omitted",
+      "method": "omission_footnote",
+      "expected_range": [
+        4472,
+        4490
+      ],
+      "offsets": [
+        4994,
+        5022
+      ],
+      "outcome": "exact",
+      "reference_characters": 17,
+      "extracted_characters": 17,
+      "reference_sha256": "a18d9846689b7bde67a8909133235784c2f00e41152527aad845576310679ba4",
+      "extracted_sha256": "a18d9846689b7bde67a8909133235784c2f00e41152527aad845576310679ba4"
+    },
+    {
+      "key": "t2022_2",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "omitted",
+      "method": "omission_footnote",
+      "expected_range": [
+        4490,
+        4513
+      ],
+      "offsets": [
+        5022,
+        5055
+      ],
+      "outcome": "exact",
+      "reference_characters": 22,
+      "extracted_characters": 22,
+      "reference_sha256": "c850c8b743b1c80d2df87cddee3c88a2cc2cc003a6312c1c40c4cdcd961aaba4",
+      "extracted_sha256": "c850c8b743b1c80d2df87cddee3c88a2cc2cc003a6312c1c40c4cdcd961aaba4"
+    },
+    {
+      "key": "t2022_2",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "edgartools_source_verified",
+      "expected_range": [
+        5734,
+        5776
+      ],
+      "offsets": [
+        6536,
+        6588
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2022_2",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2022_2",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "omitted",
+      "method": "omission_footnote",
+      "expected_range": [
+        4773,
+        4868
+      ],
+      "offsets": [
+        5386,
+        5491
+      ],
+      "outcome": "exact",
+      "reference_characters": 94,
+      "extracted_characters": 94,
+      "reference_sha256": "279bbf4134580369e9588072c10e656cb644e9f67f930feb16fde0bcdab48c48",
+      "extracted_sha256": "279bbf4134580369e9588072c10e656cb644e9f67f930feb16fde0bcdab48c48"
+    },
+    {
+      "key": "t2022_3",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        9987,
+        52464
+      ],
+      "offsets": [
+        12310,
+        55662
+      ],
+      "outcome": "exact",
+      "reference_characters": 42476,
+      "extracted_characters": 42476,
+      "reference_sha256": "9b8a61a62e893845696eecf3459e3c41c3a89de5baf520b2082405ca43ab2705",
+      "extracted_sha256": "9b8a61a62e893845696eecf3459e3c41c3a89de5baf520b2082405ca43ab2705"
+    },
+    {
+      "key": "t2022_3",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        52464,
+        107231
+      ],
+      "offsets": [
+        55662,
+        110925
+      ],
+      "outcome": "exact",
+      "reference_characters": 54766,
+      "extracted_characters": 54766,
+      "reference_sha256": "291e2c486b360c57fefea85c8d7df920243ba8c67309a90ec4e8833b6954c637",
+      "extracted_sha256": "291e2c486b360c57fefea85c8d7df920243ba8c67309a90ec4e8833b6954c637"
+    },
+    {
+      "key": "t2022_3",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        107231,
+        107286
+      ],
+      "offsets": [
+        110925,
+        110999
+      ],
+      "outcome": "exact",
+      "reference_characters": 54,
+      "extracted_characters": 54,
+      "reference_sha256": "7785e8ff81a60701a118d95c974873d10781a180ef69c42237aeeea5dd712e19",
+      "extracted_sha256": "7785e8ff81a60701a118d95c974873d10781a180ef69c42237aeeea5dd712e19"
+    },
+    {
+      "key": "t2022_3",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2022_3",
+      "year": 2022,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        116555,
+        183878
+      ],
+      "offsets": [
+        123079,
+        200064
+      ],
+      "outcome": "exact",
+      "reference_characters": 67322,
+      "extracted_characters": 67322,
+      "reference_sha256": "dcc559eae69ebc301e164b53db048aef9c3a9845bd4d104880bde592f584f875",
+      "extracted_sha256": "dcc559eae69ebc301e164b53db048aef9c3a9845bd4d104880bde592f584f875"
+    },
+    {
+      "key": "t2023_1",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        19823,
+        79113
+      ],
+      "offsets": [
+        20598,
+        80208
+      ],
+      "outcome": "exact",
+      "reference_characters": 59289,
+      "extracted_characters": 59289,
+      "reference_sha256": "edf05d8302c0caf8e0fd8ae11814dac5ccde92b5fa146e5ca449d1fd21dbfc3d",
+      "extracted_sha256": "edf05d8302c0caf8e0fd8ae11814dac5ccde92b5fa146e5ca449d1fd21dbfc3d"
+    },
+    {
+      "key": "t2023_1",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        79113,
+        206648
+      ],
+      "offsets": [
+        80208,
+        208319
+      ],
+      "outcome": "exact",
+      "reference_characters": 127534,
+      "extracted_characters": 127534,
+      "reference_sha256": "65d0436a731683e8b71217fc2fc54d22360ee43eb1a69bb7c0577193f8bb2f03",
+      "extracted_sha256": "65d0436a731683e8b71217fc2fc54d22360ee43eb1a69bb7c0577193f8bb2f03"
+    },
+    {
+      "key": "t2023_1",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        206648,
+        206690
+      ],
+      "offsets": [
+        208319,
+        208367
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2023_1",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        206690,
+        211329
+      ],
+      "offsets": [
+        208367,
+        213049
+      ],
+      "outcome": "exact",
+      "reference_characters": 4638,
+      "extracted_characters": 4638,
+      "reference_sha256": "b4bc5d934e05fb18a75bfd2f048f6d8a291781040d3556f82efb8a9e337f1ecd",
+      "extracted_sha256": "b4bc5d934e05fb18a75bfd2f048f6d8a291781040d3556f82efb8a9e337f1ecd"
+    },
+    {
+      "key": "t2023_1",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        215993,
+        279662
+      ],
+      "offsets": [
+        217796,
+        286403
+      ],
+      "outcome": "exact",
+      "reference_characters": 63668,
+      "extracted_characters": 63668,
+      "reference_sha256": "e14334a90d6e79731e97572ee08b3a7e28fdc310bef114284a5fdc1c417dd911",
+      "extracted_sha256": "e14334a90d6e79731e97572ee08b3a7e28fdc310bef114284a5fdc1c417dd911"
+    },
+    {
+      "key": "t2023_2",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        5833,
+        154178
+      ],
+      "offsets": [
+        6454,
+        159164
+      ],
+      "outcome": "exact",
+      "reference_characters": 148344,
+      "extracted_characters": 148344,
+      "reference_sha256": "4042c2750ae2db8b46b00969d4265361ab7ce54bc7416ab7aa718c96f6bc7e73",
+      "extracted_sha256": "4042c2750ae2db8b46b00969d4265361ab7ce54bc7416ab7aa718c96f6bc7e73"
+    },
+    {
+      "key": "t2023_2",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        154178,
+        242881
+      ],
+      "offsets": [
+        159164,
+        250237
+      ],
+      "outcome": "exact",
+      "reference_characters": 88702,
+      "extracted_characters": 88702,
+      "reference_sha256": "cc36934e52db5f0235d1f1f9dd9f0b317b7a70facc8b87e6f2bc0c7c63c79388",
+      "extracted_sha256": "cc36934e52db5f0235d1f1f9dd9f0b317b7a70facc8b87e6f2bc0c7c63c79388"
+    },
+    {
+      "key": "t2023_2",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        242881,
+        242921
+      ],
+      "offsets": [
+        250237,
+        250289
+      ],
+      "outcome": "exact",
+      "reference_characters": 39,
+      "extracted_characters": 39,
+      "reference_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+      "extracted_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454"
+    },
+    {
+      "key": "t2023_2",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        242921,
+        248012
+      ],
+      "offsets": [
+        250289,
+        255450
+      ],
+      "outcome": "exact",
+      "reference_characters": 5090,
+      "extracted_characters": 5090,
+      "reference_sha256": "70f1b8b8b2cee26bf5cc14393e1c49ef2869a2b076ba45d6474a9f22e75f6998",
+      "extracted_sha256": "70f1b8b8b2cee26bf5cc14393e1c49ef2869a2b076ba45d6474a9f22e75f6998"
+    },
+    {
+      "key": "t2023_2",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        259574,
+        294169
+      ],
+      "offsets": [
+        267295,
+        302515
+      ],
+      "outcome": "exact",
+      "reference_characters": 34594,
+      "extracted_characters": 34594,
+      "reference_sha256": "5c5ecc557ec22a28e8ed333b61cbfa6a4fa572397bef481c2ee9cc910e4cc9ea",
+      "extracted_sha256": "5c5ecc557ec22a28e8ed333b61cbfa6a4fa572397bef481c2ee9cc910e4cc9ea"
+    },
+    {
+      "key": "t2023_3",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        6521,
+        131473
+      ],
+      "offsets": [
+        7441,
+        140722
+      ],
+      "outcome": "exact",
+      "reference_characters": 124951,
+      "extracted_characters": 124951,
+      "reference_sha256": "97f20ccb691a314305fd0636b520b7b82ba1ad31763e93168f9f354b44af39da",
+      "extracted_sha256": "97f20ccb691a314305fd0636b520b7b82ba1ad31763e93168f9f354b44af39da"
+    },
+    {
+      "key": "t2023_3",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        131473,
+        189867
+      ],
+      "offsets": [
+        140722,
+        199478
+      ],
+      "outcome": "exact",
+      "reference_characters": 58393,
+      "extracted_characters": 58393,
+      "reference_sha256": "4656f5665639ed113bf320f5010860522bccf7b18bef8aceb95a58cae004c78a",
+      "extracted_sha256": "4656f5665639ed113bf320f5010860522bccf7b18bef8aceb95a58cae004c78a"
+    },
+    {
+      "key": "t2023_3",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        189867,
+        189911
+      ],
+      "offsets": [
+        199478,
+        199555
+      ],
+      "outcome": "exact",
+      "reference_characters": 43,
+      "extracted_characters": 43,
+      "reference_sha256": "e4074c45705b2b03b010b3c4ed27337b8c0e287c7284e97a3b3951dab16d6560",
+      "extracted_sha256": "e4074c45705b2b03b010b3c4ed27337b8c0e287c7284e97a3b3951dab16d6560"
+    },
+    {
+      "key": "t2023_3",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "edgartools_source_verified",
+      "expected_range": [
+        189911,
+        195939
+      ],
+      "offsets": [
+        199555,
+        205648
+      ],
+      "outcome": "exact",
+      "reference_characters": 6027,
+      "extracted_characters": 6027,
+      "reference_sha256": "c4a752457dac307d89706a108b30e232f56cd397353aded62ff2b4ff2bd48c3a",
+      "extracted_sha256": "c4a752457dac307d89706a108b30e232f56cd397353aded62ff2b4ff2bd48c3a"
+    },
+    {
+      "key": "t2023_3",
+      "year": 2023,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        199432,
+        256546
+      ],
+      "offsets": [
+        210615,
+        274329
+      ],
+      "outcome": "exact",
+      "reference_characters": 57113,
+      "extracted_characters": 57113,
+      "reference_sha256": "5712f5e1c48193825a1253d296df1294dacc557518c955c47ec987228b725b19",
+      "extracted_sha256": "5712f5e1c48193825a1253d296df1294dacc557518c955c47ec987228b725b19"
+    },
+    {
+      "key": "t2024_1",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        9014,
+        38912
+      ],
+      "offsets": [
+        10874,
+        41625
+      ],
+      "outcome": "exact",
+      "reference_characters": 29897,
+      "extracted_characters": 29897,
+      "reference_sha256": "52d24565376287eed18184f6dbbaee1a8fdc529197ec32eb1da5981e268708d1",
+      "extracted_sha256": "52d24565376287eed18184f6dbbaee1a8fdc529197ec32eb1da5981e268708d1"
+    },
+    {
+      "key": "t2024_1",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        38912,
+        143403
+      ],
+      "offsets": [
+        41625,
+        149260
+      ],
+      "outcome": "exact",
+      "reference_characters": 104490,
+      "extracted_characters": 104490,
+      "reference_sha256": "55d55dd5eb8004dc16ffbd93ea3f224c12e79755b02a80efe14333a1fdb3498a",
+      "extracted_sha256": "55d55dd5eb8004dc16ffbd93ea3f224c12e79755b02a80efe14333a1fdb3498a"
+    },
+    {
+      "key": "t2024_1",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        143403,
+        143445
+      ],
+      "offsets": [
+        149260,
+        149314
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2024_1",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        143445,
+        145771
+      ],
+      "offsets": [
+        149314,
+        151783
+      ],
+      "outcome": "exact",
+      "reference_characters": 2325,
+      "extracted_characters": 2325,
+      "reference_sha256": "8d29e97032fe54a01c8252a134cc290257a6bb151bb72e86246b4dac00332249",
+      "extracted_sha256": "8d29e97032fe54a01c8252a134cc290257a6bb151bb72e86246b4dac00332249"
+    },
+    {
+      "key": "t2024_1",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        150653,
+        189852
+      ],
+      "offsets": [
+        156875,
+        196821
+      ],
+      "outcome": "exact",
+      "reference_characters": 39198,
+      "extracted_characters": 39198,
+      "reference_sha256": "045c0ad16cc96517307c1fe2e3ea890c4fa7e77fcd96ff1e4453eac5ddb4e947",
+      "extracted_sha256": "045c0ad16cc96517307c1fe2e3ea890c4fa7e77fcd96ff1e4453eac5ddb4e947"
+    },
+    {
+      "key": "t2024_2",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        24313,
+        24340
+      ],
+      "offsets": [
+        24633,
+        24664
+      ],
+      "outcome": "exact",
+      "reference_characters": 26,
+      "extracted_characters": 26,
+      "reference_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+      "extracted_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb"
+    },
+    {
+      "key": "t2024_2",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        24340,
+        24372
+      ],
+      "offsets": [
+        24664,
+        24700
+      ],
+      "outcome": "exact",
+      "reference_characters": 31,
+      "extracted_characters": 31,
+      "reference_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+      "extracted_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670"
+    },
+    {
+      "key": "t2024_2",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        24372,
+        24414
+      ],
+      "offsets": [
+        24700,
+        24746
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2024_2",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        24414,
+        24447
+      ],
+      "offsets": [
+        24746,
+        24783
+      ],
+      "outcome": "exact",
+      "reference_characters": 32,
+      "extracted_characters": 32,
+      "reference_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+      "extracted_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c"
+    },
+    {
+      "key": "t2024_2",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        24715,
+        24819
+      ],
+      "offsets": [
+        25074,
+        25182
+      ],
+      "outcome": "exact",
+      "reference_characters": 103,
+      "extracted_characters": 103,
+      "reference_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+      "extracted_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8"
+    },
+    {
+      "key": "t2024_3",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        9738,
+        33150
+      ],
+      "offsets": [
+        10912,
+        35633
+      ],
+      "outcome": "exact",
+      "reference_characters": 23411,
+      "extracted_characters": 23411,
+      "reference_sha256": "83582426661f0c3b533a456b62889b897aae264d8afdf268999c0f861b116dae",
+      "extracted_sha256": "83582426661f0c3b533a456b62889b897aae264d8afdf268999c0f861b116dae"
+    },
+    {
+      "key": "t2024_3",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        33150,
+        74544
+      ],
+      "offsets": [
+        35633,
+        78240
+      ],
+      "outcome": "exact",
+      "reference_characters": 41393,
+      "extracted_characters": 41393,
+      "reference_sha256": "5757a568af20e63a882109380ed5a29e156e76cd1ccf41145f17874659d95058",
+      "extracted_sha256": "5757a568af20e63a882109380ed5a29e156e76cd1ccf41145f17874659d95058"
+    },
+    {
+      "key": "t2024_3",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        74544,
+        74585
+      ],
+      "offsets": [
+        78240,
+        78293
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+      "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+    },
+    {
+      "key": "t2024_3",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        74585,
+        77129
+      ],
+      "offsets": [
+        78293,
+        80985
+      ],
+      "outcome": "exact",
+      "reference_characters": 2543,
+      "extracted_characters": 2543,
+      "reference_sha256": "038366e22f0aa865224303b1cd0c3403ba735fbf29c644dd9f5294babf329703",
+      "extracted_sha256": "038366e22f0aa865224303b1cd0c3403ba735fbf29c644dd9f5294babf329703"
+    },
+    {
+      "key": "t2024_3",
+      "year": 2024,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        80338,
+        86842
+      ],
+      "offsets": [
+        84457,
+        91150
+      ],
+      "outcome": "exact",
+      "reference_characters": 6503,
+      "extracted_characters": 6503,
+      "reference_sha256": "2e4b59ef53734ed0a9cd6b93b7b448ae3b5b9bf4d58a115a745e7b8f8e968d0d",
+      "extracted_sha256": "2e4b59ef53734ed0a9cd6b93b7b448ae3b5b9bf4d58a115a745e7b8f8e968d0d"
+    },
+    {
+      "key": "t2025_1",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        10687,
+        26810
+      ],
+      "offsets": [
+        11408,
+        27784
+      ],
+      "outcome": "exact",
+      "reference_characters": 16122,
+      "extracted_characters": 16122,
+      "reference_sha256": "81bb2bce565ab291f9f9b39e930fa5c7d647f06fb5f6a9f408cfae5a26c6708f",
+      "extracted_sha256": "81bb2bce565ab291f9f9b39e930fa5c7d647f06fb5f6a9f408cfae5a26c6708f"
+    },
+    {
+      "key": "t2025_1",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        26810,
+        93284
+      ],
+      "offsets": [
+        27784,
+        94647
+      ],
+      "outcome": "exact",
+      "reference_characters": 66473,
+      "extracted_characters": 66473,
+      "reference_sha256": "9545cb9a6d333bcae2a8edf02f9cde5485c37663f12e3e1fced82551d4bfb0b0",
+      "extracted_sha256": "9545cb9a6d333bcae2a8edf02f9cde5485c37663f12e3e1fced82551d4bfb0b0"
+    },
+    {
+      "key": "t2025_1",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        93284,
+        93325
+      ],
+      "offsets": [
+        94647,
+        94711
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "9f29d3db9ffc5707a3585084c7d95dd9ce287c94bdfb4c560d38ff4412e47ca1",
+      "extracted_sha256": "9f29d3db9ffc5707a3585084c7d95dd9ce287c94bdfb4c560d38ff4412e47ca1"
+    },
+    {
+      "key": "t2025_1",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        93325,
+        95114
+      ],
+      "offsets": [
+        94711,
+        96541
+      ],
+      "outcome": "exact",
+      "reference_characters": 1788,
+      "extracted_characters": 1788,
+      "reference_sha256": "ae0dda9797449955caa7e30065b28a8b6d5a8e8f879e7fcb27cddf844845901e",
+      "extracted_sha256": "ae0dda9797449955caa7e30065b28a8b6d5a8e8f879e7fcb27cddf844845901e"
+    },
+    {
+      "key": "t2025_1",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        100569,
+        125114
+      ],
+      "offsets": [
+        102268,
+        128002
+      ],
+      "outcome": "exact",
+      "reference_characters": 24544,
+      "extracted_characters": 24544,
+      "reference_sha256": "54570987a5ea14e9828a2e9596a3f34b07f5b6fe8e1fb3c2ed1ebcffbf181151",
+      "extracted_sha256": "54570987a5ea14e9828a2e9596a3f34b07f5b6fe8e1fb3c2ed1ebcffbf181151"
+    },
+    {
+      "key": "t2025_2",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        19876,
+        19903
+      ],
+      "offsets": [
+        20691,
+        20748
+      ],
+      "outcome": "exact",
+      "reference_characters": 26,
+      "extracted_characters": 26,
+      "reference_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+      "extracted_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb"
+    },
+    {
+      "key": "t2025_2",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        19903,
+        19935
+      ],
+      "offsets": [
+        20748,
+        20810
+      ],
+      "outcome": "exact",
+      "reference_characters": 31,
+      "extracted_characters": 31,
+      "reference_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+      "extracted_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670"
+    },
+    {
+      "key": "t2025_2",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        19935,
+        19977
+      ],
+      "offsets": [
+        20810,
+        20882
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2025_2",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        19977,
+        20010
+      ],
+      "offsets": [
+        20882,
+        20949
+      ],
+      "outcome": "exact",
+      "reference_characters": 32,
+      "extracted_characters": 32,
+      "reference_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+      "extracted_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c"
+    },
+    {
+      "key": "t2025_2",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "omitted",
+      "method": "number_and_caption",
+      "expected_range": [
+        20271,
+        20375
+      ],
+      "offsets": [
+        21408,
+        21542
+      ],
+      "outcome": "exact",
+      "reference_characters": 103,
+      "extracted_characters": 103,
+      "reference_sha256": "dcbad5f156281b20306d90f560663dee545275581c4a0354ec96bd46dc641be6",
+      "extracted_sha256": "dcbad5f156281b20306d90f560663dee545275581c4a0354ec96bd46dc641be6"
+    },
+    {
+      "key": "t2025_3",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        15130,
+        79065
+      ],
+      "offsets": [
+        17305,
+        84085
+      ],
+      "outcome": "exact",
+      "reference_characters": 63934,
+      "extracted_characters": 63934,
+      "reference_sha256": "260e25e636570eb94eaf76d3e441b4804e71b38530baba7528e764867167ea07",
+      "extracted_sha256": "260e25e636570eb94eaf76d3e441b4804e71b38530baba7528e764867167ea07"
+    },
+    {
+      "key": "t2025_3",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        79065,
+        212125
+      ],
+      "offsets": [
+        84085,
+        219635
+      ],
+      "outcome": "exact",
+      "reference_characters": 133059,
+      "extracted_characters": 133059,
+      "reference_sha256": "f9fc2928bfc3f30f0b1adf60bb065415aa3de3243046e076855a69cab24be27e",
+      "extracted_sha256": "f9fc2928bfc3f30f0b1adf60bb065415aa3de3243046e076855a69cab24be27e"
+    },
+    {
+      "key": "t2025_3",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        212125,
+        212166
+      ],
+      "offsets": [
+        219635,
+        219688
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "7d0f316c21ff85aedb0c15dfc7a867e2b8e3090faa6f851273aabe6a613a1d5a",
+      "extracted_sha256": "7d0f316c21ff85aedb0c15dfc7a867e2b8e3090faa6f851273aabe6a613a1d5a"
+    },
+    {
+      "key": "t2025_3",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        212166,
+        216387
+      ],
+      "offsets": [
+        219688,
+        224030
+      ],
+      "outcome": "exact",
+      "reference_characters": 4220,
+      "extracted_characters": 4220,
+      "reference_sha256": "904d94a64f364a9b4541e9eb841ce6ef8b697736873875f85d44bc1cecddad3a",
+      "extracted_sha256": "904d94a64f364a9b4541e9eb841ce6ef8b697736873875f85d44bc1cecddad3a"
+    },
+    {
+      "key": "t2025_3",
+      "year": 2025,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        233063,
+        273848
+      ],
+      "offsets": [
+        242784,
+        285101
+      ],
+      "outcome": "exact",
+      "reference_characters": 40784,
+      "extracted_characters": 40784,
+      "reference_sha256": "63d6ab5578d75ecbe1e889339bb43454574b9d7fe2490e43a511b5c5ba5125f9",
+      "extracted_sha256": "63d6ab5578d75ecbe1e889339bb43454574b9d7fe2490e43a511b5c5ba5125f9"
+    },
+    {
+      "key": "t2026_1",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        5507,
+        47637
+      ],
+      "offsets": [
+        6398,
+        48937
+      ],
+      "outcome": "exact",
+      "reference_characters": 42129,
+      "extracted_characters": 42129,
+      "reference_sha256": "228ab42a5d3d390aa368f59f010b25df8d37dc494aa2409fd4e95efa096c79de",
+      "extracted_sha256": "228ab42a5d3d390aa368f59f010b25df8d37dc494aa2409fd4e95efa096c79de"
+    },
+    {
+      "key": "t2026_1",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        47637,
+        94748
+      ],
+      "offsets": [
+        48937,
+        96284
+      ],
+      "outcome": "exact",
+      "reference_characters": 47110,
+      "extracted_characters": 47110,
+      "reference_sha256": "3c771fd3e1617adc818ad75c7fb546abbbf3b708f994d0379b192b406ed08436",
+      "extracted_sha256": "3c771fd3e1617adc818ad75c7fb546abbbf3b708f994d0379b192b406ed08436"
+    },
+    {
+      "key": "t2026_1",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        94748,
+        94803
+      ],
+      "offsets": [
+        96284,
+        96358
+      ],
+      "outcome": "exact",
+      "reference_characters": 54,
+      "extracted_characters": 54,
+      "reference_sha256": "1b4d1873f84571246d8aeb7f1640e457f5d5a064bff0a36969d0e8cf4273b8ae",
+      "extracted_sha256": "1b4d1873f84571246d8aeb7f1640e457f5d5a064bff0a36969d0e8cf4273b8ae"
+    },
+    {
+      "key": "t2026_1",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        94803,
+        99831
+      ],
+      "offsets": [
+        96358,
+        101403
+      ],
+      "outcome": "exact",
+      "reference_characters": 5027,
+      "extracted_characters": 5027,
+      "reference_sha256": "5e909bf9ef9215d67d5b35817c302f5504cce340f58d3e664bc88b0487554c4a",
+      "extracted_sha256": "5e909bf9ef9215d67d5b35817c302f5504cce340f58d3e664bc88b0487554c4a"
+    },
+    {
+      "key": "t2026_1",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        107248,
+        151862
+      ],
+      "offsets": [
+        112817,
+        165970
+      ],
+      "outcome": "exact",
+      "reference_characters": 44613,
+      "extracted_characters": 44613,
+      "reference_sha256": "18a29626861c658876c1c8599e1b6238e08a53b6a5864463e442eba44043bff2",
+      "extracted_sha256": "18a29626861c658876c1c8599e1b6238e08a53b6a5864463e442eba44043bff2"
+    },
+    {
+      "key": "t2026_2",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "omitted",
+      "method": "general_instruction_j",
+      "expected_range": [
+        5074,
+        5092
+      ],
+      "offsets": [
+        5345,
+        5367
+      ],
+      "outcome": "exact",
+      "reference_characters": 17,
+      "extracted_characters": 17,
+      "reference_sha256": "eef72009050cbc1e403e87cb40ae1e55526166dccf48aaf4bdfaa7f0656de9e6",
+      "extracted_sha256": "eef72009050cbc1e403e87cb40ae1e55526166dccf48aaf4bdfaa7f0656de9e6"
+    },
+    {
+      "key": "t2026_2",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "omitted",
+      "method": "general_instruction_j",
+      "expected_range": [
+        5092,
+        5115
+      ],
+      "offsets": [
+        5367,
+        5394
+      ],
+      "outcome": "exact",
+      "reference_characters": 22,
+      "extracted_characters": 22,
+      "reference_sha256": "d1d9cd00bf66aa01666c4114c70eb6e4f52e80330fcbbaa59987d792f434e38a",
+      "extracted_sha256": "d1d9cd00bf66aa01666c4114c70eb6e4f52e80330fcbbaa59987d792f434e38a"
+    },
+    {
+      "key": "t2026_2",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        5162,
+        5204
+      ],
+      "offsets": [
+        5454,
+        5503
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2026_2",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "t2026_2",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "omitted",
+      "method": "general_instruction_j",
+      "expected_range": [
+        7010,
+        7105
+      ],
+      "offsets": [
+        7407,
+        7506
+      ],
+      "outcome": "exact",
+      "reference_characters": 94,
+      "extracted_characters": 94,
+      "reference_sha256": "766cf015e35e340f590c13455c8dd9728695c7c53c38d5fd50fef55270ff622a",
+      "extracted_sha256": "766cf015e35e340f590c13455c8dd9728695c7c53c38d5fd50fef55270ff622a"
+    },
+    {
+      "key": "t2026_3",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        9045,
+        32906
+      ],
+      "offsets": [
+        10798,
+        35574
+      ],
+      "outcome": "exact",
+      "reference_characters": 23860,
+      "extracted_characters": 23860,
+      "reference_sha256": "8132fbab1f040975fd6bcd31042780c8a956a9214dee1dd9e26a1fa3f62b2f3e",
+      "extracted_sha256": "8132fbab1f040975fd6bcd31042780c8a956a9214dee1dd9e26a1fa3f62b2f3e"
+    },
+    {
+      "key": "t2026_3",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        32906,
+        51522
+      ],
+      "offsets": [
+        35574,
+        54709
+      ],
+      "outcome": "exact",
+      "reference_characters": 18615,
+      "extracted_characters": 18615,
+      "reference_sha256": "5aec9d27f76794d17ea6f712a97bb799dbb243fd2bca74eb72eb5c7bc734e737",
+      "extracted_sha256": "5aec9d27f76794d17ea6f712a97bb799dbb243fd2bca74eb72eb5c7bc734e737"
+    },
+    {
+      "key": "t2026_3",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        51522,
+        51564
+      ],
+      "offsets": [
+        54709,
+        54759
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "t2026_3",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        51564,
+        54175
+      ],
+      "offsets": [
+        54759,
+        57422
+      ],
+      "outcome": "exact",
+      "reference_characters": 2610,
+      "extracted_characters": 2610,
+      "reference_sha256": "bd8fe6665c9357b09e5778676234462f54805f77457a3b0a910a133879231ae3",
+      "extracted_sha256": "bd8fe6665c9357b09e5778676234462f54805f77457a3b0a910a133879231ae3"
+    },
+    {
+      "key": "t2026_3",
+      "year": 2026,
+      "group": "tuning",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        59643,
+        78540
+      ],
+      "offsets": [
+        63501,
+        83601
+      ],
+      "outcome": "exact",
+      "reference_characters": 18896,
+      "extracted_characters": 18896,
+      "reference_sha256": "543be32d4b15a455d5c74b809c4a78ab0493181247d89c6acebd5631638a0093",
+      "extracted_sha256": "543be32d4b15a455d5c74b809c4a78ab0493181247d89c6acebd5631638a0093"
+    }
+  ],
+  "core_sha256": "8c7d4373f3b33cd00ddaa9257351b3df183b3ac9c0f0159aab330f57b1cb38b5",
+  "reference_sha256": "97d5dd46e297e05e92706de96e2c0bf7a7210b60b17e8e1c53ce52c3f19b01d8"
+}

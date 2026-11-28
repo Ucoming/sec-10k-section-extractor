@@ -1,0 +1,66 @@
+[
+  {
+    "key": "content2019",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001717547_2019-12-31_CLNC_Colony Credit Real Estate, Inc._10-K_2020-02-28.html",
+    "eligible_members": 6685,
+    "sha256": "8c02481407b957105b3ac487d2ba7f60aa27cccf027c10635202ee1542dfc09d"
+  },
+  {
+    "key": "content2020",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0000925660_2020-12-31_FLXT_FLEXPOINT SENSOR SYSTEMS INC_10-K_2021-03-31.html",
+    "eligible_members": 6902,
+    "sha256": "25bb9876365ea26406020474d46c05f03873723976dae6585c71c1a9b380f0b7"
+  },
+  {
+    "key": "content2021",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001307748_2021-12-31_IVT_InvenTrust Properties Corp._10-K_2022-02-15.html",
+    "eligible_members": 7632,
+    "sha256": "7bd6535ebe522dcf04eb37589ece11f4ab6d006f2fda835ba1f9ea62396ba09e"
+  },
+  {
+    "key": "content2022",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0000077159_2022-12-31_ROCC_Ranger Oil Corp_10-K_2023-03-09.html",
+    "eligible_members": 7367,
+    "sha256": "90affb567c9a80a897191ba6704336c05725d3367ee7e84056ffe043be7ebede"
+  },
+  {
+    "key": "content2023",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001012100_2023-12-31_SEE_SEALED AIR CORPDE_10-K_2024-02-27.html",
+    "eligible_members": 6832,
+    "sha256": "7b81dc895304100a2d607874f27325c5a68cfe761d4cecc3ea602ff3d09604eb"
+  },
+  {
+    "key": "content2024",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001619227_2024-12-31_CLOW_Cloudweb, Inc._10-K_2025-02-27.html",
+    "eligible_members": 6576,
+    "sha256": "9576360c5f936afba2f8a53aac01355d704232298d4fcc20aeb80d6ba9ff00a3"
+  },
+  {
+    "key": "content2025",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0002098382_2025-12-31_None_Primus Acquisition Inc._10-K_2026-03-30.html",
+    "eligible_members": 6516,
+    "sha256": "4356f9f2e9d2999648fd19cd9069a7183cfa270805134851395e7538111bd252"
+  },
+  {
+    "key": "content2026",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0001128928_2026-01-03_FLO_FLOWERS FOODS INC_10-K_2026-02-25.html",
+    "eligible_members": 806,
+    "sha256": "fcca36c645d3c5246bb132e1467f460cec78a18fb7b0d889db89e08ed77d66f3"
+  }
+]

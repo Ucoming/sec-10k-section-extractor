@@ -1,0 +1,250 @@
+[
+  {
+    "key": "d1997",
+    "group": "development",
+    "archive": "1997_5份.zip",
+    "member": "0000789932_1997-08-31_None_ALLURE COSMETICS LTD_10-K_2001-12-18.txt",
+    "eligible_members": 4,
+    "sha256": "2339a9c8a48f29b6443fedfe8273885a433bdf8071c0c764c3854887173c428c"
+  },
+  {
+    "key": "d1999",
+    "group": "development",
+    "archive": "1999_195份.zip",
+    "member": "0001100089_1999-12-31_None_PAINEWEBBER MORT ACCEPT CORP IV NEW SOUTH 1999 2_10-K_2004-04-01.txt",
+    "eligible_members": 42,
+    "sha256": "b82b23f9d0c4acd9f5b6fc2229946ea767d0980692deb772cc2a8dae1eb41ae2"
+  },
+  {
+    "key": "d2001",
+    "group": "development",
+    "archive": "2001_6089份.zip",
+    "member": "0001052489_2001-12-31_None_AMERICAN BANK NOTE HOLOGRAPHICS INC_10-K_2002-03-29.html",
+    "eligible_members": 6089,
+    "sha256": "991f65085f43a375784f6cffed9b28c2df78b3329d9704c5f530b1710dab875f"
+  },
+  {
+    "key": "d2004",
+    "group": "development",
+    "archive": "2004_8695份.zip",
+    "member": "0000029002_2004-12-31_DIOD_DIODES INC DEL_10-K_2005-03-16.html",
+    "eligible_members": 8695,
+    "sha256": "db078ed30344a4bc16de0385997de8bbb507c3cf9316376a62e6ed4fecacdfd2"
+  },
+  {
+    "key": "d2006",
+    "group": "development",
+    "archive": "2006_8585份.zip",
+    "member": "0001106207_2006-12-31_None_RESOLVE STAFFING INC_10-K_2007-04-16.html",
+    "eligible_members": 8585,
+    "sha256": "e50d33b7940d26ddf45a4b488c41ddaea9c7933e7e18b43d4fb5650b27c39fdb"
+  },
+  {
+    "key": "d2014",
+    "group": "development",
+    "archive": "2014_7825份.zip",
+    "member": "0001617571_2014-10-31_None_John Deere Owner Trust 2014-B_10-K_2015-01-28.html",
+    "eligible_members": 7825,
+    "sha256": "dd6561965cb561ef0bf7f4fe3773dfe94b0705f00067700338bdb9af30aa3323"
+  },
+  {
+    "key": "d2018",
+    "group": "development",
+    "archive": "2018_6833份.zip",
+    "member": "0001575965_2018-12-31_GLPI_Gaming & Leisure Properties, Inc._10-K_2019-02-13.html",
+    "eligible_members": 6833,
+    "sha256": "050ba22f659543b511a38623fa1abda1161c1b60aa9881a4c6ec333684ae2ea9"
+  },
+  {
+    "key": "d2024",
+    "group": "development",
+    "archive": "2024_6578份.zip",
+    "member": "0001821175_2024-12-31_MSGM_Motorsport Games Inc._10-K_2025-03-20.html",
+    "eligible_members": 6578,
+    "sha256": "70550162d6593647437de5c1d6cb0c8713c6d2b248cf4706cd2c6c3ee6e2a129"
+  },
+  {
+    "key": "v1994",
+    "group": "validation",
+    "archive": "1994_2份.zip",
+    "member": "0000797854_1994-08-31_None_CORNWALL TIN & MINING CORPDE_10-K_2003-08-07.txt",
+    "eligible_members": 1,
+    "sha256": "1dc79e11f2d0a6ca92742bc567d202d2cb77329bbb779fbe03561464d55d7c65"
+  },
+  {
+    "key": "v1996",
+    "group": "validation",
+    "archive": "1996_4份.zip",
+    "member": "0001010495_1996-12-31_None_NATIONAL COLLEGIATE TRUST 1996-S1_10-K_2006-06-16.txt",
+    "eligible_members": 4,
+    "sha256": "d8eb43ed72f79b652e32aedcaf71840fcbce09995e80959379b861fcd3ac0bad"
+  },
+  {
+    "key": "v1998",
+    "group": "validation",
+    "archive": "1998_16份.zip",
+    "member": "0000081350_1998-12-31_None_QUAD METALS CORPWA_10-K_2002-03-29.txt",
+    "eligible_members": 15,
+    "sha256": "e6f03d7f6b0158a11129ed5e5018b3f35755109d41e660c1fc16b3fba6b5ce82"
+  },
+  {
+    "key": "v1999",
+    "group": "validation",
+    "archive": "1999_195份.zip",
+    "member": "0001050566_1999-12-31_None_PROTECTIVE LIFE & ANNUITY INSURANCE CO_10-K_2000-03-28.html",
+    "eligible_members": 194,
+    "sha256": "428f19014163a38130b4bf46740b5b2dab7689891bc15b59be6e8ec1d9a08c64"
+  },
+  {
+    "key": "v2000",
+    "group": "validation",
+    "archive": "2000_3178份.zip",
+    "member": "0001068912_2000-06-30_None_FIRST PLACE FINANCIAL CORP DE_10-K_2000-08-16.html",
+    "eligible_members": 3178,
+    "sha256": "72ec3123b25a483aab5dd9cc7b6a64a2f9b9a14040fad12973ed5d5d2239ea96"
+  },
+  {
+    "key": "v2003",
+    "group": "validation",
+    "archive": "2003_8246份.zip",
+    "member": "0000813779_2003-12-31_None_GULFWEST ENERGY INC_10-K_2004-03-30.html",
+    "eligible_members": 8246,
+    "sha256": "426c626dc9ee3efc95b93c0d684119795746e687d0943e361f1dfcb0c032e194"
+  },
+  {
+    "key": "v2005",
+    "group": "validation",
+    "archive": "2005_8832份.zip",
+    "member": "0001328801_2005-12-31_None_ChaseFlex Trust Series 2005-2_10-K_2006-03-27.html",
+    "eligible_members": 8832,
+    "sha256": "969b63bb7a0da019e2eb25a0c217c7c9c6d741248e020d423294ecba8be44a55"
+  },
+  {
+    "key": "v2008",
+    "group": "validation",
+    "archive": "2008_9158份.zip",
+    "member": "0000726958_2008-04-30_CASY_CASEYS GENERAL STORES INC_10-K_2008-06-26.html",
+    "eligible_members": 9158,
+    "sha256": "55151dd6fa3270d7a5990029605a2df2e13439dd06b2af8de19872b01e1d4f88"
+  },
+  {
+    "key": "v2011",
+    "group": "validation",
+    "archive": "2011_8460份.zip",
+    "member": "0001505369_2011-06-30_None_Formative Growth Corp_10-K_2011-10-06.html",
+    "eligible_members": 8460,
+    "sha256": "6c8b907f0c4b5093f796277ad746f0123b7694339a8db14d840d551d8dbf5f56"
+  },
+  {
+    "key": "v2015",
+    "group": "validation",
+    "archive": "2015_7555份.zip",
+    "member": "0000354260_2015-05-31_None_SOFTECH INC_10-K_2015-08-31.html",
+    "eligible_members": 7555,
+    "sha256": "20293159deb59d86edea05e59de1ce92ae2d0397b0e022c6aab23ed2a6c3184c"
+  },
+  {
+    "key": "v2017",
+    "group": "validation",
+    "archive": "2017_7037份.zip",
+    "member": "0001114927_2017-12-31_FNRN_FIRST NORTHERN COMMUNITY BANCORP_10-K_2018-03-08.html",
+    "eligible_members": 7037,
+    "sha256": "823604aa2fd9d783cfc609d6eb20285acbee5ebeb844e746d1418f0961a4a79b"
+  },
+  {
+    "key": "v2020",
+    "group": "validation",
+    "archive": "2020_6904份.zip",
+    "member": "0001786008_2020-12-31_None_CSAIL 2019-C17 Commercial Mortgage Trust_10-K_2021-03-15.html",
+    "eligible_members": 6904,
+    "sha256": "e88e96ffc29d98c8c738baad57a45eb21effa398464f63ff8273a0bfc6fcc62b"
+  },
+  {
+    "key": "v2022",
+    "group": "validation",
+    "archive": "2022_7368份.zip",
+    "member": "0001847398_2022-12-31_NECB_NorthEast Community Bancorp, Inc.MD_10-K_2023-03-30.html",
+    "eligible_members": 7368,
+    "sha256": "0f9256fd29953523664c636c3f45b8643c0b2edba4b857f1ae9c0576de8b9ed3"
+  },
+  {
+    "key": "v2023",
+    "group": "validation",
+    "archive": "2023_6833份.zip",
+    "member": "0001863708_2023-12-31_None_World Omni Automobile Lease Securitization Trust 2021-A_10-K_2024-03-22.html",
+    "eligible_members": 6833,
+    "sha256": "7234e96a1b0ab8c95dfc53c3d76596e3715b53344f101454ad45ae6b52a4e7f6"
+  },
+  {
+    "key": "v2024",
+    "group": "validation",
+    "archive": "2024_6578份.zip",
+    "member": "0000889331_2024-12-28_LFUS_LITTELFUSE INC DE_10-K_2025-03-13.html",
+    "eligible_members": 6577,
+    "sha256": "2efccf49471ecb1ad2bc70e5c7170006ffb85c62574edbabce1d8fba6c742c00"
+  },
+  {
+    "key": "v2025",
+    "group": "validation",
+    "archive": "2025_6518份.zip",
+    "member": "0001835632_2025-02-01_MRVL_Marvell Technology, Inc._10-K_2025-03-12.html",
+    "eligible_members": 6518,
+    "sha256": "62b145a4345960677b5868a8eef2352186fd357d5d368e5c8b4fb8f8b30d6f3e"
+  },
+  {
+    "key": "v2026",
+    "group": "validation",
+    "archive": "2026_807份.zip",
+    "member": "0000023197_2026-07-31_CMTL_COMTECH TELECOMMUNICATIONS CORP DE_10-K_2026-10-14.html",
+    "eligible_members": 807,
+    "sha256": "613f814b4bc43f8369eacaee8eec993352288b3c937aaef38a51910788bb2a14"
+  },
+  {
+    "key": "c1998",
+    "group": "confirmation",
+    "archive": "1998_16份.zip",
+    "member": "0001066836_1998-12-31_None_BA MORTGAGE SECURITIES INC MORT PS THR CERT SER 1998-4_10-K_2002-11-22.txt",
+    "eligible_members": 14,
+    "sha256": "3eea04b136f35496e0ed5911deac574fb134ae3a70212e8914d48342e2c6be61"
+  },
+  {
+    "key": "c2002",
+    "group": "confirmation",
+    "archive": "2002_8328份.zip",
+    "member": "0001010610_2002-12-31_None_TLC VISION CORP_10-K_2003-03-31.txt",
+    "eligible_members": 62,
+    "sha256": "b6a4e0f1cadc9898acb7351165be1850e5b4b3745109a4b6f0f1974b33b38c7f"
+  },
+  {
+    "key": "c2009",
+    "group": "confirmation",
+    "archive": "2009_9126份.zip",
+    "member": "0001364541_2009-12-31_None_EAGLE ROCK ENERGY PARTNERS L P_10-K_2010-03-09.html",
+    "eligible_members": 9126,
+    "sha256": "fd4b1c1e553efbcfe1e899f21f1b6be341f234ea9e316a03326eb9212f55f7cd"
+  },
+  {
+    "key": "c2016",
+    "group": "confirmation",
+    "archive": "2016_7298份.zip",
+    "member": "0000082166_2016-01-31_RAVN_RAVEN INDUSTRIES INC_10-K_2016-03-29.html",
+    "eligible_members": 7298,
+    "sha256": "7e3ec6f07a62ab9a362001e7e7c23c1ac7ef523a710160dc544e79f493b859ba"
+  },
+  {
+    "key": "c2021",
+    "group": "confirmation",
+    "archive": "2021_7633份.zip",
+    "member": "0000789933_2021-12-31_NC_NACCO INDUSTRIES INC_10-K_2022-03-02.html",
+    "eligible_members": 7633,
+    "sha256": "5ec6694b4d13b7847011f403a5c1a3a15790b8390c8b84f4e709dc6dc195f909"
+  },
+  {
+    "key": "c2025",
+    "group": "confirmation",
+    "archive": "2025_6518份.zip",
+    "member": "0001999538_2025-06-30_None_X1 Capital Inc._10-K_2025-09-15.html",
+    "eligible_members": 6517,
+    "sha256": "8b5f3bd0fe200a2f1471fb312b82474b76d431c9c1e0700eb276bc737d2693ea"
+  }
+]

@@ -1,0 +1,1672 @@
+{
+  "group": "holdout",
+  "counts": {
+    "exact": 70,
+    "correct_absent": 10
+  },
+  "errors": {},
+  "rows": [
+    {
+      "key": "h2019_1",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        10787,
+        93928
+      ],
+      "offsets": [
+        11748,
+        96209
+      ],
+      "outcome": "exact",
+      "reference_characters": 83140,
+      "extracted_characters": 83140,
+      "reference_sha256": "68782f3b2597003ec577f6ae0c2f070f17ba3e153c465a2fe854f0cfff6175ee",
+      "extracted_sha256": "68782f3b2597003ec577f6ae0c2f070f17ba3e153c465a2fe854f0cfff6175ee"
+    },
+    {
+      "key": "h2019_1",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        93928,
+        225210
+      ],
+      "offsets": [
+        96209,
+        229581
+      ],
+      "outcome": "exact",
+      "reference_characters": 131281,
+      "extracted_characters": 131281,
+      "reference_sha256": "513820458e5b07cd86b88beeb76ac2f130bb3f5fb64bd1f278b46cc0f8e6af29",
+      "extracted_sha256": "513820458e5b07cd86b88beeb76ac2f130bb3f5fb64bd1f278b46cc0f8e6af29"
+    },
+    {
+      "key": "h2019_1",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        225210,
+        225262
+      ],
+      "offsets": [
+        229581,
+        229645
+      ],
+      "outcome": "exact",
+      "reference_characters": 51,
+      "extracted_characters": 51,
+      "reference_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+      "extracted_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc"
+    },
+    {
+      "key": "h2019_1",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2019_1",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        231775,
+        251884
+      ],
+      "offsets": [
+        236349,
+        256815
+      ],
+      "outcome": "exact",
+      "reference_characters": 20108,
+      "extracted_characters": 20108,
+      "reference_sha256": "ec379d0025c0082005eb1858f8d6d2790afc6bab3813352aded243f34f4c07d3",
+      "extracted_sha256": "ec379d0025c0082005eb1858f8d6d2790afc6bab3813352aded243f34f4c07d3"
+    },
+    {
+      "key": "h2019_2",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        7604,
+        94688
+      ],
+      "offsets": [
+        8680,
+        96655
+      ],
+      "outcome": "exact",
+      "reference_characters": 87083,
+      "extracted_characters": 87083,
+      "reference_sha256": "93aca872dfd384cab0b15a53af650709762d86173a6c1b264d58009df6b3aac7",
+      "extracted_sha256": "93aca872dfd384cab0b15a53af650709762d86173a6c1b264d58009df6b3aac7"
+    },
+    {
+      "key": "h2019_2",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        94688,
+        247362
+      ],
+      "offsets": [
+        96655,
+        250364
+      ],
+      "outcome": "exact",
+      "reference_characters": 152673,
+      "extracted_characters": 152673,
+      "reference_sha256": "c78273173c7de5156e91d0a76ff9ae9df6ff798e16dc5c79d3005290cb481cbf",
+      "extracted_sha256": "c78273173c7de5156e91d0a76ff9ae9df6ff798e16dc5c79d3005290cb481cbf"
+    },
+    {
+      "key": "h2019_2",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        247362,
+        247403
+      ],
+      "offsets": [
+        250364,
+        250409
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+      "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+    },
+    {
+      "key": "h2019_2",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2019_2",
+      "year": 2019,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        251841,
+        296318
+      ],
+      "offsets": [
+        255401,
+        301634
+      ],
+      "outcome": "exact",
+      "reference_characters": 44476,
+      "extracted_characters": 44476,
+      "reference_sha256": "900599cece685e22f96326fa0730b8d54549f8fdf605008692ec121b65e43599",
+      "extracted_sha256": "900599cece685e22f96326fa0730b8d54549f8fdf605008692ec121b65e43599"
+    },
+    {
+      "key": "h2020_1",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        11404,
+        98864
+      ],
+      "offsets": [
+        13321,
+        103013
+      ],
+      "outcome": "exact",
+      "reference_characters": 87459,
+      "extracted_characters": 87459,
+      "reference_sha256": "29134ce328f3a2dcf9d9dbe4f867e7f0069e5ee4ae85ae9bcbacf45e7848b767",
+      "extracted_sha256": "29134ce328f3a2dcf9d9dbe4f867e7f0069e5ee4ae85ae9bcbacf45e7848b767"
+    },
+    {
+      "key": "h2020_1",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        98864,
+        224244
+      ],
+      "offsets": [
+        103013,
+        232878
+      ],
+      "outcome": "exact",
+      "reference_characters": 125379,
+      "extracted_characters": 125379,
+      "reference_sha256": "b6570807a11483f42ae3b46f01e1c98f4a5301ef51e6e887c024e3265d5e4f91",
+      "extracted_sha256": "b6570807a11483f42ae3b46f01e1c98f4a5301ef51e6e887c024e3265d5e4f91"
+    },
+    {
+      "key": "h2020_1",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        224244,
+        224311
+      ],
+      "offsets": [
+        232878,
+        233016
+      ],
+      "outcome": "exact",
+      "reference_characters": 66,
+      "extracted_characters": 66,
+      "reference_sha256": "86bdb24ff7c0100af4a0eba21c8a5edaeaabe55739e480b2d761320cdab7df79",
+      "extracted_sha256": "86bdb24ff7c0100af4a0eba21c8a5edaeaabe55739e480b2d761320cdab7df79"
+    },
+    {
+      "key": "h2020_1",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2020_1",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        231858,
+        299113
+      ],
+      "offsets": [
+        243188,
+        316418
+      ],
+      "outcome": "exact",
+      "reference_characters": 67254,
+      "extracted_characters": 67254,
+      "reference_sha256": "6e198990df443892e98715da60a994e88ea272213f10bedfdd4e18144e227b97",
+      "extracted_sha256": "6e198990df443892e98715da60a994e88ea272213f10bedfdd4e18144e227b97"
+    },
+    {
+      "key": "h2020_2",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        5803,
+        32662
+      ],
+      "offsets": [
+        6628,
+        33624
+      ],
+      "outcome": "exact",
+      "reference_characters": 26858,
+      "extracted_characters": 26858,
+      "reference_sha256": "46bbe099220253efab354508fb02264e6efaeee7e7e0de8597bced4203c0255c",
+      "extracted_sha256": "46bbe099220253efab354508fb02264e6efaeee7e7e0de8597bced4203c0255c"
+    },
+    {
+      "key": "h2020_2",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        32662,
+        101562
+      ],
+      "offsets": [
+        33624,
+        103204
+      ],
+      "outcome": "exact",
+      "reference_characters": 68899,
+      "extracted_characters": 68899,
+      "reference_sha256": "94a17efe7cecfe1644d42cabd4717ff96dd6351e78047cb1c8de45b8ed83c323",
+      "extracted_sha256": "94a17efe7cecfe1644d42cabd4717ff96dd6351e78047cb1c8de45b8ed83c323"
+    },
+    {
+      "key": "h2020_2",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        101562,
+        101604
+      ],
+      "offsets": [
+        103204,
+        103250
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "h2020_2",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2020_2",
+      "year": 2020,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        115700,
+        207377
+      ],
+      "offsets": [
+        118694,
+        213817
+      ],
+      "outcome": "exact",
+      "reference_characters": 91676,
+      "extracted_characters": 91676,
+      "reference_sha256": "ebf7393faf1c339af4076871c120b90c21222ad57e82c06a21dd1fc4c6e055ce",
+      "extracted_sha256": "ebf7393faf1c339af4076871c120b90c21222ad57e82c06a21dd1fc4c6e055ce"
+    },
+    {
+      "key": "h2021_1",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        10284,
+        89080
+      ],
+      "offsets": [
+        11208,
+        111564
+      ],
+      "outcome": "exact",
+      "reference_characters": 78795,
+      "extracted_characters": 78795,
+      "reference_sha256": "a38caaf391d7958fac2e383b7a601d852be975cefd443dbd44ea19e7102c6a2c",
+      "extracted_sha256": "a38caaf391d7958fac2e383b7a601d852be975cefd443dbd44ea19e7102c6a2c"
+    },
+    {
+      "key": "h2021_1",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        89080,
+        132678
+      ],
+      "offsets": [
+        111564,
+        156139
+      ],
+      "outcome": "exact",
+      "reference_characters": 43597,
+      "extracted_characters": 43597,
+      "reference_sha256": "a1fea1e7c4063528a1b8385935f8ebac75de035eec948daaaaa7aad83974e974",
+      "extracted_sha256": "a1fea1e7c4063528a1b8385935f8ebac75de035eec948daaaaa7aad83974e974"
+    },
+    {
+      "key": "h2021_1",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        132678,
+        132740
+      ],
+      "offsets": [
+        156139,
+        156242
+      ],
+      "outcome": "exact",
+      "reference_characters": 61,
+      "extracted_characters": 61,
+      "reference_sha256": "0162aa9780345a00cb8ee009a3a8ddc0276888c7be886e0a858648d389782ace",
+      "extracted_sha256": "0162aa9780345a00cb8ee009a3a8ddc0276888c7be886e0a858648d389782ace"
+    },
+    {
+      "key": "h2021_1",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2021_1",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "incorporated_by_reference",
+      "method": "number_and_caption",
+      "expected_range": [
+        135486,
+        135856
+      ],
+      "offsets": [
+        159436,
+        159818
+      ],
+      "outcome": "exact",
+      "reference_characters": 369,
+      "extracted_characters": 369,
+      "reference_sha256": "3232de0023c1ff597d16559b8d35d2ae14f3391d8a4893037daf61c00af3b3fb",
+      "extracted_sha256": "3232de0023c1ff597d16559b8d35d2ae14f3391d8a4893037daf61c00af3b3fb"
+    },
+    {
+      "key": "h2021_2",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        6460,
+        23941
+      ],
+      "offsets": [
+        7101,
+        24862
+      ],
+      "outcome": "exact",
+      "reference_characters": 17480,
+      "extracted_characters": 17480,
+      "reference_sha256": "9ef088f0482df4ba0a16b1f5bbdecfc94e1fffbbad3c7576287563a9ecbf22a3",
+      "extracted_sha256": "9ef088f0482df4ba0a16b1f5bbdecfc94e1fffbbad3c7576287563a9ecbf22a3"
+    },
+    {
+      "key": "h2021_2",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        23941,
+        53031
+      ],
+      "offsets": [
+        24862,
+        54650
+      ],
+      "outcome": "exact",
+      "reference_characters": 29089,
+      "extracted_characters": 29089,
+      "reference_sha256": "498ab88d540ee6b31935b4bec8e2575f542e22e766618c9a9701a6a446358561",
+      "extracted_sha256": "498ab88d540ee6b31935b4bec8e2575f542e22e766618c9a9701a6a446358561"
+    },
+    {
+      "key": "h2021_2",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "toc_anchor",
+      "expected_range": [
+        53031,
+        53102
+      ],
+      "offsets": [
+        54650,
+        54749
+      ],
+      "outcome": "exact",
+      "reference_characters": 70,
+      "extracted_characters": 70,
+      "reference_sha256": "a5c10491b7ac4ccc758f0eeded38d20959af78583542fcbdbaf1157e4c3f83b8",
+      "extracted_sha256": "a5c10491b7ac4ccc758f0eeded38d20959af78583542fcbdbaf1157e4c3f83b8"
+    },
+    {
+      "key": "h2021_2",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2021_2",
+      "year": 2021,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        66816,
+        91468
+      ],
+      "offsets": [
+        70082,
+        95313
+      ],
+      "outcome": "exact",
+      "reference_characters": 24651,
+      "extracted_characters": 24651,
+      "reference_sha256": "10ca2810b23777d199cb043aa0194301f0e7e7ff1c04fa835fa536a0ed771549",
+      "extracted_sha256": "10ca2810b23777d199cb043aa0194301f0e7e7ff1c04fa835fa536a0ed771549"
+    },
+    {
+      "key": "h2022_1",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        5051,
+        13298
+      ],
+      "offsets": [
+        5899,
+        14191
+      ],
+      "outcome": "exact",
+      "reference_characters": 8246,
+      "extracted_characters": 8246,
+      "reference_sha256": "36fcc633bc9cbfd038d70a4884480f6d2f25daebf2f98f84df03a84656d05124",
+      "extracted_sha256": "36fcc633bc9cbfd038d70a4884480f6d2f25daebf2f98f84df03a84656d05124"
+    },
+    {
+      "key": "h2022_1",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2022_1",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2022_1",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2022_1",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        16029,
+        16218
+      ],
+      "offsets": [
+        17014,
+        17220
+      ],
+      "outcome": "exact",
+      "reference_characters": 188,
+      "extracted_characters": 188,
+      "reference_sha256": "28f652901fc08e305b5bf79bfc04c3316858a0d3977c7a1645b47056213721d3",
+      "extracted_sha256": "28f652901fc08e305b5bf79bfc04c3316858a0d3977c7a1645b47056213721d3"
+    },
+    {
+      "key": "h2022_2",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        4287,
+        155232
+      ],
+      "offsets": [
+        4662,
+        160216
+      ],
+      "outcome": "exact",
+      "reference_characters": 150944,
+      "extracted_characters": 150944,
+      "reference_sha256": "8a504fc99405afd481bc491953f804297e032dc52b307c0d18a4e25e7dd6d265",
+      "extracted_sha256": "8a504fc99405afd481bc491953f804297e032dc52b307c0d18a4e25e7dd6d265"
+    },
+    {
+      "key": "h2022_2",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        155232,
+        241459
+      ],
+      "offsets": [
+        160216,
+        248812
+      ],
+      "outcome": "exact",
+      "reference_characters": 86226,
+      "extracted_characters": 86226,
+      "reference_sha256": "6b51c910f3dd91f032e0a86935f3b0ae3bdd200575dfc3531da42b10b883874f",
+      "extracted_sha256": "6b51c910f3dd91f032e0a86935f3b0ae3bdd200575dfc3531da42b10b883874f"
+    },
+    {
+      "key": "h2022_2",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        241459,
+        241499
+      ],
+      "offsets": [
+        248812,
+        248864
+      ],
+      "outcome": "exact",
+      "reference_characters": 39,
+      "extracted_characters": 39,
+      "reference_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+      "extracted_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454"
+    },
+    {
+      "key": "h2022_2",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "h2022_2",
+      "year": 2022,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        256609,
+        291367
+      ],
+      "offsets": [
+        264253,
+        299668
+      ],
+      "outcome": "exact",
+      "reference_characters": 34757,
+      "extracted_characters": 34757,
+      "reference_sha256": "57c54da5d10feaab9a42da67178500b73485870e0ba903c399dae07f6a3d5c3f",
+      "extracted_sha256": "57c54da5d10feaab9a42da67178500b73485870e0ba903c399dae07f6a3d5c3f"
+    },
+    {
+      "key": "h2023_1",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        13262,
+        95268
+      ],
+      "offsets": [
+        15403,
+        99826
+      ],
+      "outcome": "exact",
+      "reference_characters": 82005,
+      "extracted_characters": 82005,
+      "reference_sha256": "ad7e090a4b51704bd6fbe8131dc1d459ce9f6b6287e8c33a4b14a9e7f39eb221",
+      "extracted_sha256": "ad7e090a4b51704bd6fbe8131dc1d459ce9f6b6287e8c33a4b14a9e7f39eb221"
+    },
+    {
+      "key": "h2023_1",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        95268,
+        274858
+      ],
+      "offsets": [
+        99826,
+        284486
+      ],
+      "outcome": "exact",
+      "reference_characters": 179589,
+      "extracted_characters": 179589,
+      "reference_sha256": "b896ed2a57b8fe2c370aa09876a1d3a40c5e9833196c9a3e1281ac5e1cc86eb9",
+      "extracted_sha256": "b896ed2a57b8fe2c370aa09876a1d3a40c5e9833196c9a3e1281ac5e1cc86eb9"
+    },
+    {
+      "key": "h2023_1",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        274858,
+        274920
+      ],
+      "offsets": [
+        284486,
+        284601
+      ],
+      "outcome": "exact",
+      "reference_characters": 61,
+      "extracted_characters": 61,
+      "reference_sha256": "74f8b8c32faef34602f16d881fd167ac907566864a34823ed623e5f79dc2689a",
+      "extracted_sha256": "74f8b8c32faef34602f16d881fd167ac907566864a34823ed623e5f79dc2689a"
+    },
+    {
+      "key": "h2023_1",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        274920,
+        276254
+      ],
+      "offsets": [
+        284601,
+        285968
+      ],
+      "outcome": "exact",
+      "reference_characters": 1333,
+      "extracted_characters": 1333,
+      "reference_sha256": "b841973fe6fbf7a4a1dbc76cc82475cef74c73d90ede0dc17f5ea86ce138c11f",
+      "extracted_sha256": "b841973fe6fbf7a4a1dbc76cc82475cef74c73d90ede0dc17f5ea86ce138c11f"
+    },
+    {
+      "key": "h2023_1",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        283975,
+        303390
+      ],
+      "offsets": [
+        294181,
+        314101
+      ],
+      "outcome": "exact",
+      "reference_characters": 19414,
+      "extracted_characters": 19414,
+      "reference_sha256": "aa4adc5fb95c686888b3eb1be398a94a0705d80999dcfad29a122ad42e9a927a",
+      "extracted_sha256": "aa4adc5fb95c686888b3eb1be398a94a0705d80999dcfad29a122ad42e9a927a"
+    },
+    {
+      "key": "h2023_2",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        16899,
+        120509
+      ],
+      "offsets": [
+        17918,
+        122259
+      ],
+      "outcome": "exact",
+      "reference_characters": 103609,
+      "extracted_characters": 103609,
+      "reference_sha256": "95fe9ea8035ab2ff49969ca6ddccb1d4b673afad1f25e6e3d938b87a57a6821f",
+      "extracted_sha256": "95fe9ea8035ab2ff49969ca6ddccb1d4b673afad1f25e6e3d938b87a57a6821f"
+    },
+    {
+      "key": "h2023_2",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        120509,
+        274085
+      ],
+      "offsets": [
+        122259,
+        277121
+      ],
+      "outcome": "exact",
+      "reference_characters": 153575,
+      "extracted_characters": 153575,
+      "reference_sha256": "53db7382a1be8a2608f8ab477d86c9ec99ffbb3fceaa4473122b1710fab6d68f",
+      "extracted_sha256": "53db7382a1be8a2608f8ab477d86c9ec99ffbb3fceaa4473122b1710fab6d68f"
+    },
+    {
+      "key": "h2023_2",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        274085,
+        274125
+      ],
+      "offsets": [
+        277121,
+        277163
+      ],
+      "outcome": "exact",
+      "reference_characters": 39,
+      "extracted_characters": 39,
+      "reference_sha256": "652656ac158e661e5e65ff30b5d91d75b2170e21977a5be06bf0607adb04b983",
+      "extracted_sha256": "652656ac158e661e5e65ff30b5d91d75b2170e21977a5be06bf0607adb04b983"
+    },
+    {
+      "key": "h2023_2",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        274125,
+        276601
+      ],
+      "offsets": [
+        277163,
+        279661
+      ],
+      "outcome": "exact",
+      "reference_characters": 2475,
+      "extracted_characters": 2475,
+      "reference_sha256": "781f90548b843e00f56911054ff95820e224357b9e68e2a9fd2e369230d3ed19",
+      "extracted_sha256": "781f90548b843e00f56911054ff95820e224357b9e68e2a9fd2e369230d3ed19"
+    },
+    {
+      "key": "h2023_2",
+      "year": 2023,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        292735,
+        379363
+      ],
+      "offsets": [
+        295883,
+        385670
+      ],
+      "outcome": "exact",
+      "reference_characters": 86627,
+      "extracted_characters": 86627,
+      "reference_sha256": "120643b53c72e36b3df0669fc8abf2eed33eefbd8cfd29ea025b98a739f91219",
+      "extracted_sha256": "120643b53c72e36b3df0669fc8abf2eed33eefbd8cfd29ea025b98a739f91219"
+    },
+    {
+      "key": "h2024_1",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        8939,
+        58716
+      ],
+      "offsets": [
+        9493,
+        60093
+      ],
+      "outcome": "exact",
+      "reference_characters": 49776,
+      "extracted_characters": 49776,
+      "reference_sha256": "76e4e42287d7cfae6f1305e0602756c637dae10c8734b073dbac6963b52a68b4",
+      "extracted_sha256": "76e4e42287d7cfae6f1305e0602756c637dae10c8734b073dbac6963b52a68b4"
+    },
+    {
+      "key": "h2024_1",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        58716,
+        105514
+      ],
+      "offsets": [
+        60093,
+        107425
+      ],
+      "outcome": "exact",
+      "reference_characters": 46797,
+      "extracted_characters": 46797,
+      "reference_sha256": "5ffaa54692b205600e259cfd93dce38f41425862d027b87d86bac9124d008240",
+      "extracted_sha256": "5ffaa54692b205600e259cfd93dce38f41425862d027b87d86bac9124d008240"
+    },
+    {
+      "key": "h2024_1",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        105514,
+        105555
+      ],
+      "offsets": [
+        107425,
+        107470
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+      "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+    },
+    {
+      "key": "h2024_1",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        105555,
+        114716
+      ],
+      "offsets": [
+        107470,
+        116739
+      ],
+      "outcome": "exact",
+      "reference_characters": 9160,
+      "extracted_characters": 9160,
+      "reference_sha256": "f7a2ebc3f4e05ae87a538e29d3d9c7dec88e79085889443bacb2405f7fabe1bc",
+      "extracted_sha256": "f7a2ebc3f4e05ae87a538e29d3d9c7dec88e79085889443bacb2405f7fabe1bc"
+    },
+    {
+      "key": "h2024_1",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        115471,
+        160192
+      ],
+      "offsets": [
+        117543,
+        163546
+      ],
+      "outcome": "exact",
+      "reference_characters": 44720,
+      "extracted_characters": 44720,
+      "reference_sha256": "81162917c2b3a6f759688ea939ec3c12956ed5ca3a895e2b576524937f3dd1fc",
+      "extracted_sha256": "81162917c2b3a6f759688ea939ec3c12956ed5ca3a895e2b576524937f3dd1fc"
+    },
+    {
+      "key": "h2024_2",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        14443,
+        97443
+      ],
+      "offsets": [
+        15949,
+        100431
+      ],
+      "outcome": "exact",
+      "reference_characters": 82999,
+      "extracted_characters": 82999,
+      "reference_sha256": "5b7f16fd33fa497c3a73ed3a391f9eca6c3e99beaf0b729bb1d47fc503e94d51",
+      "extracted_sha256": "5b7f16fd33fa497c3a73ed3a391f9eca6c3e99beaf0b729bb1d47fc503e94d51"
+    },
+    {
+      "key": "h2024_2",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        97443,
+        221698
+      ],
+      "offsets": [
+        100431,
+        229565
+      ],
+      "outcome": "exact",
+      "reference_characters": 124254,
+      "extracted_characters": 124254,
+      "reference_sha256": "0f246fdaa97c01e83386e2bb945ccfd023b576b09c092da368c12f831223863d",
+      "extracted_sha256": "0f246fdaa97c01e83386e2bb945ccfd023b576b09c092da368c12f831223863d"
+    },
+    {
+      "key": "h2024_2",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        221698,
+        221740
+      ],
+      "offsets": [
+        229565,
+        229619
+      ],
+      "outcome": "exact",
+      "reference_characters": 41,
+      "extracted_characters": 41,
+      "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+      "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+    },
+    {
+      "key": "h2024_2",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        221740,
+        228660
+      ],
+      "offsets": [
+        229619,
+        236680
+      ],
+      "outcome": "exact",
+      "reference_characters": 6919,
+      "extracted_characters": 6919,
+      "reference_sha256": "edfb05d274e8f493e25e09f3256e93ef45ee7e85059665d6b8b1ce806d73a0ca",
+      "extracted_sha256": "edfb05d274e8f493e25e09f3256e93ef45ee7e85059665d6b8b1ce806d73a0ca"
+    },
+    {
+      "key": "h2024_2",
+      "year": 2024,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        236262,
+        317702
+      ],
+      "offsets": [
+        244521,
+        336211
+      ],
+      "outcome": "exact",
+      "reference_characters": 81439,
+      "extracted_characters": 81439,
+      "reference_sha256": "6a4565f8a4d63f3bdec819fc13c6057599c4b336ed93dc645e48a2f9736b64ec",
+      "extracted_sha256": "6a4565f8a4d63f3bdec819fc13c6057599c4b336ed93dc645e48a2f9736b64ec"
+    },
+    {
+      "key": "h2025_1",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        18826,
+        188490
+      ],
+      "offsets": [
+        20272,
+        191307
+      ],
+      "outcome": "exact",
+      "reference_characters": 169663,
+      "extracted_characters": 169663,
+      "reference_sha256": "ebee19cbf9502d298c33110deefe3554679885f19c180d7be9eefa55f73ef84f",
+      "extracted_sha256": "ebee19cbf9502d298c33110deefe3554679885f19c180d7be9eefa55f73ef84f"
+    },
+    {
+      "key": "h2025_1",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        188490,
+        435988
+      ],
+      "offsets": [
+        191307,
+        440560
+      ],
+      "outcome": "exact",
+      "reference_characters": 247497,
+      "extracted_characters": 247497,
+      "reference_sha256": "305ce3fb1a9f62382f5ed85d6bacf6c5bc2fee61bff71e1b4793009118fc45c8",
+      "extracted_sha256": "305ce3fb1a9f62382f5ed85d6bacf6c5bc2fee61bff71e1b4793009118fc45c8"
+    },
+    {
+      "key": "h2025_1",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        435988,
+        436029
+      ],
+      "offsets": [
+        440560,
+        440606
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+      "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+    },
+    {
+      "key": "h2025_1",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        436029,
+        439646
+      ],
+      "offsets": [
+        440606,
+        444243
+      ],
+      "outcome": "exact",
+      "reference_characters": 3616,
+      "extracted_characters": 3616,
+      "reference_sha256": "ad1e547289edc9436c31bc0a9a36291b8c62946160f53eb38c2db3f4dd955ea8",
+      "extracted_sha256": "ad1e547289edc9436c31bc0a9a36291b8c62946160f53eb38c2db3f4dd955ea8"
+    },
+    {
+      "key": "h2025_1",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        443532,
+        497738
+      ],
+      "offsets": [
+        448452,
+        508887
+      ],
+      "outcome": "exact",
+      "reference_characters": 54205,
+      "extracted_characters": 54205,
+      "reference_sha256": "3853b3646a91cca9da55f07f07fbb15814296db3d23ebffc73b0a8aeebf4be4f",
+      "extracted_sha256": "3853b3646a91cca9da55f07f07fbb15814296db3d23ebffc73b0a8aeebf4be4f"
+    },
+    {
+      "key": "h2025_2",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        12670,
+        73522
+      ],
+      "offsets": [
+        14022,
+        76655
+      ],
+      "outcome": "exact",
+      "reference_characters": 60851,
+      "extracted_characters": 60851,
+      "reference_sha256": "90e0ccef5790a2d34e2bbe29cc3436ae6191c2a4e7e7c10ec02a997b47cc2ad5",
+      "extracted_sha256": "90e0ccef5790a2d34e2bbe29cc3436ae6191c2a4e7e7c10ec02a997b47cc2ad5"
+    },
+    {
+      "key": "h2025_2",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        73522,
+        128186
+      ],
+      "offsets": [
+        76655,
+        132112
+      ],
+      "outcome": "exact",
+      "reference_characters": 54663,
+      "extracted_characters": 54663,
+      "reference_sha256": "54ff09be513425d04170117e74a57cd426b077b4f0d0c156ceb8ff5b3db0c662",
+      "extracted_sha256": "54ff09be513425d04170117e74a57cd426b077b4f0d0c156ceb8ff5b3db0c662"
+    },
+    {
+      "key": "h2025_2",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        128186,
+        128226
+      ],
+      "offsets": [
+        132112,
+        132164
+      ],
+      "outcome": "exact",
+      "reference_characters": 39,
+      "extracted_characters": 39,
+      "reference_sha256": "dd7eaaba0425544318c3a17a47954b73f33cd73c2717768f48cbf1d850025c60",
+      "extracted_sha256": "dd7eaaba0425544318c3a17a47954b73f33cd73c2717768f48cbf1d850025c60"
+    },
+    {
+      "key": "h2025_2",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        128226,
+        135449
+      ],
+      "offsets": [
+        132164,
+        139527
+      ],
+      "outcome": "exact",
+      "reference_characters": 7222,
+      "extracted_characters": 7222,
+      "reference_sha256": "fa51bc658342bb79854a509875c3496e20b5ed62119d951e315d380c378ca7d7",
+      "extracted_sha256": "fa51bc658342bb79854a509875c3496e20b5ed62119d951e315d380c378ca7d7"
+    },
+    {
+      "key": "h2025_2",
+      "year": 2025,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        144299,
+        277486
+      ],
+      "offsets": [
+        148856,
+        300555
+      ],
+      "outcome": "exact",
+      "reference_characters": 133186,
+      "extracted_characters": 133186,
+      "reference_sha256": "6fe2483cc90828e8138f54486459edd6572effd5515af997895c1af53725b206",
+      "extracted_sha256": "6fe2483cc90828e8138f54486459edd6572effd5515af997895c1af53725b206"
+    },
+    {
+      "key": "h2026_1",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        5828,
+        110425
+      ],
+      "offsets": [
+        7733,
+        115269
+      ],
+      "outcome": "exact",
+      "reference_characters": 104596,
+      "extracted_characters": 104596,
+      "reference_sha256": "e029c14c40b1031020036b378738636d2a873f21c96a3fd43a824f587f9a357d",
+      "extracted_sha256": "e029c14c40b1031020036b378738636d2a873f21c96a3fd43a824f587f9a357d"
+    },
+    {
+      "key": "h2026_1",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        110425,
+        110494
+      ],
+      "offsets": [
+        115269,
+        115367
+      ],
+      "outcome": "exact",
+      "reference_characters": 68,
+      "extracted_characters": 68,
+      "reference_sha256": "05b1327db7d9321083451cfd05e47a3c6b897ecb32ea819a3d849424674c9364",
+      "extracted_sha256": "05b1327db7d9321083451cfd05e47a3c6b897ecb32ea819a3d849424674c9364"
+    },
+    {
+      "key": "h2026_1",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        110494,
+        110544
+      ],
+      "offsets": [
+        115367,
+        115461
+      ],
+      "outcome": "exact",
+      "reference_characters": 49,
+      "extracted_characters": 49,
+      "reference_sha256": "06d5362e0282db5a6b78a00a7b73cea80cdc563e31e395bfcec28eafce63cf12",
+      "extracted_sha256": "06d5362e0282db5a6b78a00a7b73cea80cdc563e31e395bfcec28eafce63cf12"
+    },
+    {
+      "key": "h2026_1",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        110544,
+        119685
+      ],
+      "offsets": [
+        115461,
+        124967
+      ],
+      "outcome": "exact",
+      "reference_characters": 9140,
+      "extracted_characters": 9140,
+      "reference_sha256": "f754a1d98a7d814f71a407c751be3de849aa07e346c66ef96b3e4fb389ce2e22",
+      "extracted_sha256": "f754a1d98a7d814f71a407c751be3de849aa07e346c66ef96b3e4fb389ce2e22"
+    },
+    {
+      "key": "h2026_1",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        124292,
+        218274
+      ],
+      "offsets": [
+        130130,
+        247882
+      ],
+      "outcome": "exact",
+      "reference_characters": 93981,
+      "extracted_characters": 93981,
+      "reference_sha256": "384470440033397ab23187a2b3ee31797b93401ca11698dfb288e79bd36658d6",
+      "extracted_sha256": "384470440033397ab23187a2b3ee31797b93401ca11698dfb288e79bd36658d6"
+    },
+    {
+      "key": "h2026_2",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        8950,
+        34621
+      ],
+      "offsets": [
+        10043,
+        36865
+      ],
+      "outcome": "exact",
+      "reference_characters": 25670,
+      "extracted_characters": 25670,
+      "reference_sha256": "e5dd8ace17a4e0d8cce08c4ac84c1e4e76621854d83da1dde2633d821a134ed4",
+      "extracted_sha256": "e5dd8ace17a4e0d8cce08c4ac84c1e4e76621854d83da1dde2633d821a134ed4"
+    },
+    {
+      "key": "h2026_2",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        34621,
+        76784
+      ],
+      "offsets": [
+        36865,
+        79985
+      ],
+      "outcome": "exact",
+      "reference_characters": 42162,
+      "extracted_characters": 42162,
+      "reference_sha256": "f1ba56e6d0ff82888f25bf4e71c112a7d004f194c27fd43bf189d1bfca58f29e",
+      "extracted_sha256": "f1ba56e6d0ff82888f25bf4e71c112a7d004f194c27fd43bf189d1bfca58f29e"
+    },
+    {
+      "key": "h2026_2",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        76784,
+        76886
+      ],
+      "offsets": [
+        79985,
+        80099
+      ],
+      "outcome": "exact",
+      "reference_characters": 101,
+      "extracted_characters": 101,
+      "reference_sha256": "a6cf3fd641394889ac18114d68b302746bbba60545dc4af22c0e64f72fd36d4a",
+      "extracted_sha256": "a6cf3fd641394889ac18114d68b302746bbba60545dc4af22c0e64f72fd36d4a"
+    },
+    {
+      "key": "h2026_2",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        76886,
+        77951
+      ],
+      "offsets": [
+        80099,
+        81212
+      ],
+      "outcome": "exact",
+      "reference_characters": 1064,
+      "extracted_characters": 1064,
+      "reference_sha256": "0c97cce3a4ea1bc9dde65b17e96c200dbdc1d15ad25bd6b1626324fe060b1e25",
+      "extracted_sha256": "0c97cce3a4ea1bc9dde65b17e96c200dbdc1d15ad25bd6b1626324fe060b1e25"
+    },
+    {
+      "key": "h2026_2",
+      "year": 2026,
+      "group": "holdout",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        79759,
+        92359
+      ],
+      "offsets": [
+        83162,
+        96083
+      ],
+      "outcome": "exact",
+      "reference_characters": 12599,
+      "extracted_characters": 12599,
+      "reference_sha256": "d71607c1347d4d802d4731c3300e75739db62889d3599e0d63772b94cded5e18",
+      "extracted_sha256": "d71607c1347d4d802d4731c3300e75739db62889d3599e0d63772b94cded5e18"
+    }
+  ],
+  "core_sha256": "8c7d4373f3b33cd00ddaa9257351b3df183b3ac9c0f0159aab330f57b1cb38b5",
+  "reference_sha256": "f29abc4a285b330a3b8c8194a3387f8cded0e3d11397b5bb2abe02a915f34e4e"
+}
