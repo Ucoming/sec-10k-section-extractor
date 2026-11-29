@@ -1,0 +1,187 @@
+{
+  "version": "0.3.0",
+  "code_sha256": "03ab366370815c21aa59cd37b8d5fea3e06d8ce26a0df80e440cbbf79c683fac",
+  "completed_at": "2026-11-28T00:52:35-08:00",
+  "manifest_sha256": "51106313e09b9eb74a24f929910ad185a5688f788717acb63ef25363d563e42c",
+  "groups": {
+    "all_unique": {
+      "filings": 146,
+      "pairs": 543,
+      "v024": {
+        "exact": 472,
+        "wrong_status": 3,
+        "wrong_text": 2,
+        "wrong_text_and_status": 1,
+        "review": 11,
+        "correct_absent": 54
+      },
+      "v030": {
+        "exact": 485,
+        "review": 4,
+        "correct_absent": 54
+      }
+    },
+    "live_fallback_16": {
+      "filings": 16,
+      "pairs": 16,
+      "v024": {
+        "exact": 12,
+        "wrong_status": 2,
+        "wrong_text": 1,
+        "wrong_text_and_status": 1
+      },
+      "v030": {
+        "exact": 16
+      }
+    },
+    "live_unresolved_3": {
+      "filings": 3,
+      "pairs": 3,
+      "v024": {
+        "review": 3
+      },
+      "v030": {
+        "exact": 2,
+        "review": 1
+      }
+    },
+    "pilot": {
+      "filings": 8,
+      "pairs": 40,
+      "v024": {
+        "exact": 36,
+        "correct_absent": 4
+      },
+      "v030": {
+        "exact": 36,
+        "correct_absent": 4
+      }
+    },
+    "status_regression": {
+      "filings": 8,
+      "pairs": 40,
+      "v024": {
+        "exact": 36,
+        "correct_absent": 4
+      },
+      "v030": {
+        "exact": 36,
+        "correct_absent": 4
+      }
+    },
+    "final_holdout": {
+      "filings": 8,
+      "pairs": 40,
+      "v024": {
+        "exact": 35,
+        "correct_absent": 5
+      },
+      "v030": {
+        "exact": 35,
+        "correct_absent": 5
+      }
+    },
+    "historical_2019_plus": {
+      "filings": 75,
+      "pairs": 375,
+      "v024": {
+        "exact": 334,
+        "correct_absent": 41
+      },
+      "v030": {
+        "exact": 334,
+        "correct_absent": 41
+      }
+    },
+    "targeted_4": {
+      "filings": 3,
+      "pairs": 4,
+      "v024": {
+        "exact": 4
+      },
+      "v030": {
+        "exact": 4
+      }
+    },
+    "first_fresh_8": {
+      "filings": 8,
+      "pairs": 8,
+      "v024": {
+        "exact": 6,
+        "wrong_status": 1,
+        "wrong_text": 1
+      },
+      "v030": {
+        "exact": 8
+      }
+    },
+    "first_later_1c_3": {
+      "filings": 3,
+      "pairs": 3,
+      "v024": {
+        "exact": 1,
+        "review": 2
+      },
+      "v030": {
+        "exact": 3
+      }
+    },
+    "new_blind_11": {
+      "filings": 11,
+      "pairs": 11,
+      "v024": {
+        "exact": 9,
+        "review": 2
+      },
+      "v030": {
+        "exact": 11
+      }
+    },
+    "second_blind_7": {
+      "filings": 7,
+      "pairs": 7,
+      "v024": {
+        "exact": 3,
+        "review": 4
+      },
+      "v030": {
+        "exact": 4,
+        "review": 3
+      }
+    }
+  },
+  "remaining_review": [
+    {
+      "member": "0000071180_2019-12-31_None_NEVADA POWER CO_10-K_2020-02-24.html",
+      "item": "7",
+      "groups": [
+        "live_unresolved_3"
+      ],
+      "reason": "unverified_boundaries"
+    },
+    {
+      "member": "0001754784_2021-12-31_None_Ford Credit Auto Owner Trust 2018-B_10-K_2022-03-23.html",
+      "item": "1A",
+      "groups": [
+        "second_blind_7"
+      ],
+      "reason": "unverified_boundaries"
+    },
+    {
+      "member": "0002010414_2024-12-31_None_Volkswagen Auto Lease Trust 2024-A_10-K_2025-03-28.html",
+      "item": "1C",
+      "groups": [
+        "second_blind_7"
+      ],
+      "reason": "unverified_boundaries"
+    },
+    {
+      "member": "0001889539_2025-12-31_CRBD_Corebridge Financial, Inc._10-K_2026-02-11.html",
+      "item": "1C",
+      "groups": [
+        "second_blind_7"
+      ],
+      "reason": "unverified_boundaries"
+    }
+  ]
+}

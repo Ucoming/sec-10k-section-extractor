@@ -1,0 +1,280 @@
+{
+  "counts": {
+    "exact": 21,
+    "expected_review": 4
+  },
+  "rows": [
+    {
+      "issuer": "nvda",
+      "item": "1",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 54791,
+      "extracted_characters": 54791,
+      "reference_sha256": "6cbb187c4d4d39727bb86ee92d07b4200f8600876939168aa9d2b6285274dcd5",
+      "extracted_sha256": "6cbb187c4d4d39727bb86ee92d07b4200f8600876939168aa9d2b6285274dcd5"
+    },
+    {
+      "issuer": "nvda",
+      "item": "1A",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 110755,
+      "extracted_characters": 110755,
+      "reference_sha256": "a3137569024db4d7eb4cbe452a847f6ccc1f4e47a7943a9e4222b443a561fa70",
+      "extracted_sha256": "a3137569024db4d7eb4cbe452a847f6ccc1f4e47a7943a9e4222b443a561fa70"
+    },
+    {
+      "issuer": "nvda",
+      "item": "1B",
+      "status": "not_applicable",
+      "outcome": "exact",
+      "reference_characters": 50,
+      "extracted_characters": 50,
+      "reference_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c",
+      "extracted_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c"
+    },
+    {
+      "issuer": "nvda",
+      "item": "1C",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 3932,
+      "extracted_characters": 3932,
+      "reference_sha256": "2e8b2c15690b0f632fb7ddc0c2802d5e6eb9ee5a790d03f75ad49a0539598e5e",
+      "extracted_sha256": "2e8b2c15690b0f632fb7ddc0c2802d5e6eb9ee5a790d03f75ad49a0539598e5e"
+    },
+    {
+      "issuer": "nvda",
+      "item": "7",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 37787,
+      "extracted_characters": 37787,
+      "reference_sha256": "f9dc4687985f904b6034f53003eff6a3e48812202142b8af7bce5dda5e3814bb",
+      "extracted_sha256": "f9dc4687985f904b6034f53003eff6a3e48812202142b8af7bce5dda5e3814bb"
+    },
+    {
+      "issuer": "amd",
+      "item": "1",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 59756,
+      "extracted_characters": 59756,
+      "reference_sha256": "0fefd2cec364743d59312771632068284438e15cec5ddaf84dc1c3120a1aea56",
+      "extracted_sha256": "0fefd2cec364743d59312771632068284438e15cec5ddaf84dc1c3120a1aea56"
+    },
+    {
+      "issuer": "amd",
+      "item": "1A",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 131741,
+      "extracted_characters": 131741,
+      "reference_sha256": "a096c258545a48bf5be904e3f3768bc8caf90d78fa71a40d6281481abf372315",
+      "extracted_sha256": "a096c258545a48bf5be904e3f3768bc8caf90d78fa71a40d6281481abf372315"
+    },
+    {
+      "issuer": "amd",
+      "item": "1B",
+      "status": "none",
+      "outcome": "exact",
+      "reference_characters": 61,
+      "extracted_characters": 61,
+      "reference_sha256": "d52e4ce072ced77813f5f18e89cf928b76872162bdad4d337696fa75230d453d",
+      "extracted_sha256": "d52e4ce072ced77813f5f18e89cf928b76872162bdad4d337696fa75230d453d"
+    },
+    {
+      "issuer": "amd",
+      "item": "1C",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 4876,
+      "extracted_characters": 4876,
+      "reference_sha256": "e5c22677d3a8cc21344fd92805c182b72482a70cb8852ffa784d2883ea1428e4",
+      "extracted_sha256": "e5c22677d3a8cc21344fd92805c182b72482a70cb8852ffa784d2883ea1428e4"
+    },
+    {
+      "issuer": "amd",
+      "item": "7",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 37563,
+      "extracted_characters": 37563,
+      "reference_sha256": "5e84df8b9f0e601b18c8004513603aee705da2ef02439590a0f549769895bf2c",
+      "extracted_sha256": "5e84df8b9f0e601b18c8004513603aee705da2ef02439590a0f549769895bf2c"
+    },
+    {
+      "issuer": "intc",
+      "item": "1",
+      "status": "review",
+      "outcome": "expected_review"
+    },
+    {
+      "issuer": "intc",
+      "item": "1A",
+      "status": "review",
+      "outcome": "expected_review"
+    },
+    {
+      "issuer": "intc",
+      "item": "1B",
+      "status": "none",
+      "outcome": "exact",
+      "reference_characters": 39,
+      "extracted_characters": 39,
+      "reference_sha256": "0b02c23374dd87034322bb95b3a59991482a3a2bc1eae9b04a6f489cc2d571fd",
+      "extracted_sha256": "0b02c23374dd87034322bb95b3a59991482a3a2bc1eae9b04a6f489cc2d571fd"
+    },
+    {
+      "issuer": "intc",
+      "item": "1C",
+      "status": "review",
+      "outcome": "expected_review"
+    },
+    {
+      "issuer": "intc",
+      "item": "7",
+      "status": "review",
+      "outcome": "expected_review"
+    },
+    {
+      "issuer": "mu",
+      "item": "1",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 59349,
+      "extracted_characters": 59349,
+      "reference_sha256": "221db63c1519d0d13c3aab6afefc88af231b58af9d601f085aeb3070cc1f48ef",
+      "extracted_sha256": "221db63c1519d0d13c3aab6afefc88af231b58af9d601f085aeb3070cc1f48ef"
+    },
+    {
+      "issuer": "mu",
+      "item": "1A",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 102435,
+      "extracted_characters": 102435,
+      "reference_sha256": "e6bbc34ddd34490f4e64b5caa0eb0e7acf6540ced31bd147bcbb3989039a668a",
+      "extracted_sha256": "e6bbc34ddd34490f4e64b5caa0eb0e7acf6540ced31bd147bcbb3989039a668a"
+    },
+    {
+      "issuer": "mu",
+      "item": "1B",
+      "status": "none",
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+      "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+    },
+    {
+      "issuer": "mu",
+      "item": "1C",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 5715,
+      "extracted_characters": 5715,
+      "reference_sha256": "4d92c98542832d598e3da13390cbbe1805f57762168179f8772463275a48bf6e",
+      "extracted_sha256": "4d92c98542832d598e3da13390cbbe1805f57762168179f8772463275a48bf6e"
+    },
+    {
+      "issuer": "mu",
+      "item": "7",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 41095,
+      "extracted_characters": 41095,
+      "reference_sha256": "e319cfd4ee6ae37d5e4450969509877fc154deba604262f63910e94662acf913",
+      "extracted_sha256": "e319cfd4ee6ae37d5e4450969509877fc154deba604262f63910e94662acf913"
+    },
+    {
+      "issuer": "qcom",
+      "item": "1",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 63127,
+      "extracted_characters": 63127,
+      "reference_sha256": "811ef4cf07e57c8f90bb352c7113ec35f05fe2519a806cbb32b530b89ded04cb",
+      "extracted_sha256": "811ef4cf07e57c8f90bb352c7113ec35f05fe2519a806cbb32b530b89ded04cb"
+    },
+    {
+      "issuer": "qcom",
+      "item": "1A",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 132390,
+      "extracted_characters": 132390,
+      "reference_sha256": "536c186bef86cf96f72cc72ab93e17b766793496dd9a8faca939d6c9bebf53ee",
+      "extracted_sha256": "536c186bef86cf96f72cc72ab93e17b766793496dd9a8faca939d6c9bebf53ee"
+    },
+    {
+      "issuer": "qcom",
+      "item": "1B",
+      "status": "none",
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+      "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+    },
+    {
+      "issuer": "qcom",
+      "item": "1C",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 7726,
+      "extracted_characters": 7726,
+      "reference_sha256": "0ad88821966ec36def12f734dfa6d27064effb9543b5be7a1a364977e55c4fdf",
+      "extracted_sha256": "0ad88821966ec36def12f734dfa6d27064effb9543b5be7a1a364977e55c4fdf"
+    },
+    {
+      "issuer": "qcom",
+      "item": "7",
+      "status": "extracted",
+      "outcome": "exact",
+      "reference_characters": 36249,
+      "extracted_characters": 36249,
+      "reference_sha256": "866556b99c162f2e544fa05eff9d3aa1f26d6e5f9b7b0ef6d6cdf311afc4af4c",
+      "extracted_sha256": "866556b99c162f2e544fa05eff9d3aa1f26d6e5f9b7b0ef6d6cdf311afc4af4c"
+    }
+  ],
+  "filings": {
+    "nvda": {
+      "member": "0001045810_2025-01-26_NVDA_NVIDIA CORP_10-K_2025-02-26.html",
+      "sha256": "84855ebbc37ea46ac9253fbf784f60f5acc37cdc07fb2106b998b0a1f4819f0c",
+      "accession": "0001045810-25-000023",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+    },
+    "amd": {
+      "member": "0000002488_2025-12-27_AMD_ADVANCED MICRO DEVICES INC_10-K_2026-02-04.html",
+      "sha256": "0ab58966dfcc2bd3a898a09ee5cd8b46316f7857e2bbe94a093738ea6fb3cbe8",
+      "accession": "0000002488-26-000018",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    "intc": {
+      "member": "0000050863_2025-12-27_INTC_INTEL CORP_10-K_2026-01-23.html",
+      "sha256": "324ab5a71c52f7ffde2e97f1a881435f79728377bab129a38ebcd79df69b7e41",
+      "accession": "0000050863-26-000011",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+    },
+    "mu": {
+      "member": "0000723125_2025-08-28_MU_MICRON TECHNOLOGY INC_10-K_2025-10-03.html",
+      "sha256": "b7de154722b14515b85c111aeb3daf2247fc8a80fedb9587059bb6c8d474af72",
+      "accession": "0000723125-25-000028",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm"
+    },
+    "qcom": {
+      "member": "0000804328_2025-09-28_QCOM_QUALCOMM INCDE_10-K_2025-11-05.html",
+      "sha256": "d83e910de34328dc6a6109e7ae3361651b14ea5947f1684faabf641ec9d4818a",
+      "accession": "0000804328-25-000085",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm"
+    }
+  },
+  "core_sha256": "fd6596a0cc713ba58d97dc479852e9d7144a960eb01717506ff4c05c53085ad8",
+  "engines": [
+    "edgartools",
+    "sec2md"
+  ],
+  "errors": {}
+}

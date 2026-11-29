@@ -1,0 +1,7 @@
+{
+  "nvda": {"cik":"0001045810", "accession":"0001045810-25-000023", "primary":"nvda-20250126.htm", "references":{"1":[10304,65096],"1A":[65096,175852],"1B":{"range":[175852,175903],"status":"not_applicable"},"1C":[175903,179836],"7":[186545,224333]}},
+  "amd": {"cik":"0000002488", "accession":"0000002488-26-000018", "primary":"amd-20251227.htm", "references":{"1":[5946,65703],"1A":[65703,197445],"1B":{"range":[197445,197507],"status":"none"},"1C":[197507,202384],"7":[206235,243799]}},
+  "intc": {"cik":"0000050863", "accession":"0000050863-26-000011", "primary":"intc-20251227.htm", "references":{"1":"cross_reference_index","1A":"cross_reference_index","1B":{"range":[512040,512080],"status":"none"},"1C":"cross_reference_index","7":"cross_reference_index"}},
+  "mu": {"cik":"0000723125", "accession":"0000723125-25-000028", "primary":"mu-20250828.htm", "references":{"1":[10768,70118],"1A":[70118,172554],"1B":{"range":[172554,172595],"status":"none"},"1C":[172595,178311],"7":[188712,229808]}},
+  "qcom": {"cik":"0000804328", "accession":"0000804328-25-000085", "primary":"qcom-20250928.htm", "references":{"1":[8422,71550],"1A":[71550,203941],"1B":{"range":[203941,203982],"status":"none"},"1C":[203982,211709],"7":[216626,252876]}}
+}

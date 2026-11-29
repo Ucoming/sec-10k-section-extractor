@@ -1,0 +1,337 @@
+{
+  "core_sha256": "4b501d7dcff709514cf99d33a11fe9f9f3b5c607aabc300b9230b651aedfa89a",
+  "metadata_sha256": "2227e9a8ffc5e5fbaa60fcef4604a6e1203582815d1336344866e5e23731750b",
+  "item_1B_statuses": {
+    "not_applicable": 2,
+    "none": 15
+  },
+  "rows": [
+    {
+      "member": "0000001961_2024-12-31_WDDD_WORLDS INC_10-K_2025-04-01.html",
+      "sha256": "8b1a508faa7a53c1c835f684a0403479c36c646760d805ccc269045e92d522e5",
+      "expected_1B": "not_applicable",
+      "status_1B": "not_applicable",
+      "method_1B": "toc_declaration",
+      "text_1B": "Item 1B Unresolved Staff Comments N/A",
+      "item_1B_match": true,
+      "cik": "0000001961",
+      "member_cik": "0000001961",
+      "filing_cik": "0000001961",
+      "registrant_ciks": [
+        "0000001961"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000002969_2024-09-30_APD_Air Products & Chemicals, Inc._10-K_2024-11-21.html",
+      "sha256": "8c8b6ec46cacdef536708ccd367394e8b7f51147ccf275ccf4ddc73862476331",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "Item 1B. Unresolved Staff Comments\nWe have not received any written comments from the Commission staff that remain unresolved.\n20\nTable of Contents",
+      "item_1B_match": true,
+      "cik": "0000002969",
+      "member_cik": "0000002969",
+      "filing_cik": "0000002969",
+      "registrant_ciks": [
+        "0000002969"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000003499_2024-12-31_ALX_ALEXANDERS INC_10-K_2025-02-10.html",
+      "sha256": "c18576063849f89bbb0a34cc432a71a7be57b816cbde0e8a80d707e3c7ba8260",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nThere are no unresolved comments from the staff of the Securities and Exchange Commission as of the date of this Annual Report on Form 10-K.\n20",
+      "item_1B_match": true,
+      "cik": "0000003499",
+      "member_cik": "0000003499",
+      "filing_cik": "0000003499",
+      "registrant_ciks": [
+        "0000003499"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000004515_2024-12-31_None_AMERICAN AIRLINES, INC._10-K_2025-02-19.html",
+      "sha256": "7beb96cce360fdb05dec52d83146f1be754247001ba7e115370ca539c959097e",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nWe had no unresolved SEC staff comments that were issued 180 days or more preceding December 31, 2024.",
+      "item_1B_match": true,
+      "cik": "0000004515",
+      "member_cik": "0000004515",
+      "filing_cik": "0000006201",
+      "registrant_ciks": [
+        "0000006201",
+        "0000004515"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000006176_2024-12-31_AP_AMPCO PITTSBURGH CORP_10-K_2025-03-17.html",
+      "sha256": "4a4243d587ab7a205c688a37c25b175c313d3888b7f83f3478589ae01b3072cd",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "toc_anchor",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nThe Corporation has no unresolved staff comments.",
+      "item_1B_match": true,
+      "cik": "0000006176",
+      "member_cik": "0000006176",
+      "filing_cik": "0000006176",
+      "registrant_ciks": [
+        "0000006176"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000006201_2024-12-31_AAL_American Airlines Group Inc._10-K_2025-02-19.html",
+      "sha256": "7beb96cce360fdb05dec52d83146f1be754247001ba7e115370ca539c959097e",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nWe had no unresolved SEC staff comments that were issued 180 days or more preceding December 31, 2024.",
+      "item_1B_match": true,
+      "cik": "0000006201",
+      "member_cik": "0000006201",
+      "filing_cik": "0000006201",
+      "registrant_ciks": [
+        "0000006201",
+        "0000004515"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000007286_2024-12-31_None_ARIZONA PUBLIC SERVICE CO_10-K_2025-02-25.html",
+      "sha256": "d0bb0e7ecfe3c5fa371e3ea4fedd2a6ad9ab42541f2ecc69848ba87b51d3a6d9",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "toc_anchor",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nNeither Pinnacle West nor APS has received written comments regarding its periodic or current reports from the SEC staff that were issued 180 days or more preceding the end of its 2024 fiscal year and that remain unresolved.",
+      "item_1B_match": true,
+      "cik": "0000007286",
+      "member_cik": "0000007286",
+      "filing_cik": "0000764622",
+      "registrant_ciks": [
+        "0000764622",
+        "0000007286"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000008192_2024-12-31_None_ATLANTIC CITY ELECTRIC CO_10-K_2025-02-12.html",
+      "sha256": "c2e67ad81aa0876f1333801414c68537eed9c93def095b1f58139018579bd0c3",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "toc_anchor",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nAll Registrants\nNone.",
+      "item_1B_match": true,
+      "cik": "0000008192",
+      "member_cik": "0000008192",
+      "filing_cik": "0001109357",
+      "registrant_ciks": [
+        "0001109357",
+        "0000022606",
+        "0000078100",
+        "0000009466",
+        "0001135971",
+        "0000079732",
+        "0000027879",
+        "0000008192"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000009389_2024-12-31_BALL_BALL Corp_10-K_2025-02-20.html",
+      "sha256": "d8fd0f990600c0429317c0e608d0cfe48bb579ab82773506ba6984b2f931d4f2",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "toc_anchor",
+      "text_1B": "Item 1B. Unresolved Staff Comments\nThere were no matters required to be reported under this item.",
+      "item_1B_match": true,
+      "cik": "0000009389",
+      "member_cik": "0000009389",
+      "filing_cik": "0000009389",
+      "registrant_ciks": [
+        "0000009389"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000009466_2024-12-31_None_BALTIMORE GAS & ELECTRIC CO_10-K_2025-02-12.html",
+      "sha256": "c2e67ad81aa0876f1333801414c68537eed9c93def095b1f58139018579bd0c3",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "toc_anchor",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nAll Registrants\nNone.",
+      "item_1B_match": true,
+      "cik": "0000009466",
+      "member_cik": "0000009466",
+      "filing_cik": "0001109357",
+      "registrant_ciks": [
+        "0001109357",
+        "0000022606",
+        "0000078100",
+        "0000009466",
+        "0001135971",
+        "0000079732",
+        "0000027879",
+        "0000008192"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000011544_2024-12-31_WRB_BERKLEY W R CORP_10-K_2025-02-24.html",
+      "sha256": "c80d7be5575b4b24e8282808bcd286e3322bd57459361d4af6ca10b61526982d",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nThere are no unresolved written comments that were received from the SEC staff 180 days or more before the end of our fiscal year relating to our periodic or current reports under the Securities Exchange Act of 1934.",
+      "item_1B_match": true,
+      "cik": "0000011544",
+      "member_cik": "0000011544",
+      "filing_cik": "0000011544",
+      "registrant_ciks": [
+        "0000011544"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000013372_2024-12-31_NSARO_NSTAR ELECTRIC CO_10-K_2025-02-14.html",
+      "sha256": "3cadb851ecf6e44610c1119b1d0ccb361770f168cc1a1c5aca7c16952a8fbf64",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "Item 1B. Unresolved Staff Comments\nWe do not have any unresolved SEC staff comments.",
+      "item_1B_match": true,
+      "cik": "0000013372",
+      "member_cik": "0000013372",
+      "filing_cik": "0000072741",
+      "registrant_ciks": [
+        "0000072741",
+        "0000023426",
+        "0000315256",
+        "0000013372"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000016918_2024-02-29_STZ_CONSTELLATION BRANDS, INC._10-K_2024-04-23.html",
+      "sha256": "e31132cc92106c4fed775e25a0c4440ae6cbd26f8bae97917c8c49ae51be090d",
+      "expected_1B": "not_applicable",
+      "status_1B": "not_applicable",
+      "method_1B": "toc_declaration",
+      "text_1B": "Item 1B. Unresolved Staff Comments NA",
+      "item_1B_match": true,
+      "cik": "0000016918",
+      "member_cik": "0000016918",
+      "filing_cik": "0000016918",
+      "registrant_ciks": [
+        "0000016918"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000017797_2024-12-31_None_DUKE ENERGY PROGRESS, LLC._10-K_2025-02-27.html",
+      "sha256": "098c2dd04c231f61c5b55565c86f9f8058c1d0820260556f4799b0ff6d710b8d",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nNone.\n31\nCYBERSECURITY",
+      "item_1B_match": true,
+      "cik": "0000017797",
+      "member_cik": "0000017797",
+      "filing_cik": "0001326160",
+      "registrant_ciks": [
+        "0001326160",
+        "0000030371",
+        "0001094093",
+        "0000017797",
+        "0000037637",
+        "0000020290",
+        "0000081020",
+        "0000078460"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": true
+    },
+    {
+      "member": "0000020290_2024-12-31_None_Duke Energy Ohio, Inc._10-K_2025-02-27.html",
+      "sha256": "098c2dd04c231f61c5b55565c86f9f8058c1d0820260556f4799b0ff6d710b8d",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "ITEM 1B. UNRESOLVED STAFF COMMENTS\nNone.\n31\nCYBERSECURITY",
+      "item_1B_match": true,
+      "cik": "0000020290",
+      "member_cik": "0000020290",
+      "filing_cik": "0001326160",
+      "registrant_ciks": [
+        "0001326160",
+        "0000030371",
+        "0001094093",
+        "0000017797",
+        "0000037637",
+        "0000020290",
+        "0000081020",
+        "0000078460"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": true
+    },
+    {
+      "member": "0000023426_2024-12-31_CNLHN_CONNECTICUT LIGHT & POWER CO_10-K_2025-02-14.html",
+      "sha256": "3cadb851ecf6e44610c1119b1d0ccb361770f168cc1a1c5aca7c16952a8fbf64",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "Item 1B. Unresolved Staff Comments\nWe do not have any unresolved SEC staff comments.",
+      "item_1B_match": true,
+      "cik": "0000023426",
+      "member_cik": "0000023426",
+      "filing_cik": "0000072741",
+      "registrant_ciks": [
+        "0000072741",
+        "0000023426",
+        "0000315256",
+        "0000013372"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    },
+    {
+      "member": "0000023632_2024-12-31_None_CONSOLIDATED EDISON CO OF NEW YORK INC_10-K_2025-02-20.html",
+      "sha256": "01764b373aa35ea98e2a8425d4deaa44602423c6b7225c1f6fbf3792f4ec8d0d",
+      "expected_1B": "none",
+      "status_1B": "none",
+      "method_1B": "number_and_caption",
+      "text_1B": "Item 1B: Unresolved Staff Comments\nCon Edison\nCon Edison has no unresolved comments from the SEC staff.\nCECONY\nCECONY has no unresolved comments from the SEC staff.",
+      "item_1B_match": true,
+      "cik": "0000023632",
+      "member_cik": "0000023632",
+      "filing_cik": "0001047862",
+      "registrant_ciks": [
+        "0001047862",
+        "0000023632"
+      ],
+      "cik_attribution": "verified_member",
+      "joint_attribution_match": null
+    }
+  ]
+}

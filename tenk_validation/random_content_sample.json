@@ -638,5 +638,215 @@
     "header_offset": 54745363,
     "eligible_members": 798,
     "sha256": "fd7aea8c5fc1fd902185f2dbf77fbb97e75d81d605ec30eb8c368d4bebce6e81"
+  },
+  {
+    "key": "r1993_1",
+    "group": "post_fix",
+    "year": 1993,
+    "archive": "1993_1份.zip",
+    "member": "0000797854_1993-08-31_None_CORNWALL TIN & MINING CORPDE_10-K_2003-08-06.txt",
+    "header_offset": 0,
+    "eligible_members": 1,
+    "sha256": "5852446a46913ef9e14758d3a2208abf11f3a36cb1be5fdfa717307c1ee67f30"
+  },
+  {
+    "key": "r1994_1",
+    "group": "post_fix",
+    "year": 1994,
+    "archive": "1994_2份.zip",
+    "member": "0000874662_1994-03-31_None_BAYFIELD LOW INCOME HOUSING LIMITED PARTNERSHIP_10-K_2000-07-11.html",
+    "header_offset": 2226,
+    "eligible_members": 1,
+    "sha256": "961d9961aebfe07338ca018247149fcac08ff272f9bb76b885d209c461568a12"
+  },
+  {
+    "key": "r1995_1",
+    "group": "post_fix",
+    "year": 1995,
+    "archive": "1995_2份.zip",
+    "member": "0000797854_1995-08-31_None_CORNWALL TIN & MINING CORPDE_10-K_2003-08-08.txt",
+    "header_offset": 12055,
+    "eligible_members": 2,
+    "sha256": "ff3ec80cca95d7e4200b80b5c6585db6b1c3dc4610c545b3cc0632d991038622"
+  },
+  {
+    "key": "r1996_1",
+    "group": "post_fix",
+    "year": 1996,
+    "archive": "1996_4份.zip",
+    "member": "0000789932_1996-08-31_None_ALLURE COSMETICS LTD_10-K_2001-12-17.txt",
+    "header_offset": 0,
+    "eligible_members": 3,
+    "sha256": "bf7204cc9ccbcabbf589513c6e91cd8e0958d70f0f4c7c49718f07d10e7ba0ea"
+  },
+  {
+    "key": "r1997_1",
+    "group": "post_fix",
+    "year": 1997,
+    "archive": "1997_5份.zip",
+    "member": "0000356870_1997-06-30_None_PROCARE AMERICA INC_10-K_2002-07-11.txt",
+    "header_offset": 0,
+    "eligible_members": 4,
+    "sha256": "216673a48cc19ebe63efe0e39cc089c9a60f3419ce88c6a20df2cec395e108ae"
+  },
+  {
+    "key": "r1998_1",
+    "group": "post_fix",
+    "year": 1998,
+    "archive": "1998_16份.zip",
+    "member": "0000789932_1998-08-31_None_ALLURE COSMETICS LTD_10-K_2001-12-19.txt",
+    "header_offset": 86926,
+    "eligible_members": 14,
+    "sha256": "e3193531da4ee1f306897fec367b73621c838711c91e6a7053505706562b58e0"
+  },
+  {
+    "key": "r1999_1",
+    "group": "post_fix",
+    "year": 1999,
+    "archive": "1999_195份.zip",
+    "member": "0000073124_1999-12-31_NTRS_NORTHERN TRUST CORP_10-K_2000-03-14.html",
+    "header_offset": 1743172,
+    "eligible_members": 193,
+    "sha256": "32478f0daac042c28be485e92fb58290d0cd8f5bc4cc766ef04709364a58597f"
+  },
+  {
+    "key": "r2002_1",
+    "group": "post_fix",
+    "year": 2002,
+    "archive": "2002_8328份.zip",
+    "member": "0000835768_2002-03-31_None_MESABA HOLDINGS INC_10-K_2002-06-05.html",
+    "header_offset": 219683265,
+    "eligible_members": 8327,
+    "sha256": "b06d47bf696b10f774c56e2e03dc6a2c2c7d1f200af1da10a720ec6f11ece58f"
+  },
+  {
+    "key": "r2008_1",
+    "group": "post_fix",
+    "year": 2008,
+    "archive": "2008_9158份.zip",
+    "member": "0000921582_2008-12-31_IMAX_IMAX CORP_10-K_2009-03-13.html",
+    "header_offset": 428158115,
+    "eligible_members": 9157,
+    "sha256": "dc59e8495f135981f21bd03dc0c5f65e2aa034506f23b113200f3bd5e5261d4b"
+  },
+  {
+    "key": "r2018_1",
+    "group": "post_fix",
+    "year": 2018,
+    "archive": "2018_6833份.zip",
+    "member": "0001503274_2018-12-31_QTRX_Quanterix Corp_10-K_2019-03-18.html",
+    "header_offset": 847250496,
+    "eligible_members": 6832,
+    "sha256": "76b3ba08e46afa4fbb4119bd9f1fe262db990db95a474faa57d86b4aa4e288c7"
+  },
+  {
+    "key": "r2019_1",
+    "group": "post_fix",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001746119_2019-07-31_MUGH_MU GLOBAL HOLDING Ltd_10-K_2019-10-25.html",
+    "header_offset": 1348106657,
+    "eligible_members": 6676,
+    "sha256": "549316a4fafc7a54a4f4e44c6f212710751acad95c8f239ee11960b578de408d"
+  },
+  {
+    "key": "r2023_1",
+    "group": "post_fix",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0001627475_2023-12-31_UPWK_UPWORK, INC_10-K_2024-02-15.html",
+    "header_offset": 983450015,
+    "eligible_members": 6823,
+    "sha256": "cfc7788522dd1ea6f967484de0c02d3ef2bdb47574300956d8272688ef8ecc87"
+  },
+  {
+    "key": "r2025_1",
+    "group": "post_fix",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001068851_2025-12-31_PB_PROSPERITY BANCSHARES INC_10-K_2026-02-26.html",
+    "header_offset": 450380085,
+    "eligible_members": 6502,
+    "sha256": "f77ae251637e87dec7dd365bad2f63130d8fba1f6b331c3ca8f50cad5047f997"
+  },
+  {
+    "key": "x2019_1",
+    "group": "v022_fresh",
+    "year": 2019,
+    "archive": "2019_6685份.zip",
+    "member": "0001686850_2019-12-31_MOTS_Motus GI Holdings, Inc._10-K_2020-03-30.html",
+    "header_offset": 1274663355,
+    "eligible_members": 6675,
+    "sha256": "db7583efbc0b467ce581616486e476505b7da7c87d378efb29c2ea4e90ff2e4e"
+  },
+  {
+    "key": "x2020_1",
+    "group": "v022_fresh",
+    "year": 2020,
+    "archive": "2020_6904份.zip",
+    "member": "0001813756_2020-12-31_BOWX_BowX Acquisition Corp._10-K_2021-03-24.html",
+    "header_offset": 1511847719,
+    "eligible_members": 6893,
+    "sha256": "17b2f5e9db15ba27b25e24b045aef04485a1e5f7aa3365986ea077367022fce0"
+  },
+  {
+    "key": "x2021_1",
+    "group": "v022_fresh",
+    "year": 2021,
+    "archive": "2021_7633份.zip",
+    "member": "0001831964_2021-12-31_NRAC_Noble Rock Acquisition Corp_10-K_2022-03-11.html",
+    "header_offset": 1649857186,
+    "eligible_members": 7623,
+    "sha256": "f18c1f602f22ae74dea862328532caff0e2a9ef07a6257f7ac1c65c1ac24bc38"
+  },
+  {
+    "key": "x2022_1",
+    "group": "v022_fresh",
+    "year": 2022,
+    "archive": "2022_7368份.zip",
+    "member": "0001814974_2022-12-31_BBXIA_BBX Capital, Inc._10-K_2023-03-15.html",
+    "header_offset": 1560027453,
+    "eligible_members": 7358,
+    "sha256": "b8fafd61a843c0a1e8c6959b8fac32c7cb911b490b5ce599f6d1d758bb734863"
+  },
+  {
+    "key": "x2023_1",
+    "group": "v022_fresh",
+    "year": 2023,
+    "archive": "2023_6833份.zip",
+    "member": "0000715446_2023-10-31_ANIX_Anixa Biosciences Inc_10-K_2024-01-16.html",
+    "header_offset": 188625187,
+    "eligible_members": 6822,
+    "sha256": "7545438835daf6e5e3f75656e0174db654c0b7348853f3e178f9e11508732f57"
+  },
+  {
+    "key": "x2024_1",
+    "group": "v022_fresh",
+    "year": 2024,
+    "archive": "2024_6578份.zip",
+    "member": "0001551271_2024-12-31_None_SLM Student Loan Trust 2012-5_10-K_2025-03-31.html",
+    "header_offset": 847837969,
+    "eligible_members": 6447,
+    "sha256": "6165b8e7d7264567a18deb87dbbb0b8209f9ce492616a81b1001f30385f4f2e7"
+  },
+  {
+    "key": "x2025_1",
+    "group": "v022_fresh",
+    "year": 2025,
+    "archive": "2025_6518份.zip",
+    "member": "0001567892_2025-12-31_MNK_Keenova Therapeutics plc_10-K_2026-04-15.html",
+    "header_offset": 822922291,
+    "eligible_members": 6501,
+    "sha256": "3fef60edc25744c0756e2f27e125e88436cd7f4ef36663c509396fb80b366781"
+  },
+  {
+    "key": "x2026_1",
+    "group": "v022_fresh",
+    "year": 2026,
+    "archive": "2026_807份.zip",
+    "member": "0000070502_2026-05-31_NRUC_NATIONAL RURAL UTILITIES COOPERATIVE FINANCE CORP DC_10-K_2026-07-31.html",
+    "header_offset": 12761230,
+    "eligible_members": 797,
+    "sha256": "804b9b5978df722d04c3cf52c08e92a0c329a6148526d2d87543e379bdc7636c"
   }
 ]

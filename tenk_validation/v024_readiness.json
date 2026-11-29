@@ -1,0 +1,2226 @@
+{
+  "version": "0.2.4",
+  "date_pacific": "2026-11-27",
+  "package_sha256": "3b1dfa33aa91e76c0f00c0494a0ddfb05d63f1680202a5ce7b2d9aa3436dbe3e",
+  "fiscal_years": [
+    2019,
+    2026
+  ],
+  "archive_inventory": {
+    "2019": {
+      "files": 6685,
+      "extensions": {
+        ".html": 6685
+      },
+      "bytes": 22328577618
+    },
+    "2020": {
+      "files": 6904,
+      "extensions": {
+        ".html": 6903,
+        ".pdf": 1
+      },
+      "bytes": 21374353726
+    },
+    "2021": {
+      "files": 7633,
+      "extensions": {
+        ".html": 7632,
+        ".txt": 1
+      },
+      "bytes": 22984348649
+    },
+    "2022": {
+      "files": 7368,
+      "extensions": {
+        ".html": 7368
+      },
+      "bytes": 23188413844
+    },
+    "2023": {
+      "files": 6833,
+      "extensions": {
+        ".html": 6833
+      },
+      "bytes": 19041763949
+    },
+    "2024": {
+      "files": 6578,
+      "extensions": {
+        ".html": 6577,
+        ".txt": 1
+      },
+      "bytes": 19301795706
+    },
+    "2025": {
+      "files": 6518,
+      "extensions": {
+        ".html": 6517,
+        ".txt": 1
+      },
+      "bytes": 19810002986
+    },
+    "2026": {
+      "files": 807,
+      "extensions": {
+        ".html": 807
+      },
+      "bytes": 1924994162
+    }
+  },
+  "cli_resume": {
+    "first_run": 8,
+    "appended": 16,
+    "first_eight_byte_identical": true
+  },
+  "previous_version_errors": [
+    {
+      "version": "0.2.2",
+      "year": 2023,
+      "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+      "item": "7",
+      "status": "extracted",
+      "ref": [
+        28078,
+        44384
+      ],
+      "outcome": "different",
+      "reference_characters": 16305,
+      "extracted_characters": 16418,
+      "reference_sha256": "f7560b50d6affac51e75b76d5a12b26ae8bfd85b3f362c6b6e5abfbdcf7372ad",
+      "extracted_sha256": "eb0eaa8128df634205004669fbffdbadbf2478d8a89cbd6150921285590d4d2d",
+      "first_difference": {
+        "offset": 16305,
+        "reference": "ns, liquidity or capital resources.",
+        "extracted": "ns, liquidity or capital resources. ITEM 7A. QUANTITATIVE & QUALITATIVE DISCLOSURES ABOUT MARKET RISK. Not required for a smaller repor"
+      },
+      "same_nonspace_characters": false
+    },
+    {
+      "version": "0.2.3",
+      "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+      "item": "1B",
+      "reference": {
+        "range": [
+          169521,
+          169582
+        ],
+        "status": "none"
+      },
+      "status": "extracted",
+      "outcome": "wrong_status",
+      "reference_characters": 60,
+      "extracted_characters": 60,
+      "reference_sha256": "9c8a8f97286497248739314d7d16e991f5b1c9eb0602afa08e03cdac819b9ac0",
+      "extracted_sha256": "9c8a8f97286497248739314d7d16e991f5b1c9eb0602afa08e03cdac819b9ac0"
+    },
+    {
+      "version": "0.2.3",
+      "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+      "item": "1B",
+      "reference": {
+        "range": [
+          25337,
+          25420
+        ],
+        "status": "not_applicable"
+      },
+      "status": "extracted",
+      "outcome": "wrong_status",
+      "reference_characters": 82,
+      "extracted_characters": 82,
+      "reference_sha256": "35be51421c482d669aba78ec68cfb0c320a688f0a3ecd54d93bae833a59d4887",
+      "extracted_sha256": "35be51421c482d669aba78ec68cfb0c320a688f0a3ecd54d93bae833a59d4887"
+    }
+  ],
+  "groups": [
+    {
+      "group": "pilot",
+      "seed_plus_fiscal_year": 23150420,
+      "manifest": [
+        {
+          "year": 2019,
+          "slot": 1,
+          "archive": "2019_6685份.zip",
+          "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+          "header_offset": 1253548558,
+          "sha256": "b7f0ff652fe0504c99661b93dda503092c80ee0414da77ca3a87c8acf16b736d"
+        },
+        {
+          "year": 2019,
+          "slot": 2,
+          "archive": "2019_6685份.zip",
+          "member": "0001610114_2019-12-31_SNR_New Senior Investment Group Inc._10-K_2020-02-28.html",
+          "header_offset": 1169528060,
+          "sha256": "aea9718d0fa6a1c7ec748f30ed998c428c62ca50c7be5f6d23c0b74dc9f7d33e"
+        },
+        {
+          "year": 2019,
+          "slot": 3,
+          "archive": "2019_6685份.zip",
+          "member": "0001376139_2019-12-31_CVI_CVR ENERGY INC_10-K_2020-02-20.html",
+          "header_offset": 852163864,
+          "sha256": "e8f9ce0dec1483413050702ccc2ce8dd44386b9297992145768b105cd85bbeb4"
+        },
+        {
+          "year": 2020,
+          "slot": 1,
+          "archive": "2020_6904份.zip",
+          "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+          "header_offset": 1544795658,
+          "sha256": "ae953b29348fafd0b2e465ca87648e77624b3f13a882e1e73282c8273a487dbf"
+        },
+        {
+          "year": 2020,
+          "slot": 2,
+          "archive": "2020_6904份.zip",
+          "member": "0001665598_2020-12-31_RCCC_RC-1, Inc._10-K_2021-04-15.html",
+          "header_offset": 1328129881,
+          "sha256": "5ff7b09e4e859da08fac79052ee5bda17fdd26d1094d3efbaa7285625bfb0caf"
+        },
+        {
+          "year": 2020,
+          "slot": 3,
+          "archive": "2020_6904份.zip",
+          "member": "0001816090_2020-12-31_FTOC_FTAC Olympus Acquisition Corp._10-K_2021-03-19.html",
+          "header_offset": 1514890077,
+          "sha256": "71a5273a68fceb454b19dcbc53e0072e757c7716b4408a4e7688c72632e92996"
+        },
+        {
+          "year": 2021,
+          "slot": 1,
+          "archive": "2021_7633份.zip",
+          "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+          "header_offset": 1687989970,
+          "sha256": "52643a996ebcb14a0e2aa4e7b77c12ee16ab907f7a02eb6462477c151219d90e"
+        },
+        {
+          "year": 2021,
+          "slot": 2,
+          "archive": "2021_7633份.zip",
+          "member": "0001627469_2021-11-30_PTZH_Photozou Holdings, Inc._10-K_2022-03-17.html",
+          "header_offset": 1279332662,
+          "sha256": "2849403e304eef91b8c0b318ffd4e58caf1294c3f8f0dde7e13c33829d3d9d11"
+        },
+        {
+          "year": 2021,
+          "slot": 3,
+          "archive": "2021_7633份.zip",
+          "member": "0001127475_2021-08-31_DBMM_Digital Brand Media & Marketing Group, Inc._10-K_2021-11-05.html",
+          "header_offset": 722237201,
+          "sha256": "f29b4ee0b2c67ba326960de1edb23db889ce0889b7a71e345908884d7888d296"
+        },
+        {
+          "year": 2022,
+          "slot": 1,
+          "archive": "2022_7368份.zip",
+          "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+          "header_offset": 1643529449,
+          "sha256": "94d23bab01141057f15524054929b9782fb9739e901d5a945412dab5cc4d21e6"
+        },
+        {
+          "year": 2022,
+          "slot": 2,
+          "archive": "2022_7368份.zip",
+          "member": "0000072331_2022-10-31_NDSN_NORDSON CORP_10-K_2022-12-19.html",
+          "header_offset": 131052492,
+          "sha256": "4afa254277bc267b8bcc5bd6dd192ad34b9c58f01941bbd0122e71d12a348786"
+        },
+        {
+          "year": 2022,
+          "slot": 3,
+          "archive": "2022_7368份.zip",
+          "member": "0001001316_2022-12-31_TGTX_TG THERAPEUTICS, INC._10-K_2023-03-01.html",
+          "header_offset": 538514807,
+          "sha256": "7cd0421dd0c2faea863072a9798aabd1a110d080010ee2101dbdfc498202da8b"
+        },
+        {
+          "year": 2023,
+          "slot": 1,
+          "archive": "2023_6833份.zip",
+          "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+          "header_offset": 390748862,
+          "sha256": "b7b6bd1d801dab34268ad4d9d3ea1acef35e38bdcaf8361d9ecccfa5994f1e22"
+        },
+        {
+          "year": 2023,
+          "slot": 2,
+          "archive": "2023_6833份.zip",
+          "member": "0000815917_2023-12-31_None_JONES FINANCIAL COMPANIES LLLP_10-K_2024-03-12.html",
+          "header_offset": 263729183,
+          "sha256": "93bcd144b936743c4c07c5ae4ac9a3d0a73e16ec69a763e0fd45de1e53ffdde7"
+        },
+        {
+          "year": 2023,
+          "slot": 3,
+          "archive": "2023_6833份.zip",
+          "member": "0001098146_2023-12-31_PNBK_PATRIOT NATIONAL BANCORP INC_10-K_2024-04-01.html",
+          "header_offset": 516270045,
+          "sha256": "a295d062aaffdbe9239b8e9f9fbd9f47c567b127df44e6d62cef1e256d3b83cf"
+        },
+        {
+          "year": 2024,
+          "slot": 1,
+          "archive": "2024_6578份.zip",
+          "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+          "header_offset": 1338773178,
+          "sha256": "9501e9e8fb3decc41a357d3566d6a2b4a8b7568f529f019feb3f06026b90bfd0"
+        },
+        {
+          "year": 2024,
+          "slot": 2,
+          "archive": "2024_6578份.zip",
+          "member": "0002006370_2024-12-31_None_BBCMS Mortgage Trust 2024-C24_10-K_2025-03-13.html",
+          "header_offset": 1406628453,
+          "sha256": "291fe8baa8949a0681c212203e10656f02e94f6d4a152f3a801a7837c187bde9"
+        },
+        {
+          "year": 2024,
+          "slot": 3,
+          "archive": "2024_6578份.zip",
+          "member": "0001577545_2024-12-31_None_JPMBB Commercial Mortgage Securities Trust 2013-C12_10-K_2025-03-13.html",
+          "header_offset": 880430839,
+          "sha256": "fcb5eb6b38a7b8e39bd155b2840207c857041fc611ad1cbdc4493f0f1418a54d"
+        },
+        {
+          "year": 2025,
+          "slot": 1,
+          "archive": "2025_6518份.zip",
+          "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+          "header_offset": 1260922587,
+          "sha256": "732903ed29644bfbd701d94ec9c1c435f585735ed572677c5a89f570b62f75e1"
+        },
+        {
+          "year": 2025,
+          "slot": 2,
+          "archive": "2025_6518份.zip",
+          "member": "0001178670_2025-12-31_ALNY_ALNYLAM PHARMACEUTICALS, INC._10-K_2026-02-12.html",
+          "header_offset": 535066447,
+          "sha256": "4c8a553e708a9a91e1f8076995760348fb6aac6ff313edc10f430d23c5e6bdec"
+        },
+        {
+          "year": 2025,
+          "slot": 3,
+          "archive": "2025_6518份.zip",
+          "member": "0001056903_2025-12-31_AWR_AMERICAN STATES WATER CO_10-K_2026-02-18.html",
+          "header_offset": 437442451,
+          "sha256": "c7ab6e06ba0543bf72ce7e12077ddd15f7b8150183a893f4685ffa29bfc35def"
+        },
+        {
+          "year": 2026,
+          "slot": 1,
+          "archive": "2026_807份.zip",
+          "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+          "header_offset": 86813297,
+          "sha256": "b3b12ff718d8917bcd771ea7e845c75afbbd3128a83aa742385c8697c47281c7"
+        },
+        {
+          "year": 2026,
+          "slot": 2,
+          "archive": "2026_807份.zip",
+          "member": "0001321741_2026-03-31_GAIN_GLADSTONE INVESTMENT CORPORATIONDE_10-K_2026-05-12.html",
+          "header_offset": 77143392,
+          "sha256": "7987c6a370a8f6a96939375e4472e629a8642500fb1b977b001214da2064afda"
+        },
+        {
+          "year": 2026,
+          "slot": 3,
+          "archive": "2026_807份.zip",
+          "member": "0000016058_2026-06-30_CACI_CACI INTERNATIONAL INC DE_10-K_2026-08-06.html",
+          "header_offset": 3169474,
+          "sha256": "10987c2f724fe3ad76f5c1cc071aa696fb89ae0a7a45aa22e5ad1a5b895c975c"
+        }
+      ],
+      "scored": {
+        "version": "0.2.4",
+        "code_sha256": "3b1dfa33aa91e76c0f00c0494a0ddfb05d63f1680202a5ce7b2d9aa3436dbe3e",
+        "files": 24,
+        "statuses": {
+          "extracted": 74,
+          "none": 19,
+          "absent": 12,
+          "not_applicable": 7,
+          "omitted": 8
+        },
+        "review": [],
+        "errors": [],
+        "benchmarked_filings": 8,
+        "counts": {
+          "exact": 36,
+          "correct_absent": 4
+        },
+        "comparisons": [
+          {
+            "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+            "item": "1",
+            "reference": [
+              4970,
+              40117
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 35146,
+            "extracted_characters": 35146,
+            "reference_sha256": "ebf52f32bb0fa864e82d7e30ab404c25d04ed36a5c768d34774c1893cab11239",
+            "extracted_sha256": "ebf52f32bb0fa864e82d7e30ab404c25d04ed36a5c768d34774c1893cab11239"
+          },
+          {
+            "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+            "item": "1A",
+            "reference": [
+              40117,
+              83392
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 43274,
+            "extracted_characters": 43274,
+            "reference_sha256": "3480f0cf183da267e72930e7856e4cfdfcb9057896f4110076f37c6bae00c998",
+            "extracted_sha256": "3480f0cf183da267e72930e7856e4cfdfcb9057896f4110076f37c6bae00c998"
+          },
+          {
+            "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                83392,
+                83433
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+            "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+          },
+          {
+            "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+            "item": "7",
+            "reference": [
+              91741,
+              152893
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 61151,
+            "extracted_characters": 61151,
+            "reference_sha256": "69c2ed7226099480591b53203c09d7b59ff614f66b644c91b675bfe047b66cdb",
+            "extracted_sha256": "69c2ed7226099480591b53203c09d7b59ff614f66b644c91b675bfe047b66cdb"
+          },
+          {
+            "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+            "item": "1",
+            "reference": [
+              8507,
+              19055
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 10547,
+            "extracted_characters": 10547,
+            "reference_sha256": "e2d26711dbd17e674337a796a032bebed36035c8e9394efd80c9f58814737950",
+            "extracted_sha256": "e2d26711dbd17e674337a796a032bebed36035c8e9394efd80c9f58814737950"
+          },
+          {
+            "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+            "item": "1A",
+            "reference": [
+              19055,
+              71142
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 52086,
+            "extracted_characters": 52086,
+            "reference_sha256": "e42023f22f11950145f27cc5671949f443789253d357d1177209e3ed08fbec31",
+            "extracted_sha256": "e42023f22f11950145f27cc5671949f443789253d357d1177209e3ed08fbec31"
+          },
+          {
+            "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                71142,
+                71193
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 50,
+            "extracted_characters": 50,
+            "reference_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c",
+            "extracted_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c"
+          },
+          {
+            "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+            "item": "7",
+            "reference": [
+              94070,
+              122200
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 28129,
+            "extracted_characters": 28129,
+            "reference_sha256": "8224317c30ffaf35d3651d34cb00d1e6d0be5cf9b1c1804c15c822ca550b8ed1",
+            "extracted_sha256": "8224317c30ffaf35d3651d34cb00d1e6d0be5cf9b1c1804c15c822ca550b8ed1"
+          },
+          {
+            "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+            "item": "1",
+            "reference": [
+              13750,
+              106312
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 92561,
+            "extracted_characters": 92561,
+            "reference_sha256": "001b8f73f429ced114a8e368c5eb8768f91ade7e4d093e6d84f0be68a7051408",
+            "extracted_sha256": "001b8f73f429ced114a8e368c5eb8768f91ade7e4d093e6d84f0be68a7051408"
+          },
+          {
+            "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+            "item": "1A",
+            "reference": [
+              106312,
+              285614
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 179301,
+            "extracted_characters": 179301,
+            "reference_sha256": "ccdeaa5a44893134df7d87b8e95c8007058956321e34d8ab71741d40cdfbf678",
+            "extracted_sha256": "ccdeaa5a44893134df7d87b8e95c8007058956321e34d8ab71741d40cdfbf678"
+          },
+          {
+            "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                285614,
+                285656
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 41,
+            "extracted_characters": 41,
+            "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+            "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+          },
+          {
+            "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+            "item": "7",
+            "reference": [
+              289853,
+              302509
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 12655,
+            "extracted_characters": 12655,
+            "reference_sha256": "e46bc73dbb72e46c4448c5e55d14a4c5df3652c1c980ed701723e4ea6fef75e4",
+            "extracted_sha256": "e46bc73dbb72e46c4448c5e55d14a4c5df3652c1c980ed701723e4ea6fef75e4"
+          },
+          {
+            "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+            "item": "1",
+            "reference": [
+              17079,
+              119501
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 102421,
+            "extracted_characters": 102421,
+            "reference_sha256": "fba71660d0b14c77300f8f731a787a7c0a8c3fb47ad89d9e1cf327ca2b8b3aba",
+            "extracted_sha256": "fba71660d0b14c77300f8f731a787a7c0a8c3fb47ad89d9e1cf327ca2b8b3aba"
+          },
+          {
+            "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+            "item": "1A",
+            "reference": [
+              119501,
+              130697
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 11195,
+            "extracted_characters": 11195,
+            "reference_sha256": "5d5e179f72f3263400896db901af33bca70e862764f547fb6970e2225f103dcd",
+            "extracted_sha256": "5d5e179f72f3263400896db901af33bca70e862764f547fb6970e2225f103dcd"
+          },
+          {
+            "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                130697,
+                130749
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 51,
+            "extracted_characters": 51,
+            "reference_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+            "extracted_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc"
+          },
+          {
+            "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+            "item": "7",
+            "reference": [
+              133703,
+              152530
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 18826,
+            "extracted_characters": 18826,
+            "reference_sha256": "e0571cf747076d0637468ff5c0d4b0141f25d632d2c1cbdf41db359f3908ad9a",
+            "extracted_sha256": "e0571cf747076d0637468ff5c0d4b0141f25d632d2c1cbdf41db359f3908ad9a"
+          },
+          {
+            "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+            "item": "1",
+            "reference": [
+              3944,
+              12831
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 8886,
+            "extracted_characters": 8886,
+            "reference_sha256": "2ea3fd2efd7a4697a0dc378302586dd097540f83d4b540fa1a70f095679401c3",
+            "extracted_sha256": "2ea3fd2efd7a4697a0dc378302586dd097540f83d4b540fa1a70f095679401c3"
+          },
+          {
+            "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+            "item": "1A",
+            "reference": {
+              "range": [
+                12831,
+                12900
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 68,
+            "extracted_characters": 68,
+            "reference_sha256": "4acafeb35b168fd275170c7252afcb324d6f7be52698c7939fae552ca08b6c31",
+            "extracted_sha256": "4acafeb35b168fd275170c7252afcb324d6f7be52698c7939fae552ca08b6c31"
+          },
+          {
+            "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                12900,
+                12982
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 81,
+            "extracted_characters": 81,
+            "reference_sha256": "49e7e783d20458031cc20f808e95b3e25600c6d2221cc3a184cd6fc088f374c6",
+            "extracted_sha256": "49e7e783d20458031cc20f808e95b3e25600c6d2221cc3a184cd6fc088f374c6"
+          },
+          {
+            "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+            "item": "1C",
+            "reference": [
+              12982,
+              15994
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 3011,
+            "extracted_characters": 3011,
+            "reference_sha256": "860a2dc2f577bd12ccb607228733cacbe8ec6b587241371bd396c54ffb0ea9f9",
+            "extracted_sha256": "860a2dc2f577bd12ccb607228733cacbe8ec6b587241371bd396c54ffb0ea9f9"
+          },
+          {
+            "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+            "item": "7",
+            "reference": [
+              28078,
+              44384
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 16305,
+            "extracted_characters": 16305,
+            "reference_sha256": "f7560b50d6affac51e75b76d5a12b26ae8bfd85b3f362c6b6e5abfbdcf7372ad",
+            "extracted_sha256": "f7560b50d6affac51e75b76d5a12b26ae8bfd85b3f362c6b6e5abfbdcf7372ad"
+          },
+          {
+            "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+            "item": "1",
+            "reference": [
+              12615,
+              150841
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 138225,
+            "extracted_characters": 138225,
+            "reference_sha256": "e94723ad8e3a635783cbadb24f545d0ad0d659749b9f5f8bab19cdaedac2bb29",
+            "extracted_sha256": "e94723ad8e3a635783cbadb24f545d0ad0d659749b9f5f8bab19cdaedac2bb29"
+          },
+          {
+            "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+            "item": "1A",
+            "reference": [
+              150841,
+              247037
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 96195,
+            "extracted_characters": 96195,
+            "reference_sha256": "5c3c3965929645a7bd86113658acf14015811bc71c381df4fa07a6a1e0040551",
+            "extracted_sha256": "5c3c3965929645a7bd86113658acf14015811bc71c381df4fa07a6a1e0040551"
+          },
+          {
+            "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                247037,
+                247078
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+            "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+          },
+          {
+            "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+            "item": "1C",
+            "reference": [
+              247078,
+              251672
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 4593,
+            "extracted_characters": 4593,
+            "reference_sha256": "2506b10032d3e085c5ad2c3382ea42333931e29d8e912d305a636e00ed2a040a",
+            "extracted_sha256": "2506b10032d3e085c5ad2c3382ea42333931e29d8e912d305a636e00ed2a040a"
+          },
+          {
+            "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+            "item": "7",
+            "reference": [
+              256699,
+              280310
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 23610,
+            "extracted_characters": 23610,
+            "reference_sha256": "507b51a83bedd96a1f4c62b11b789d2c12de5b773c64b1f2975f7a5dc8705e88",
+            "extracted_sha256": "507b51a83bedd96a1f4c62b11b789d2c12de5b773c64b1f2975f7a5dc8705e88"
+          },
+          {
+            "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+            "item": "1",
+            "reference": [
+              12092,
+              36121
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 24028,
+            "extracted_characters": 24028,
+            "reference_sha256": "06f2409b865cbf1b21fb8a85f9fa886179c0189057947ea38ad5ffa48e2c6675",
+            "extracted_sha256": "06f2409b865cbf1b21fb8a85f9fa886179c0189057947ea38ad5ffa48e2c6675"
+          },
+          {
+            "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+            "item": "1A",
+            "reference": [
+              36121,
+              180949
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 144827,
+            "extracted_characters": 144827,
+            "reference_sha256": "a3d7d1b6d7d1393b3bddd613bb5a8fe84e99acc5895be19106d44cd8b2615288",
+            "extracted_sha256": "a3d7d1b6d7d1393b3bddd613bb5a8fe84e99acc5895be19106d44cd8b2615288"
+          },
+          {
+            "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                180949,
+                180991
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 41,
+            "extracted_characters": 41,
+            "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+            "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+          },
+          {
+            "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+            "item": "1C",
+            "reference": [
+              180991,
+              184086
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 3094,
+            "extracted_characters": 3094,
+            "reference_sha256": "cf273a8663468773b52cd96111ebe1b9d632ba0d621d020562da3f8c98f6a942",
+            "extracted_sha256": "cf273a8663468773b52cd96111ebe1b9d632ba0d621d020562da3f8c98f6a942"
+          },
+          {
+            "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+            "item": "7",
+            "reference": [
+              187257,
+              237109
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 49851,
+            "extracted_characters": 49851,
+            "reference_sha256": "30f073bd06fd0d08e14f71af25fb713413370975d380ec0b086401624f664d4a",
+            "extracted_sha256": "30f073bd06fd0d08e14f71af25fb713413370975d380ec0b086401624f664d4a"
+          },
+          {
+            "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+            "item": "1",
+            "reference": [
+              8712,
+              125534
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 116821,
+            "extracted_characters": 116821,
+            "reference_sha256": "7ee9cd5a099652f5f7d2fa91f3472a83aa2ec53bbe91e11b01ed116c3bd7b9d7",
+            "extracted_sha256": "7ee9cd5a099652f5f7d2fa91f3472a83aa2ec53bbe91e11b01ed116c3bd7b9d7"
+          },
+          {
+            "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+            "item": "1A",
+            "reference": [
+              125534,
+              306669
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 181134,
+            "extracted_characters": 181134,
+            "reference_sha256": "9f989db8cfcd6b29a6ca9324ba1ef65f5cb28d894865fa2169bdfe2e0412f3e6",
+            "extracted_sha256": "9f989db8cfcd6b29a6ca9324ba1ef65f5cb28d894865fa2169bdfe2e0412f3e6"
+          },
+          {
+            "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                306669,
+                306711
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 41,
+            "extracted_characters": 41,
+            "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+            "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+          },
+          {
+            "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+            "item": "1C",
+            "reference": [
+              306711,
+              310184
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 3472,
+            "extracted_characters": 3472,
+            "reference_sha256": "eb1113e9ee40b8988faba2f0dc593516a9988f625c897178f87cf90fb40d5ae6",
+            "extracted_sha256": "eb1113e9ee40b8988faba2f0dc593516a9988f625c897178f87cf90fb40d5ae6"
+          },
+          {
+            "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+            "item": "7",
+            "reference": [
+              312840,
+              352011
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 39170,
+            "extracted_characters": 39170,
+            "reference_sha256": "618b186567f6683430ee6fe0ef1a63a60b47635cd3d2f7cb1169520e47951a02",
+            "extracted_sha256": "618b186567f6683430ee6fe0ef1a63a60b47635cd3d2f7cb1169520e47951a02"
+          }
+        ]
+      }
+    },
+    {
+      "group": "status_regression",
+      "seed_plus_fiscal_year": 8303416,
+      "manifest": [
+        {
+          "year": 2019,
+          "slot": 1,
+          "archive": "2019_6685份.zip",
+          "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+          "header_offset": 955958228,
+          "sha256": "8762140d226bbbaf7a4f3273b75c1fc9931b522a41a3095034f778b39d759d79"
+        },
+        {
+          "year": 2020,
+          "slot": 1,
+          "archive": "2020_6904份.zip",
+          "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+          "header_offset": 294251428,
+          "sha256": "ea285d9ba87577b3dae40de066176d87e190620919ab876a02baccde0eea4e84"
+        },
+        {
+          "year": 2021,
+          "slot": 1,
+          "archive": "2021_7633份.zip",
+          "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+          "header_offset": 357071486,
+          "sha256": "0f2621d39407bb6c1366e9d0762c23d2c7ff0186ad3e32f7fae996f0fd9cec6a"
+        },
+        {
+          "year": 2022,
+          "slot": 1,
+          "archive": "2022_7368份.zip",
+          "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+          "header_offset": 928721218,
+          "sha256": "173b9329e5e7be03de6988e3e4856027c5fa18dad5a2223359f037f04e549f91"
+        },
+        {
+          "year": 2023,
+          "slot": 1,
+          "archive": "2023_6833份.zip",
+          "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+          "header_offset": 1101483693,
+          "sha256": "36c42b410ed00d045ba660cc106e86b4dad6592e3f12ad88f257b6a351e4a116"
+        },
+        {
+          "year": 2024,
+          "slot": 1,
+          "archive": "2024_6578份.zip",
+          "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+          "header_offset": 889637600,
+          "sha256": "e4998b59ab029e219c5117baccc4433f7774db150fcd33063acc4721e21c7d4c"
+        },
+        {
+          "year": 2025,
+          "slot": 1,
+          "archive": "2025_6518份.zip",
+          "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+          "header_offset": 345141510,
+          "sha256": "7cacb7a30b5350a134a6352527766c03da7e84db3d2dd089d07702daaecd72db"
+        },
+        {
+          "year": 2026,
+          "slot": 1,
+          "archive": "2026_807份.zip",
+          "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+          "header_offset": 82615135,
+          "sha256": "95ad1a494d65f1df1a533a057a682b1c5cf7b92dd512af22ea43b9f38f0b49fe"
+        }
+      ],
+      "scored": {
+        "version": "0.2.4",
+        "code_sha256": "3b1dfa33aa91e76c0f00c0494a0ddfb05d63f1680202a5ce7b2d9aa3436dbe3e",
+        "files": 8,
+        "statuses": {
+          "extracted": 23,
+          "not_applicable": 4,
+          "absent": 4,
+          "none": 5,
+          "omitted": 4
+        },
+        "review": [],
+        "errors": [],
+        "benchmarked_filings": 8,
+        "counts": {
+          "exact": 36,
+          "correct_absent": 4
+        },
+        "comparisons": [
+          {
+            "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+            "item": "1",
+            "reference": [
+              4912,
+              22762
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 17849,
+            "extracted_characters": 17849,
+            "reference_sha256": "dd5212f86d51ddf6be6f09279325c88c674d50e493f905040f3d0d261122a550",
+            "extracted_sha256": "dd5212f86d51ddf6be6f09279325c88c674d50e493f905040f3d0d261122a550"
+          },
+          {
+            "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+            "item": "1A",
+            "reference": {
+              "range": [
+                22762,
+                22801
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 38,
+            "extracted_characters": 38,
+            "reference_sha256": "28175074585180a1e2e5d7317c03e2024ce58ced1db442a8754daa1dc962d0d3",
+            "extracted_sha256": "28175074585180a1e2e5d7317c03e2024ce58ced1db442a8754daa1dc962d0d3"
+          },
+          {
+            "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                22801,
+                22853
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 51,
+            "extracted_characters": 51,
+            "reference_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+            "extracted_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc"
+          },
+          {
+            "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+            "item": "7",
+            "reference": [
+              25891,
+              28345
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 2453,
+            "extracted_characters": 2453,
+            "reference_sha256": "1e9d2d314d4ff7379784fb8a2a5dc6bc928cb60e6e7947fd7c00530f6446dbd1",
+            "extracted_sha256": "1e9d2d314d4ff7379784fb8a2a5dc6bc928cb60e6e7947fd7c00530f6446dbd1"
+          },
+          {
+            "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+            "item": "1",
+            "reference": [
+              5876,
+              80635
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 74758,
+            "extracted_characters": 74758,
+            "reference_sha256": "ed3e61445331be7239aaf58ebfc42f29e1e355819f127797ec433dd70758bb37",
+            "extracted_sha256": "ed3e61445331be7239aaf58ebfc42f29e1e355819f127797ec433dd70758bb37"
+          },
+          {
+            "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+            "item": "1A",
+            "reference": [
+              80635,
+              169521
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 88885,
+            "extracted_characters": 88885,
+            "reference_sha256": "e8f8f451edeb1fe47acd272f79f24ca4033a7fae63515e81b83ab09b94b53fd6",
+            "extracted_sha256": "e8f8f451edeb1fe47acd272f79f24ca4033a7fae63515e81b83ab09b94b53fd6"
+          },
+          {
+            "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                169521,
+                169582
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 60,
+            "extracted_characters": 60,
+            "reference_sha256": "9c8a8f97286497248739314d7d16e991f5b1c9eb0602afa08e03cdac819b9ac0",
+            "extracted_sha256": "9c8a8f97286497248739314d7d16e991f5b1c9eb0602afa08e03cdac819b9ac0"
+          },
+          {
+            "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+            "item": "7",
+            "reference": [
+              194165,
+              324859
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 130693,
+            "extracted_characters": 130693,
+            "reference_sha256": "423f24489f154013733706e6576a6294ece3e0ffb8c4bc82d496eadeb8904ec0",
+            "extracted_sha256": "423f24489f154013733706e6576a6294ece3e0ffb8c4bc82d496eadeb8904ec0"
+          },
+          {
+            "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+            "item": "1",
+            "reference": [
+              7630,
+              86923
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 79292,
+            "extracted_characters": 79292,
+            "reference_sha256": "43d8d5e12fb8e16ab237754c0d2aef40861c1e073cb1113ef59d25feb65ce283",
+            "extracted_sha256": "43d8d5e12fb8e16ab237754c0d2aef40861c1e073cb1113ef59d25feb65ce283"
+          },
+          {
+            "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+            "item": "1A",
+            "reference": [
+              86923,
+              136695
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 49771,
+            "extracted_characters": 49771,
+            "reference_sha256": "f819d23706c04c7a5277c0e5c01e2d6e17eea4c1bc204d6157f0adc43b4eda86",
+            "extracted_sha256": "f819d23706c04c7a5277c0e5c01e2d6e17eea4c1bc204d6157f0adc43b4eda86"
+          },
+          {
+            "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                136695,
+                136747
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 51,
+            "extracted_characters": 51,
+            "reference_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+            "extracted_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc"
+          },
+          {
+            "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+            "item": "7",
+            "reference": [
+              143411,
+              193138
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 49726,
+            "extracted_characters": 49726,
+            "reference_sha256": "c6d6bb8aef4e72261a86a503540285d468efc37491e3a172c0ccfd7733982998",
+            "extracted_sha256": "c6d6bb8aef4e72261a86a503540285d468efc37491e3a172c0ccfd7733982998"
+          },
+          {
+            "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+            "item": "1",
+            "reference": [
+              6868,
+              13281
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 6412,
+            "extracted_characters": 6412,
+            "reference_sha256": "a63a276cfaef9b8ce5bbf01f08dd9835b3c0f67b5dfaf9b0684e3b5ad489a9f7",
+            "extracted_sha256": "a63a276cfaef9b8ce5bbf01f08dd9835b3c0f67b5dfaf9b0684e3b5ad489a9f7"
+          },
+          {
+            "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+            "item": "1A",
+            "reference": [
+              13281,
+              25337
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 12055,
+            "extracted_characters": 12055,
+            "reference_sha256": "93a09a75617414fd3f3727f5e4f9d6ce6c617ec99863215926902c284290d84e",
+            "extracted_sha256": "93a09a75617414fd3f3727f5e4f9d6ce6c617ec99863215926902c284290d84e"
+          },
+          {
+            "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                25337,
+                25420
+              ],
+              "status": "not_applicable"
+            },
+            "status": "not_applicable",
+            "outcome": "exact",
+            "reference_characters": 82,
+            "extracted_characters": 82,
+            "reference_sha256": "35be51421c482d669aba78ec68cfb0c320a688f0a3ecd54d93bae833a59d4887",
+            "extracted_sha256": "35be51421c482d669aba78ec68cfb0c320a688f0a3ecd54d93bae833a59d4887"
+          },
+          {
+            "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+            "item": "7",
+            "reference": [
+              28287,
+              44300
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 16012,
+            "extracted_characters": 16012,
+            "reference_sha256": "d35d66edd548b52b48bc4da21e3a9e0371b150a7fd67f77a3bff6ab4bea119bd",
+            "extracted_sha256": "d35d66edd548b52b48bc4da21e3a9e0371b150a7fd67f77a3bff6ab4bea119bd"
+          },
+          {
+            "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+            "item": "1",
+            "reference": {
+              "range": [
+                42178,
+                42205
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 26,
+            "extracted_characters": 26,
+            "reference_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+            "extracted_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb"
+          },
+          {
+            "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+            "item": "1A",
+            "reference": {
+              "range": [
+                42205,
+                42237
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 31,
+            "extracted_characters": 31,
+            "reference_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+            "extracted_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670"
+          },
+          {
+            "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                42237,
+                42279
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 41,
+            "extracted_characters": 41,
+            "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+            "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+          },
+          {
+            "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+            "item": "1C",
+            "reference": {
+              "range": [
+                42279,
+                42312
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 32,
+            "extracted_characters": 32,
+            "reference_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+            "extracted_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c"
+          },
+          {
+            "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+            "item": "7",
+            "reference": {
+              "range": [
+                42581,
+                42685
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 103,
+            "extracted_characters": 103,
+            "reference_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+            "extracted_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8"
+          },
+          {
+            "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+            "item": "1",
+            "reference": [
+              14090,
+              62858
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 48767,
+            "extracted_characters": 48767,
+            "reference_sha256": "08c0c4e8ac9a4550d7c9027eb302dbec2c37b09838c95d3b8f26048374264d11",
+            "extracted_sha256": "08c0c4e8ac9a4550d7c9027eb302dbec2c37b09838c95d3b8f26048374264d11"
+          },
+          {
+            "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+            "item": "1A",
+            "reference": [
+              62858,
+              200602
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 137743,
+            "extracted_characters": 137743,
+            "reference_sha256": "16d3ee36681097070ae8d10c0dcf4165677284198c24daec96ee333511ef8bbd",
+            "extracted_sha256": "16d3ee36681097070ae8d10c0dcf4165677284198c24daec96ee333511ef8bbd"
+          },
+          {
+            "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                200602,
+                200643
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+            "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+          },
+          {
+            "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+            "item": "1C",
+            "reference": [
+              200643,
+              204860
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 4216,
+            "extracted_characters": 4216,
+            "reference_sha256": "08fd981efcf9cf1b541768d90745f7a4402f431487f73aea0f85e90ba0d065c6",
+            "extracted_sha256": "08fd981efcf9cf1b541768d90745f7a4402f431487f73aea0f85e90ba0d065c6"
+          },
+          {
+            "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+            "item": "7",
+            "reference": [
+              207137,
+              236365
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 29227,
+            "extracted_characters": 29227,
+            "reference_sha256": "83968fc8a934a94c93e6dde7df5a52ad707519433f599ed11c11b3d2046becc0",
+            "extracted_sha256": "83968fc8a934a94c93e6dde7df5a52ad707519433f599ed11c11b3d2046becc0"
+          },
+          {
+            "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+            "item": "1",
+            "reference": [
+              9561,
+              37352
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 27790,
+            "extracted_characters": 27790,
+            "reference_sha256": "49efa25df4247d47eccb6122fd717c3efdae4c7493c678f53ec4e1fdf218cbb5",
+            "extracted_sha256": "49efa25df4247d47eccb6122fd717c3efdae4c7493c678f53ec4e1fdf218cbb5"
+          },
+          {
+            "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+            "item": "1A",
+            "reference": [
+              37352,
+              85653
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 48300,
+            "extracted_characters": 48300,
+            "reference_sha256": "da36222ffe7c04adf237f0b75be46befb35f07e083d3e7e9ff3fa3811ae20d44",
+            "extracted_sha256": "da36222ffe7c04adf237f0b75be46befb35f07e083d3e7e9ff3fa3811ae20d44"
+          },
+          {
+            "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                85653,
+                85694
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+            "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+          },
+          {
+            "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+            "item": "1C",
+            "reference": [
+              85694,
+              92218
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 6523,
+            "extracted_characters": 6523,
+            "reference_sha256": "239fdd0a22021ddec81eac87735f465d73bd3a820598e7af2f3cfb667136a897",
+            "extracted_sha256": "239fdd0a22021ddec81eac87735f465d73bd3a820598e7af2f3cfb667136a897"
+          },
+          {
+            "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+            "item": "7",
+            "reference": [
+              97669,
+              170333
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 72663,
+            "extracted_characters": 72663,
+            "reference_sha256": "8cbdda83838a28b46f824c3d9e0e5ade1fb1d7d6be41efc23728e1d25f5c87c4",
+            "extracted_sha256": "8cbdda83838a28b46f824c3d9e0e5ade1fb1d7d6be41efc23728e1d25f5c87c4"
+          },
+          {
+            "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+            "item": "1",
+            "reference": [
+              11980,
+              113343
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 101362,
+            "extracted_characters": 101362,
+            "reference_sha256": "915a99a601ec6c95e8884bc9cb953ecac272ad333384c32be627342204b8fd4e",
+            "extracted_sha256": "915a99a601ec6c95e8884bc9cb953ecac272ad333384c32be627342204b8fd4e"
+          },
+          {
+            "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+            "item": "1A",
+            "reference": [
+              113343,
+              295365
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 182021,
+            "extracted_characters": 182021,
+            "reference_sha256": "e7b432adf1b7e436cc4b911ca8bdd82fc0af9ca3a06f339edc0b71be634efcf1",
+            "extracted_sha256": "e7b432adf1b7e436cc4b911ca8bdd82fc0af9ca3a06f339edc0b71be634efcf1"
+          },
+          {
+            "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                295365,
+                295406
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+            "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+          },
+          {
+            "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+            "item": "1C",
+            "reference": [
+              295406,
+              298902
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 3495,
+            "extracted_characters": 3495,
+            "reference_sha256": "c227702ebd3393a8610360ba4eeebfab467edbb0a7da7191280a6149eab4df23",
+            "extracted_sha256": "c227702ebd3393a8610360ba4eeebfab467edbb0a7da7191280a6149eab4df23"
+          },
+          {
+            "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+            "item": "7",
+            "reference": [
+              324564,
+              511534
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 186969,
+            "extracted_characters": 186969,
+            "reference_sha256": "15151e10ad4df76264c6f8c9b14868343d34d41ea3779188ab8ad579f5fd81a9",
+            "extracted_sha256": "15151e10ad4df76264c6f8c9b14868343d34d41ea3779188ab8ad579f5fd81a9"
+          }
+        ]
+      }
+    },
+    {
+      "group": "final_holdout",
+      "seed_plus_fiscal_year": 6109235,
+      "manifest": [
+        {
+          "year": 2019,
+          "slot": 1,
+          "archive": "2019_6685份.zip",
+          "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+          "header_offset": 1325360009,
+          "sha256": "c2a63e3ee6e77220d792afdab4738486f7cd7d9d4ae900a1de7e8411a425593d"
+        },
+        {
+          "year": 2020,
+          "slot": 1,
+          "archive": "2020_6904份.zip",
+          "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+          "header_offset": 636497877,
+          "sha256": "633898e7f2e938c9c923a950c3ab801ec8b1a5affd5b5c2b4480c0daa29044ef"
+        },
+        {
+          "year": 2021,
+          "slot": 1,
+          "archive": "2021_7633份.zip",
+          "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+          "header_offset": 1183877247,
+          "sha256": "05e39b670af37122619b4c0bf7d90c3e6c48699194edf04a724064d8537a59df"
+        },
+        {
+          "year": 2022,
+          "slot": 1,
+          "archive": "2022_7368份.zip",
+          "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+          "header_offset": 1721544699,
+          "sha256": "dd38a213677077fee92a31ad57f01eb5e92b36f7fa07001fdaaa700346e37111"
+        },
+        {
+          "year": 2023,
+          "slot": 1,
+          "archive": "2023_6833份.zip",
+          "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+          "header_offset": 936792186,
+          "sha256": "95d12aafcb50eb7d5ef89f98d63f3ad8fd36b1ff075676bf90870eeb59392694"
+        },
+        {
+          "year": 2024,
+          "slot": 1,
+          "archive": "2024_6578份.zip",
+          "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+          "header_offset": 1265169430,
+          "sha256": "3b036cc3f98197b7adcbc1fb02f5217f06503bb1bd81c68e0273c1dd3ec35e4e"
+        },
+        {
+          "year": 2025,
+          "slot": 1,
+          "archive": "2025_6518份.zip",
+          "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+          "header_offset": 1354094542,
+          "sha256": "b395a591b35bbb83c10b62accaa8808814653383a87737abfbb85c8d3431c5b4"
+        },
+        {
+          "year": 2026,
+          "slot": 1,
+          "archive": "2026_807份.zip",
+          "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+          "header_offset": 37217052,
+          "sha256": "c19e89f251c9d0d64ff965bdbe48cbcc2f88524a55357fafa1e5d3629ca32455"
+        }
+      ],
+      "scored": {
+        "version": "0.2.4",
+        "code_sha256": "3b1dfa33aa91e76c0f00c0494a0ddfb05d63f1680202a5ce7b2d9aa3436dbe3e",
+        "files": 8,
+        "statuses": {
+          "omitted": 3,
+          "none": 8,
+          "absent": 5,
+          "extracted": 24
+        },
+        "review": [],
+        "errors": [],
+        "benchmarked_filings": 8,
+        "counts": {
+          "exact": 35,
+          "correct_absent": 5
+        },
+        "comparisons": [
+          {
+            "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+            "item": "1",
+            "reference": {
+              "range": [
+                29184,
+                29211
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 26,
+            "extracted_characters": 26,
+            "reference_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+            "extracted_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb"
+          },
+          {
+            "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+            "item": "1A",
+            "reference": {
+              "range": [
+                29211,
+                29243
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 31,
+            "extracted_characters": 31,
+            "reference_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+            "extracted_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670"
+          },
+          {
+            "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                29243,
+                29285
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 41,
+            "extracted_characters": 41,
+            "reference_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+            "extracted_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526"
+          },
+          {
+            "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+            "item": "7",
+            "reference": {
+              "range": [
+                29576,
+                29680
+              ],
+              "status": "omitted"
+            },
+            "status": "omitted",
+            "outcome": "exact",
+            "reference_characters": 103,
+            "extracted_characters": 103,
+            "reference_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+            "extracted_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8"
+          },
+          {
+            "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+            "item": "1",
+            "reference": [
+              13000,
+              76340
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 63339,
+            "extracted_characters": 63339,
+            "reference_sha256": "fc2b453f53b634ab73c2ab8e1a7951f7b20e38b5bef37221642b2d728c1e5ab9",
+            "extracted_sha256": "fc2b453f53b634ab73c2ab8e1a7951f7b20e38b5bef37221642b2d728c1e5ab9"
+          },
+          {
+            "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+            "item": "1A",
+            "reference": [
+              76340,
+              189805
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 113464,
+            "extracted_characters": 113464,
+            "reference_sha256": "37f4c738d86c4ead81aba96ee9790134f81360efc7e4e967e03aa14ba41271fe",
+            "extracted_sha256": "37f4c738d86c4ead81aba96ee9790134f81360efc7e4e967e03aa14ba41271fe"
+          },
+          {
+            "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                189805,
+                189846
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+            "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+          },
+          {
+            "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+            "item": "7",
+            "reference": [
+              194883,
+              235807
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 40923,
+            "extracted_characters": 40923,
+            "reference_sha256": "5344c9072ce10b33c19c878b3471833deaf2610dfb810a17dd88d239c9ed6293",
+            "extracted_sha256": "5344c9072ce10b33c19c878b3471833deaf2610dfb810a17dd88d239c9ed6293"
+          },
+          {
+            "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+            "item": "1",
+            "reference": [
+              13702,
+              75685
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 61982,
+            "extracted_characters": 61982,
+            "reference_sha256": "fe2824ec75f9f3c0fc3df6e6aa55d12c6fb2849e7b7a598f58a2c8b4dc5cac1a",
+            "extracted_sha256": "fe2824ec75f9f3c0fc3df6e6aa55d12c6fb2849e7b7a598f58a2c8b4dc5cac1a"
+          },
+          {
+            "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+            "item": "1A",
+            "reference": [
+              75685,
+              143725
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 68039,
+            "extracted_characters": 68039,
+            "reference_sha256": "21d8e348008a013b718eb4f93ce4f8c4b3244a55e0856a069b64064af25fd4e4",
+            "extracted_sha256": "21d8e348008a013b718eb4f93ce4f8c4b3244a55e0856a069b64064af25fd4e4"
+          },
+          {
+            "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                143725,
+                143766
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "302205709f88051cc1fbd0552929abf39dfc44c73923dd9683232000acac79bd",
+            "extracted_sha256": "302205709f88051cc1fbd0552929abf39dfc44c73923dd9683232000acac79bd"
+          },
+          {
+            "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+            "item": "7",
+            "reference": [
+              148685,
+              241954
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 93268,
+            "extracted_characters": 93268,
+            "reference_sha256": "dceb145a88bbc384452cd70013d8d0f5f95f6d489e84ddba48a6dc344dba8c29",
+            "extracted_sha256": "dceb145a88bbc384452cd70013d8d0f5f95f6d489e84ddba48a6dc344dba8c29"
+          },
+          {
+            "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+            "item": "1",
+            "reference": [
+              12219,
+              158379
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 146159,
+            "extracted_characters": 146159,
+            "reference_sha256": "7aa6fb6c642b9c62910a80bb10bf49727d5daa86a1ba409061182173d299dd4b",
+            "extracted_sha256": "7aa6fb6c642b9c62910a80bb10bf49727d5daa86a1ba409061182173d299dd4b"
+          },
+          {
+            "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+            "item": "1A",
+            "reference": [
+              158379,
+              369494
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 211114,
+            "extracted_characters": 211114,
+            "reference_sha256": "c4ab5c07c1d8f3fdb7e7b0c86ab4574d6db6692c202826bd28d7b15d743a60eb",
+            "extracted_sha256": "c4ab5c07c1d8f3fdb7e7b0c86ab4574d6db6692c202826bd28d7b15d743a60eb"
+          },
+          {
+            "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                369494,
+                369536
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 41,
+            "extracted_characters": 41,
+            "reference_sha256": "d238a80fc1f226f3ec792657773c70bf8b5c908a3f54492d09310c57432f5a8b",
+            "extracted_sha256": "d238a80fc1f226f3ec792657773c70bf8b5c908a3f54492d09310c57432f5a8b"
+          },
+          {
+            "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+            "item": "7",
+            "reference": [
+              376446,
+              430737
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 54290,
+            "extracted_characters": 54290,
+            "reference_sha256": "3aa11e8b7b2f7486e5af6176568b958b70e58dc58a912eee9415a1c57a21960a",
+            "extracted_sha256": "3aa11e8b7b2f7486e5af6176568b958b70e58dc58a912eee9415a1c57a21960a"
+          },
+          {
+            "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+            "item": "1",
+            "reference": [
+              5937,
+              52665
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 46727,
+            "extracted_characters": 46727,
+            "reference_sha256": "16a0ff9f822b26ea1dce57dbb0da6fa9f3cc9f3ee7df8eed35880f6bbfbc756f",
+            "extracted_sha256": "16a0ff9f822b26ea1dce57dbb0da6fa9f3cc9f3ee7df8eed35880f6bbfbc756f"
+          },
+          {
+            "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+            "item": "1A",
+            "reference": [
+              52665,
+              130045
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 77379,
+            "extracted_characters": 77379,
+            "reference_sha256": "fa9669d03d9510d91c8565bc843861b02b06c5379884090d732123aa87946cbf",
+            "extracted_sha256": "fa9669d03d9510d91c8565bc843861b02b06c5379884090d732123aa87946cbf"
+          },
+          {
+            "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                130045,
+                130086
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+            "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+          },
+          {
+            "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+            "item": "1C",
+            "reference": null,
+            "status": "absent",
+            "outcome": "correct_absent"
+          },
+          {
+            "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+            "item": "7",
+            "reference": [
+              139566,
+              247413
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 107846,
+            "extracted_characters": 107846,
+            "reference_sha256": "ed2a66b34fb5a10417b56822428cd721754f0534ee9a1a9be9bd27b397286957",
+            "extracted_sha256": "ed2a66b34fb5a10417b56822428cd721754f0534ee9a1a9be9bd27b397286957"
+          },
+          {
+            "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+            "item": "1",
+            "reference": [
+              11346,
+              157696
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 146349,
+            "extracted_characters": 146349,
+            "reference_sha256": "c6764ec2ac8f13cd89983ace83f6a46453739f071f1de781a0ede75c2a2848ef",
+            "extracted_sha256": "c6764ec2ac8f13cd89983ace83f6a46453739f071f1de781a0ede75c2a2848ef"
+          },
+          {
+            "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+            "item": "1A",
+            "reference": [
+              157696,
+              507685
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 349988,
+            "extracted_characters": 349988,
+            "reference_sha256": "e25b53e28ece3d9ebe0df9fd4f28b9942c5c2ecd40831f5ad3b8e9c2d50ad413",
+            "extracted_sha256": "e25b53e28ece3d9ebe0df9fd4f28b9942c5c2ecd40831f5ad3b8e9c2d50ad413"
+          },
+          {
+            "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                507685,
+                507726
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+            "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+          },
+          {
+            "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+            "item": "1C",
+            "reference": [
+              507726,
+              512741
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 5014,
+            "extracted_characters": 5014,
+            "reference_sha256": "85b2a7459dca6d98b34d79c353fa91a81ee6e0f4c9c11db3644524cfc020a31b",
+            "extracted_sha256": "85b2a7459dca6d98b34d79c353fa91a81ee6e0f4c9c11db3644524cfc020a31b"
+          },
+          {
+            "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+            "item": "7",
+            "reference": [
+              515550,
+              560305
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 44754,
+            "extracted_characters": 44754,
+            "reference_sha256": "b38a2686d3be0c1add58e40c38c30593649a46b2c470d5cb5e1057faecd220ab",
+            "extracted_sha256": "b38a2686d3be0c1add58e40c38c30593649a46b2c470d5cb5e1057faecd220ab"
+          },
+          {
+            "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+            "item": "1",
+            "reference": [
+              25265,
+              82890
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 57624,
+            "extracted_characters": 57624,
+            "reference_sha256": "15c083f41f72b8764a6f1e96d5f6502387792fca6f0615c342758e06ada1694a",
+            "extracted_sha256": "15c083f41f72b8764a6f1e96d5f6502387792fca6f0615c342758e06ada1694a"
+          },
+          {
+            "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+            "item": "1A",
+            "reference": [
+              82890,
+              187644
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 104753,
+            "extracted_characters": 104753,
+            "reference_sha256": "7b2e70f691a36a1effc964cb1318814866e259dafdd154608f0428af63aab0ff",
+            "extracted_sha256": "7b2e70f691a36a1effc964cb1318814866e259dafdd154608f0428af63aab0ff"
+          },
+          {
+            "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                187644,
+                187684
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 39,
+            "extracted_characters": 39,
+            "reference_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+            "extracted_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454"
+          },
+          {
+            "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+            "item": "1C",
+            "reference": [
+              187684,
+              193037
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 5352,
+            "extracted_characters": 5352,
+            "reference_sha256": "44dedae4eb0192dc506c044cceea7c70583bf4dd84feaaabe41cc4098965c082",
+            "extracted_sha256": "44dedae4eb0192dc506c044cceea7c70583bf4dd84feaaabe41cc4098965c082"
+          },
+          {
+            "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+            "item": "7",
+            "reference": [
+              195032,
+              264668
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 69635,
+            "extracted_characters": 69635,
+            "reference_sha256": "8b6038fd24570b6394111ef80461a61c9adffd911c6b2a65a02afdb378da8603",
+            "extracted_sha256": "8b6038fd24570b6394111ef80461a61c9adffd911c6b2a65a02afdb378da8603"
+          },
+          {
+            "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+            "item": "1",
+            "reference": [
+              16896,
+              63097
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 46200,
+            "extracted_characters": 46200,
+            "reference_sha256": "9d50d466d202c7674a89372e9d72fc25fe1bd69288e4b9729bde51c2883b6de1",
+            "extracted_sha256": "9d50d466d202c7674a89372e9d72fc25fe1bd69288e4b9729bde51c2883b6de1"
+          },
+          {
+            "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+            "item": "1A",
+            "reference": [
+              63097,
+              146959
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 83861,
+            "extracted_characters": 83861,
+            "reference_sha256": "888de13634f1b89a18d7018a438aa634a7038dd9587fbe6021939dc687f5c4bd",
+            "extracted_sha256": "888de13634f1b89a18d7018a438aa634a7038dd9587fbe6021939dc687f5c4bd"
+          },
+          {
+            "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+            "item": "1B",
+            "reference": {
+              "range": [
+                146959,
+                147000
+              ],
+              "status": "none"
+            },
+            "status": "none",
+            "outcome": "exact",
+            "reference_characters": 40,
+            "extracted_characters": 40,
+            "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+            "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+          },
+          {
+            "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+            "item": "1C",
+            "reference": [
+              147000,
+              154966
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 7965,
+            "extracted_characters": 7965,
+            "reference_sha256": "025342733ff9545e93eaa72fa314d56e249e7962f24bbb52ec21ce29114a24d3",
+            "extracted_sha256": "025342733ff9545e93eaa72fa314d56e249e7962f24bbb52ec21ce29114a24d3"
+          },
+          {
+            "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+            "item": "7",
+            "reference": [
+              166060,
+              236918
+            ],
+            "status": "extracted",
+            "outcome": "exact",
+            "reference_characters": 70857,
+            "extracted_characters": 70857,
+            "reference_sha256": "72b179966bf52ceae14d5e2ae71919f6570d4850b688e3738b6a611a906db7b4",
+            "extracted_sha256": "72b179966bf52ceae14d5e2ae71919f6570d4850b688e3738b6a611a906db7b4"
+          }
+        ]
+      }
+    }
+  ]
+}

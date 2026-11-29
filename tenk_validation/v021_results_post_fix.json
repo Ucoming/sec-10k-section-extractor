@@ -1,0 +1,1176 @@
+{
+  "group": "post_fix",
+  "counts": {
+    "exact": 38,
+    "correct_absent": 27
+  },
+  "errors": {
+    "r2025_1": {
+      "edgartools": "timeout after 35 seconds"
+    }
+  },
+  "rows": [
+    {
+      "key": "r1993_1",
+      "year": 1993,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        1929,
+        7250
+      ],
+      "offsets": [
+        2156,
+        7685
+      ],
+      "outcome": "exact",
+      "reference_characters": 5320,
+      "extracted_characters": 5320,
+      "reference_sha256": "3f78f38e6aa2f7d647480631a392ad9c3671a19d3c5dc4d9a428f96418ed908d",
+      "extracted_sha256": "3f78f38e6aa2f7d647480631a392ad9c3671a19d3c5dc4d9a428f96418ed908d"
+    },
+    {
+      "key": "r1993_1",
+      "year": 1993,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1993_1",
+      "year": 1993,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1993_1",
+      "year": 1993,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1993_1",
+      "year": 1993,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        7545,
+        8191
+      ],
+      "offsets": [
+        8007,
+        8683
+      ],
+      "outcome": "exact",
+      "reference_characters": 645,
+      "extracted_characters": 645,
+      "reference_sha256": "5e150b4a440cefc3269f5261fcc30337d5563f37d5d3febeb499e76972048415",
+      "extracted_sha256": "5e150b4a440cefc3269f5261fcc30337d5563f37d5d3febeb499e76972048415"
+    },
+    {
+      "key": "r1994_1",
+      "year": 1994,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        3388,
+        23357
+      ],
+      "offsets": [
+        3503,
+        23547
+      ],
+      "outcome": "exact",
+      "reference_characters": 19968,
+      "extracted_characters": 19968,
+      "reference_sha256": "e40d5ee608813683c3cec24157497a1f827d0f1bea8a93549e10d3ecc01e615e",
+      "extracted_sha256": "e40d5ee608813683c3cec24157497a1f827d0f1bea8a93549e10d3ecc01e615e"
+    },
+    {
+      "key": "r1994_1",
+      "year": 1994,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1994_1",
+      "year": 1994,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1994_1",
+      "year": 1994,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1994_1",
+      "year": 1994,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        58065,
+        87529
+      ],
+      "offsets": [
+        67588,
+        102319
+      ],
+      "outcome": "exact",
+      "reference_characters": 29463,
+      "extracted_characters": 29463,
+      "reference_sha256": "c77d6c40c61f10a596252d55c0bbf5d535a7374372be11c1a7f20e697b93147f",
+      "extracted_sha256": "c77d6c40c61f10a596252d55c0bbf5d535a7374372be11c1a7f20e697b93147f"
+    },
+    {
+      "key": "r1995_1",
+      "year": 1995,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        2223,
+        2245
+      ],
+      "offsets": [
+        2405,
+        2432
+      ],
+      "outcome": "exact",
+      "reference_characters": 21,
+      "extracted_characters": 21,
+      "reference_sha256": "b2b5d0b263a52b0978d55643c388ac0268c85e5cbeeb732667ae3e79bc80b592",
+      "extracted_sha256": "b2b5d0b263a52b0978d55643c388ac0268c85e5cbeeb732667ae3e79bc80b592"
+    },
+    {
+      "key": "r1995_1",
+      "year": 1995,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1995_1",
+      "year": 1995,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1995_1",
+      "year": 1995,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1995_1",
+      "year": 1995,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        2519,
+        2637
+      ],
+      "offsets": [
+        2765,
+        2890
+      ],
+      "outcome": "exact",
+      "reference_characters": 117,
+      "extracted_characters": 117,
+      "reference_sha256": "8b7a12e0327f6a0a5c4db520cadd1fa5f4df2a6703852a9be321d6a78d7b43c4",
+      "extracted_sha256": "8b7a12e0327f6a0a5c4db520cadd1fa5f4df2a6703852a9be321d6a78d7b43c4"
+    },
+    {
+      "key": "r1996_1",
+      "year": 1996,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        2134,
+        3182
+      ],
+      "offsets": [
+        2429,
+        3511
+      ],
+      "outcome": "exact",
+      "reference_characters": 1047,
+      "extracted_characters": 1047,
+      "reference_sha256": "07bd173c02e244837c16194a6428880362149a772a9071ed4769aaf9851a555d",
+      "extracted_sha256": "07bd173c02e244837c16194a6428880362149a772a9071ed4769aaf9851a555d"
+    },
+    {
+      "key": "r1996_1",
+      "year": 1996,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1996_1",
+      "year": 1996,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1996_1",
+      "year": 1996,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1996_1",
+      "year": 1996,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        9823,
+        10974
+      ],
+      "offsets": [
+        10740,
+        11907
+      ],
+      "outcome": "exact",
+      "reference_characters": 1150,
+      "extracted_characters": 1150,
+      "reference_sha256": "115f72ca4c35be4e6adfa2b278658c336967e367fbaa1d0b92c846ec83a3d55e",
+      "extracted_sha256": "115f72ca4c35be4e6adfa2b278658c336967e367fbaa1d0b92c846ec83a3d55e"
+    },
+    {
+      "key": "r1997_1",
+      "year": 1997,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        3430,
+        6659
+      ],
+      "offsets": [
+        4241,
+        7547
+      ],
+      "outcome": "exact",
+      "reference_characters": 3228,
+      "extracted_characters": 3228,
+      "reference_sha256": "02840aca2f079491847ddddbd67d05f67fca73e0002c013fe45fc4a0e6fb3059",
+      "extracted_sha256": "02840aca2f079491847ddddbd67d05f67fca73e0002c013fe45fc4a0e6fb3059"
+    },
+    {
+      "key": "r1997_1",
+      "year": 1997,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1997_1",
+      "year": 1997,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1997_1",
+      "year": 1997,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1997_1",
+      "year": 1997,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        10750,
+        23839
+      ],
+      "offsets": [
+        12972,
+        26366
+      ],
+      "outcome": "exact",
+      "reference_characters": 13088,
+      "extracted_characters": 13088,
+      "reference_sha256": "77b919587167ebdd1794a5cb0aa76adb04de6692c01d014f88a09f341afe162c",
+      "extracted_sha256": "77b919587167ebdd1794a5cb0aa76adb04de6692c01d014f88a09f341afe162c"
+    },
+    {
+      "key": "r1998_1",
+      "year": 1998,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        2137,
+        3185
+      ],
+      "offsets": [
+        2432,
+        3514
+      ],
+      "outcome": "exact",
+      "reference_characters": 1047,
+      "extracted_characters": 1047,
+      "reference_sha256": "07bd173c02e244837c16194a6428880362149a772a9071ed4769aaf9851a555d",
+      "extracted_sha256": "07bd173c02e244837c16194a6428880362149a772a9071ed4769aaf9851a555d"
+    },
+    {
+      "key": "r1998_1",
+      "year": 1998,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1998_1",
+      "year": 1998,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1998_1",
+      "year": 1998,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1998_1",
+      "year": 1998,
+      "group": "post_fix",
+      "format": "plain_text",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        6193,
+        7346
+      ],
+      "offsets": [
+        7050,
+        8219
+      ],
+      "outcome": "exact",
+      "reference_characters": 1152,
+      "extracted_characters": 1152,
+      "reference_sha256": "4ac73524fe4a2666992a68386c6baf90e3687089ef7bbf7275b6a8b4721dac00",
+      "extracted_sha256": "4ac73524fe4a2666992a68386c6baf90e3687089ef7bbf7275b6a8b4721dac00"
+    },
+    {
+      "key": "r1999_1",
+      "year": 1999,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        3748,
+        65732
+      ],
+      "offsets": [
+        4185,
+        88731
+      ],
+      "outcome": "exact",
+      "reference_characters": 61983,
+      "extracted_characters": 61983,
+      "reference_sha256": "d4b0d6d1b9b3c15d259dbeb0aac5efd58002bb377af0d68c6471746b7a90473f",
+      "extracted_sha256": "d4b0d6d1b9b3c15d259dbeb0aac5efd58002bb377af0d68c6471746b7a90473f"
+    },
+    {
+      "key": "r1999_1",
+      "year": 1999,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1999_1",
+      "year": 1999,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1999_1",
+      "year": 1999,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r1999_1",
+      "year": 1999,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "incorporated_by_reference",
+      "method": "toc_anchor",
+      "expected_range": [
+        69424,
+        69796
+      ],
+      "offsets": [
+        92484,
+        92864
+      ],
+      "outcome": "exact",
+      "reference_characters": 371,
+      "extracted_characters": 371,
+      "reference_sha256": "72b148d0ddaba97bdf2c8069ee47a463c48f8ec929112a10b6e5bb24e631b1c3",
+      "extracted_sha256": "72b148d0ddaba97bdf2c8069ee47a463c48f8ec929112a10b6e5bb24e631b1c3"
+    },
+    {
+      "key": "r2002_1",
+      "year": 2002,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        4014,
+        33279
+      ],
+      "offsets": [
+        4498,
+        35702
+      ],
+      "outcome": "exact",
+      "reference_characters": 29264,
+      "extracted_characters": 29264,
+      "reference_sha256": "99997bc9002d5ac783189d95a40f556bd3010d64a7267f88c9872ede80ee5168",
+      "extracted_sha256": "99997bc9002d5ac783189d95a40f556bd3010d64a7267f88c9872ede80ee5168"
+    },
+    {
+      "key": "r2002_1",
+      "year": 2002,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r2002_1",
+      "year": 2002,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r2002_1",
+      "year": 2002,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r2002_1",
+      "year": 2002,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        39295,
+        66026
+      ],
+      "offsets": [
+        47447,
+        75281
+      ],
+      "outcome": "exact",
+      "reference_characters": 26730,
+      "extracted_characters": 26730,
+      "reference_sha256": "98982d277611315b1c7c1b1986a29890e69591302330122b29b865db13e5f7e2",
+      "extracted_sha256": "98982d277611315b1c7c1b1986a29890e69591302330122b29b865db13e5f7e2"
+    },
+    {
+      "key": "r2008_1",
+      "year": 2008,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        9058,
+        60989
+      ],
+      "offsets": [
+        11016,
+        67361
+      ],
+      "outcome": "exact",
+      "reference_characters": 51930,
+      "extracted_characters": 51930,
+      "reference_sha256": "e15c2a6259ac546e202df3a9b91188da450d290d1afbb4764fdddb4e7f5282c8",
+      "extracted_sha256": "e15c2a6259ac546e202df3a9b91188da450d290d1afbb4764fdddb4e7f5282c8"
+    },
+    {
+      "key": "r2008_1",
+      "year": 2008,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        60989,
+        103114
+      ],
+      "offsets": [
+        67361,
+        111026
+      ],
+      "outcome": "exact",
+      "reference_characters": 42124,
+      "extracted_characters": 42124,
+      "reference_sha256": "675294559c886eee609cb5cd89e8a3b543468d382acf09702581257fef1ae79b",
+      "extracted_sha256": "675294559c886eee609cb5cd89e8a3b543468d382acf09702581257fef1ae79b"
+    },
+    {
+      "key": "r2008_1",
+      "year": 2008,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "toc_anchor",
+      "expected_range": [
+        103114,
+        103155
+      ],
+      "offsets": [
+        111026,
+        111079
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+      "extracted_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3"
+    },
+    {
+      "key": "r2008_1",
+      "year": 2008,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r2008_1",
+      "year": 2008,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        136012,
+        299856
+      ],
+      "offsets": [
+        153161,
+        326997
+      ],
+      "outcome": "exact",
+      "reference_characters": 163843,
+      "extracted_characters": 163843,
+      "reference_sha256": "9a924c809b1f45e813f6f71417d26ba65110bb4d85b68f2eb2b1f3be5400add9",
+      "extracted_sha256": "9a924c809b1f45e813f6f71417d26ba65110bb4d85b68f2eb2b1f3be5400add9"
+    },
+    {
+      "key": "r2018_1",
+      "year": 2018,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        10674,
+        139831
+      ],
+      "offsets": [
+        12033,
+        143848
+      ],
+      "outcome": "exact",
+      "reference_characters": 129156,
+      "extracted_characters": 129156,
+      "reference_sha256": "0638abd1bfe33d43dcdb90611fd6ab64dfcf2784d99f4026697a637ca80d1437",
+      "extracted_sha256": "0638abd1bfe33d43dcdb90611fd6ab64dfcf2784d99f4026697a637ca80d1437"
+    },
+    {
+      "key": "r2018_1",
+      "year": 2018,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        139831,
+        277942
+      ],
+      "offsets": [
+        143848,
+        284015
+      ],
+      "outcome": "exact",
+      "reference_characters": 138110,
+      "extracted_characters": 138110,
+      "reference_sha256": "edbf87d5d3c0a98586a33e33947e90be5e30389ed7b9c1a5ead1ae855fa31d46",
+      "extracted_sha256": "edbf87d5d3c0a98586a33e33947e90be5e30389ed7b9c1a5ead1ae855fa31d46"
+    },
+    {
+      "key": "r2018_1",
+      "year": 2018,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "toc_anchor",
+      "expected_range": [
+        277942,
+        277993
+      ],
+      "offsets": [
+        284015,
+        284081
+      ],
+      "outcome": "exact",
+      "reference_characters": 50,
+      "extracted_characters": 50,
+      "reference_sha256": "060877153f837bfc24eb38830910e06ecebeb3a59c8b68be534b706f030c155c",
+      "extracted_sha256": "060877153f837bfc24eb38830910e06ecebeb3a59c8b68be534b706f030c155c"
+    },
+    {
+      "key": "r2018_1",
+      "year": 2018,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r2018_1",
+      "year": 2018,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "toc_anchor",
+      "expected_range": [
+        285250,
+        351354
+      ],
+      "offsets": [
+        293222,
+        367568
+      ],
+      "outcome": "exact",
+      "reference_characters": 66103,
+      "extracted_characters": 66103,
+      "reference_sha256": "4832d0a6a8ca4d28e705c697c5e1dc72deab5211edec60f557d8a434840b782d",
+      "extracted_sha256": "4832d0a6a8ca4d28e705c697c5e1dc72deab5211edec60f557d8a434840b782d"
+    },
+    {
+      "key": "r2019_1",
+      "year": 2019,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        8056,
+        24093
+      ],
+      "offsets": [
+        9211,
+        27504
+      ],
+      "outcome": "exact",
+      "reference_characters": 16036,
+      "extracted_characters": 16036,
+      "reference_sha256": "2c6de8861a28270121212f60832a5afbd3bbb1b9ab81d9d3e69267c940ca4eff",
+      "extracted_sha256": "2c6de8861a28270121212f60832a5afbd3bbb1b9ab81d9d3e69267c940ca4eff"
+    },
+    {
+      "key": "r2019_1",
+      "year": 2019,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        24093,
+        24279
+      ],
+      "offsets": [
+        27504,
+        27702
+      ],
+      "outcome": "exact",
+      "reference_characters": 185,
+      "extracted_characters": 185,
+      "reference_sha256": "e59c0d937656f73d31b486706f7e6686d3349ca468793e31bf40a6c08746ae2d",
+      "extracted_sha256": "e59c0d937656f73d31b486706f7e6686d3349ca468793e31bf40a6c08746ae2d"
+    },
+    {
+      "key": "r2019_1",
+      "year": 2019,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        24279,
+        24478
+      ],
+      "offsets": [
+        27702,
+        27913
+      ],
+      "outcome": "exact",
+      "reference_characters": 198,
+      "extracted_characters": 198,
+      "reference_sha256": "37c0e723f9f34485171e61813462ba928535fb0dc2389994abee45ef1af0d939",
+      "extracted_sha256": "37c0e723f9f34485171e61813462ba928535fb0dc2389994abee45ef1af0d939"
+    },
+    {
+      "key": "r2019_1",
+      "year": 2019,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "absent",
+      "method": null,
+      "expected_range": null,
+      "offsets": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "key": "r2019_1",
+      "year": 2019,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        30622,
+        47101
+      ],
+      "offsets": [
+        34271,
+        51533
+      ],
+      "outcome": "exact",
+      "reference_characters": 16478,
+      "extracted_characters": 16478,
+      "reference_sha256": "cdf07d6e9f849f219e192c607fdb1c0f55dba1e49ffae4eb4522b8b9632ba746",
+      "extracted_sha256": "cdf07d6e9f849f219e192c607fdb1c0f55dba1e49ffae4eb4522b8b9632ba746"
+    },
+    {
+      "key": "r2023_1",
+      "year": 2023,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        9853,
+        48757
+      ],
+      "offsets": [
+        10385,
+        49558
+      ],
+      "outcome": "exact",
+      "reference_characters": 38903,
+      "extracted_characters": 38903,
+      "reference_sha256": "d94c5c567283dc2c0696f487e7b8fbff848d946335a3bb892847ea027e42080e",
+      "extracted_sha256": "d94c5c567283dc2c0696f487e7b8fbff848d946335a3bb892847ea027e42080e"
+    },
+    {
+      "key": "r2023_1",
+      "year": 2023,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        48764,
+        197236
+      ],
+      "offsets": [
+        49573,
+        198781
+      ],
+      "outcome": "exact",
+      "reference_characters": 148471,
+      "extracted_characters": 148471,
+      "reference_sha256": "7520a2aab48928eb36c70e7ffe18345b691d431663bff2055be1a0938c9d451b",
+      "extracted_sha256": "7520a2aab48928eb36c70e7ffe18345b691d431663bff2055be1a0938c9d451b"
+    },
+    {
+      "key": "r2023_1",
+      "year": 2023,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "not_applicable",
+      "method": "number_and_caption",
+      "expected_range": [
+        197236,
+        197288
+      ],
+      "offsets": [
+        198781,
+        198838
+      ],
+      "outcome": "exact",
+      "reference_characters": 51,
+      "extracted_characters": 51,
+      "reference_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+      "extracted_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc"
+    },
+    {
+      "key": "r2023_1",
+      "year": 2023,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        197288,
+        207026
+      ],
+      "offsets": [
+        198838,
+        208623
+      ],
+      "outcome": "exact",
+      "reference_characters": 9737,
+      "extracted_characters": 9737,
+      "reference_sha256": "f15f60acec305d8d9eeeec9b5fbab86ac3d7e489ad97891f8cd04fe7a7c2b6ab",
+      "extracted_sha256": "f15f60acec305d8d9eeeec9b5fbab86ac3d7e489ad97891f8cd04fe7a7c2b6ab"
+    },
+    {
+      "key": "r2023_1",
+      "year": 2023,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        210926,
+        275033
+      ],
+      "offsets": [
+        212635,
+        279315
+      ],
+      "outcome": "exact",
+      "reference_characters": 64106,
+      "extracted_characters": 64106,
+      "reference_sha256": "e7f4aaedacb24d4f1a873e16da56649b9f4d70545c7bc12edffc079fc6deb123",
+      "extracted_sha256": "e7f4aaedacb24d4f1a873e16da56649b9f4d70545c7bc12edffc079fc6deb123"
+    },
+    {
+      "key": "r2025_1",
+      "year": 2025,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1",
+      "status": "extracted",
+      "method": "sec2md_source_verified",
+      "expected_range": [
+        5932,
+        81130
+      ],
+      "offsets": [
+        7717,
+        83558
+      ],
+      "outcome": "exact",
+      "reference_characters": 75197,
+      "extracted_characters": 75197,
+      "reference_sha256": "9bcf3eff7f09d64f121f96d2fb8615e2ad559898e6385beb45bec2e4d370ec91",
+      "extracted_sha256": "9bcf3eff7f09d64f121f96d2fb8615e2ad559898e6385beb45bec2e4d370ec91"
+    },
+    {
+      "key": "r2025_1",
+      "year": 2025,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1A",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        81130,
+        162952
+      ],
+      "offsets": [
+        83558,
+        165837
+      ],
+      "outcome": "exact",
+      "reference_characters": 81821,
+      "extracted_characters": 81821,
+      "reference_sha256": "0aa6868f9f4c245688ab30b18d19aad07acc0ca3f302b1be7b3530b5ca2adc8d",
+      "extracted_sha256": "0aa6868f9f4c245688ab30b18d19aad07acc0ca3f302b1be7b3530b5ca2adc8d"
+    },
+    {
+      "key": "r2025_1",
+      "year": 2025,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1B",
+      "status": "none",
+      "method": "number_and_caption",
+      "expected_range": [
+        162952,
+        162993
+      ],
+      "offsets": [
+        165837,
+        165881
+      ],
+      "outcome": "exact",
+      "reference_characters": 40,
+      "extracted_characters": 40,
+      "reference_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+      "extracted_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f"
+    },
+    {
+      "key": "r2025_1",
+      "year": 2025,
+      "group": "post_fix",
+      "format": "html",
+      "item": "1C",
+      "status": "extracted",
+      "method": "number_and_caption",
+      "expected_range": [
+        162993,
+        170647
+      ],
+      "offsets": [
+        165881,
+        173576
+      ],
+      "outcome": "exact",
+      "reference_characters": 7653,
+      "extracted_characters": 7653,
+      "reference_sha256": "5f55393d0f444c898c16bf19099a71b69dcec491e345226541c23a9bd1a95d8d",
+      "extracted_sha256": "5f55393d0f444c898c16bf19099a71b69dcec491e345226541c23a9bd1a95d8d"
+    },
+    {
+      "key": "r2025_1",
+      "year": 2025,
+      "group": "post_fix",
+      "format": "html",
+      "item": "7",
+      "status": "extracted",
+      "method": "sec2md_source_verified",
+      "expected_range": [
+        179175,
+        325698
+      ],
+      "offsets": [
+        184947,
+        371718
+      ],
+      "outcome": "exact",
+      "reference_characters": 146522,
+      "extracted_characters": 146522,
+      "reference_sha256": "7853899b556f75e5c916519f3ac937ba05d9fae0eb29acaff1e1f888cfb300dc",
+      "extracted_sha256": "7853899b556f75e5c916519f3ac937ba05d9fae0eb29acaff1e1f888cfb300dc"
+    }
+  ],
+  "core_sha256": "20a0aabf19ddd24c206c4d0636f5ef6a437377dbcb21d80fdc648ec9d60b69fd",
+  "reference_sha256": "60a9b67f1025dba451a1d91a2595c7b06862c96619a0c003ea8ad80209642762"
+}

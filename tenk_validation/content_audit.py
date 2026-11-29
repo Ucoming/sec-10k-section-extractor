@@ -20,7 +20,6 @@ from sample import CACHE, ROOT
 sys.path.insert(0, str(ROOT.parent))
 from tenk_extractor.__main__ import extract_entry
 from tenk_extractor.core import ITEMS
-from tenk_extractor.engines import ENGINE_NAMES
 
 
 def read_json(name):
@@ -68,7 +67,8 @@ def prepare(corpus):
 
 
 def normalized(text):
-    typography = str.maketrans({"\x91": "‘", "\x92": "’", "\x93": "“", "\x94": "”"})
+    typography = str.maketrans({i: bytes([i]).decode("cp1252") for i in range(128, 160)
+                                if i not in {129, 141, 143, 144, 157}})
     return " ".join(unicodedata.normalize("NFC", text.translate(typography)).split())
 
 
@@ -78,14 +78,18 @@ def first_difference(expected, actual):
             "extracted": actual[max(offset - 35, 0):offset + 100]}
 
 
-def inspect_result(source, expected, record):
+def inspect_result(source, expected, record, source_kind=None):
     if expected is None:
-        return {"outcome": "correct_absent" if record["status"] == "absent" else "wrong_status"}
+        absent = record["status"] == "absent" and not record.get("text", "").strip()
+        return {"outcome": "correct_absent" if absent else "wrong_status"}
     start, stop = expected["range"] if isinstance(expected, dict) else expected
     if not 0 <= start < stop <= len(source):
         raise ValueError(f"Invalid reference range {start}, {stop}")
     status = expected.get("status", "extracted") if isinstance(expected, dict) else "extracted"
-    reference = normalized(source[start:stop])
+    reference = source[start:stop]
+    if source_kind == "plain_text":
+        reference = re.sub(r"</?(?:PAGE|TABLE|CAPTION|S|C|FN|P|BR|PRE)\b[^>]*>", " ", reference, flags=re.I)
+    reference = normalized(reference)
     actual = normalized(record.get("text", ""))
     outcome = "exact" if reference == actual else "different"
     if record["status"] != status:
@@ -109,13 +113,13 @@ def audit(include_prior):
         raw = (CACHE / (key + ".source")).read_bytes()
         if digest(raw) != case["sha256"]:
             raise ValueError(f"Source changed for {key}")
-        _, source = review_text(raw)
-        extracted = extract_entry(raw, ENGINE_NAMES, 35)
+        kind, source = review_text(raw)
+        extracted = extract_entry(raw, source_name=case["member"])
         if error := extracted.get("error") or extracted.get("fallback_errors"):
             errors[key] = error
         for item in ITEMS:
             record = extracted["sections"][item]
-            result = inspect_result(source, references[key][item], record)
+            result = inspect_result(source, references[key][item], record, kind)
             rows.append({"key": key, "year": case["year"], "item": item, "status": record["status"],
                          "method": record.get("method"), **result})
             print(key, item, result["outcome"], result.get("first_difference", ""), flush=True)

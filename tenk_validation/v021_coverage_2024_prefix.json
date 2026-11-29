@@ -1,0 +1,49 @@
+{
+  "2024": {
+    "files": 120,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 116,
+        "review": 4
+      },
+      "1A": {
+        "extracted": 112,
+        "review": 7,
+        "not_applicable": 1
+      },
+      "1B": {
+        "not_applicable": 18,
+        "none": 82,
+        "extracted": 17,
+        "review": 3
+      },
+      "1C": {
+        "extracted": 117,
+        "review": 3
+      },
+      "7": {
+        "extracted": 116,
+        "review": 3,
+        "incorporated_by_reference": 1
+      }
+    },
+    "review_reasons": {
+      "1": {
+        "unverified_boundaries": 4
+      },
+      "1A": {
+        "unverified_boundaries": 7
+      },
+      "1B": {
+        "unverified_boundaries": 3
+      },
+      "1C": {
+        "unverified_boundaries": 3
+      },
+      "7": {
+        "unverified_boundaries": 3
+      }
+    }
+  }
+}

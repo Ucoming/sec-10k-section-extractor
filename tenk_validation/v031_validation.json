@@ -1,0 +1,127 @@
+{
+  "code_sha256": "aeeb5e1806139db1fe42043919efd27e7a51b4ea20f5a56e5768ef56e5750e84",
+  "filings": 146,
+  "counts": {
+    "exact": 489,
+    "correct_absent": 54
+  },
+  "exceptions": [],
+  "previously_unresolved": [
+    {
+      "member": "0000071180_2019-12-31_None_NEVADA POWER CO_10-K_2020-02-24.html",
+      "item": "7",
+      "outcome": "exact",
+      "reference": {
+        "range": [
+          1041397,
+          1074908
+        ],
+        "status": "extracted",
+        "text_sha256": "98bd876642cf207baec898897f3704d1b901127d22930375e51a0d3527e2b013",
+        "groups": [
+          "live_unresolved_3"
+        ]
+      },
+      "status": "extracted",
+      "method": "source_registrant_index",
+      "offsets": [
+        1245335,
+        1286404
+      ],
+      "registrant": "NEVADA POWER COMPANY",
+      "covered_registrants": [
+        "NEVADA POWER COMPANY"
+      ],
+      "normalized_characters": 33510,
+      "start_excerpt": "Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations The following is management's discussion and analysis of certain significant factors that have a",
+      "end_excerpt": "umes supplied to the system, line losses, economic impacts and composition of sales among customer classes. Estimates are reversed in the following month when actual revenue is recorded. 316"
+    },
+    {
+      "member": "0001754784_2021-12-31_None_Ford Credit Auto Owner Trust 2018-B_10-K_2022-03-23.html",
+      "item": "1A",
+      "outcome": "exact",
+      "reference": {
+        "ranges": [
+          [
+            4018,
+            4026
+          ],
+          [
+            4052,
+            4064
+          ]
+        ],
+        "status": "omitted",
+        "text_sha256": "073ff5c623abbc00e44641e8d46d538d63096ef4cfccff86ec80bd980a98d24a",
+        "groups": [
+          "second_blind_7"
+        ]
+      },
+      "status": "omitted",
+      "method": "general_instruction_j_columns",
+      "source_spans": [
+        [
+          4366,
+          4374
+        ],
+        [
+          4404,
+          4416
+        ]
+      ],
+      "normalized_characters": 21,
+      "start_excerpt": "Item 1A. Risk Factors",
+      "end_excerpt": "Item 1A. Risk Factors"
+    },
+    {
+      "member": "0002010414_2024-12-31_None_Volkswagen Auto Lease Trust 2024-A_10-K_2025-03-28.html",
+      "item": "1C",
+      "outcome": "exact",
+      "reference": {
+        "range": [
+          4757,
+          4780
+        ],
+        "status": "omitted",
+        "text_sha256": "16b9fd1fa57b88eaef5c1d149e60ec172dd6fe29ec9c31fcfc55d81ad514d19d",
+        "groups": [
+          "second_blind_7"
+        ]
+      },
+      "status": "omitted",
+      "method": "general_instruction_j_list",
+      "offsets": [
+        5245,
+        5268
+      ],
+      "normalized_characters": 23,
+      "start_excerpt": "Item 1C, Cybersecurity.",
+      "end_excerpt": "Item 1C, Cybersecurity."
+    },
+    {
+      "member": "0001889539_2025-12-31_CRBD_Corebridge Financial, Inc._10-K_2026-02-11.html",
+      "item": "1C",
+      "outcome": "exact",
+      "reference": {
+        "range": [
+          329056,
+          338202
+        ],
+        "status": "extracted",
+        "text_sha256": "86f347441150548c9b04f3f07e7e7fdfcde7e31d94d0a0f50c4433cf6b5943ea",
+        "groups": [
+          "second_blind_7"
+        ]
+      },
+      "status": "extracted",
+      "method": "source_linked_divider_headings",
+      "offsets": [
+        337278,
+        346533
+      ],
+      "normalized_characters": 9145,
+      "start_excerpt": "Item 1C. | Cybersecurity CYBERSECURITY RISK MANAGEMENT We maintain an Information Security Program for Corebridge (the “Program”) that includes, among other things, conducting periodic risk ",
+      "end_excerpt": "rs—Risks Relating to Business and Operations — Our risk management policies, standards and procedures may prove to be ineffective and leave us exposed to unidentified or unanticipated risk.”"
+    }
+  ]
+}

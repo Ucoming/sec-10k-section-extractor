@@ -1,3 +1,1 @@
 lxml==6.2.0
-edgartools==6.4.0
-sec2md==0.1.25

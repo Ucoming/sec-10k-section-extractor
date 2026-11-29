@@ -1,0 +1,6994 @@
+{
+  "description": "Independent normalized source-text hashes and filing states. The final untouched challenge sample is second_blind_7. Ranges refer to the independent review renderer. A target with multiple spans combines the labeled table cells in reading order.",
+  "filings": [
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000063296_2019-09-30_MATW_MATTHEWS INTERNATIONAL CORP_10-K_2019-11-22.html",
+      "offset": 108669609,
+      "sha256": "3eebe8b76043d5a7eea1b3ee0160cf9d73deeb39fa3d3198a5edbbfeb12b7e12",
+      "items": {
+        "7": {
+          "range": [
+            65835,
+            130361
+          ],
+          "status": "extracted",
+          "text_sha256": "407ac57a4ee35017259dfece436d38135cbab5d85e460e05a5a16ff6b7d502e0",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000720858_2019-12-31_ITIC_INVESTORS TITLE CO_10-K_2020-03-11.html",
+      "offset": 245937550,
+      "sha256": "5f7ec3a89c18fe9fb018d2aedf451b965b843fbf0ce37ce17c800d5896320459",
+      "items": {
+        "1": {
+          "range": [
+            10156,
+            37781
+          ],
+          "status": "extracted",
+          "text_sha256": "57098082e6c8671cf1f7658f3243266cf00010a9b98e26d0c39337f2d0b5a8e4",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000023194_2019-12-31_CRK_COMSTOCK RESOURCES INC_10-K_2020-03-02.html",
+      "offset": 44964416,
+      "sha256": "ec45073e429c6346e9cc660f1f43c20c27e0d8815896685a2707fd8c893ce4a2",
+      "items": {
+        "1B": {
+          "range": [
+            152256,
+            152297
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000075252_2019-12-31_OMI_OWENS & MINOR INCVA_10-K_2020-03-04.html",
+      "offset": 129588078,
+      "sha256": "5c5ed537ceb05455464f6c6181cb5d1a7e08aecefe78ed40149516fd23c6d67f",
+      "items": {
+        "1B": {
+          "range": [
+            75375,
+            75416
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000075677_2019-12-31_PKG_PACKAGING CORP OF AMERICA_10-K_2020-02-26.html",
+      "offset": 131796368,
+      "sha256": "c12b76f499fb85af1c0b053e8ca5afc86832fb5d51139514bf7839d818855741",
+      "items": {
+        "7": {
+          "range": [
+            63025,
+            119909
+          ],
+          "status": "extracted",
+          "text_sha256": "a7394f58bf9d2d589bac4bd45fd26455d838e8db2498a8d13ac997d591c99802",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000200406_2019-12-29_JNJ_JOHNSON & JOHNSON_10-K_2020-02-18.html",
+      "offset": 189555718,
+      "sha256": "715e3468af97c00ddad7924de36635c5833aef7e72fa7c2d3ecf780270a25266",
+      "items": {
+        "1B": {
+          "range": [
+            64771,
+            64822
+          ],
+          "status": "not_applicable",
+          "text_sha256": "060877153f837bfc24eb38830910e06ecebeb3a59c8b68be534b706f030c155c",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000104918_2019-12-31_AVA_AVISTA CORP_10-K_2020-02-26.html",
+      "offset": 181363816,
+      "sha256": "379a81ac9d756c95efdd170aa30cc1218cdd1924c2b8ebef0d1b15ffbc207f9e",
+      "items": {
+        "1B": {
+          "range": [
+            117422,
+            117613
+          ],
+          "status": "none",
+          "text_sha256": "877125d2d4d1fad859843b7aa8b94f28a3a123c776feab8dc90110dfb4b1d387",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000102037_2019-03-31_UVV_UNIVERSAL CORP VA_10-K_2019-05-24.html",
+      "offset": 177013926,
+      "sha256": "4180a8e4b349c6daa5d06bd3fe7cff2c659c42815cbd8dc7709d680426ea9148",
+      "items": {
+        "1B": {
+          "range": [
+            58568,
+            58611
+          ],
+          "status": "none",
+          "text_sha256": "70f64e309d18f9d67c28500d58e9decf281e0bb05211ae8122b0b9e04e14ba65",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000049938_2019-12-31_IMO_IMPERIAL OIL LTD_10-K_2020-02-26.html",
+      "offset": 91000404,
+      "sha256": "88b1f5fd03fe91114fefb53c4055b0a64eeb498ff885d408a8b0f2466c33854c",
+      "items": {
+        "1": {
+          "range": [
+            11997,
+            57210
+          ],
+          "status": "extracted",
+          "text_sha256": "d70b38d2b1c5c662398f6d27c1c7f7e4b0df8878cff063ded0c3e7d8d9654cbc",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000004977_2019-12-31_AFL_AFLAC INC_10-K_2020-02-21.html",
+      "offset": 7648397,
+      "sha256": "a2892e0d384bb90c95184f8a2176ced3c1ca3efbc33a743961a56dfb28dae13e",
+      "items": {
+        "1": {
+          "range": [
+            8645,
+            46164
+          ],
+          "status": "extracted",
+          "text_sha256": "3d0f812a68acb9d8c93da3956aeae423d5d153fb071ca9d56572dcf10bf36cd3",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000017797_2019-12-31_None_DUKE ENERGY PROGRESS, LLC._10-K_2020-02-20.html",
+      "offset": 31641169,
+      "sha256": "dc9b83ccbcb31a0fd0101a45831ef1f27af82522b1a09c5f75637d1f89d3822f",
+      "items": {
+        "1B": {
+          "range": [
+            149404,
+            149445
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000083246_2019-12-31_None_HSBC USA INC MD_10-K_2020-02-18.html",
+      "offset": 147478578,
+      "sha256": "b700ea23a9b0b953f46a378b60eaeae712a29346e76b2a90fc6d06676597aaa6",
+      "items": {
+        "7": {
+          "range": [
+            164036,
+            478895
+          ],
+          "status": "extracted",
+          "text_sha256": "2877e7185eacbdc5af8bd04b380ea28071260147c0e7ecbaad8cbd66bd7c797f",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000072331_2019-10-31_NDSN_NORDSON CORP_10-K_2019-12-13.html",
+      "offset": 122443842,
+      "sha256": "35ff061dbb3eaba0b8980f6023d3b4da0f463323c60eebb5e91a6800b1e35a40",
+      "items": {
+        "7": {
+          "range": [
+            75777,
+            131329
+          ],
+          "status": "extracted",
+          "text_sha256": "60ca16a9865c34f94c63dd86e47d3ca79c2e67ca66e958e09249eee59d23ac9e",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000019871_2019-12-31_CVR_CHICAGO RIVET & MACHINE CO_10-K_2020-03-20.html",
+      "offset": 38827415,
+      "sha256": "9b9544c58df10353a26a2358fa9c1e10a77c1ef493e92775b85cff1864c83d56",
+      "items": {
+        "1B": {
+          "range": [
+            16612,
+            16654
+          ],
+          "status": "none",
+          "text_sha256": "ef5fdbe0375710b066d3c0614706e8d953f3ca044ac693bcebf0dccf74509a7a",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000230557_2019-12-31_SIGI_SELECTIVE INSURANCE GROUP INC_10-K_2020-02-12.html",
+      "offset": 194684635,
+      "sha256": "aafbe8ca4d4473be4431e55452d4047a2dc1b04e282c18679afccb0e695ab51c",
+      "items": {
+        "7": {
+          "range": [
+            124090,
+            247936
+          ],
+          "status": "extracted",
+          "text_sha256": "f6d4bfca6ce0bc99f2b757ee9b2779b696fde36ea0f6d0c85fcc347ac5d3d953",
+          "groups": [
+            "live_fallback_16"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000055387_2019-12-31_None_KENTUCKY UTILITIES CO_10-K_2020-02-14.html",
+      "offset": 98152242,
+      "sha256": "c676efd97dc9b7535060861aba90e5f3ef89efdb298bc48abc1c962a2e0e1186",
+      "items": {
+        "1B": {
+          "range": [
+            155184,
+            155390
+          ],
+          "status": "none",
+          "text_sha256": "b5cd6b56773e206547d97ada4a8ba96888f5e14e5dacd4c5eaba9536d3d0d896",
+          "groups": [
+            "live_fallback_16"
+          ]
+        },
+        "7": {
+          "range": [
+            168058,
+            304812
+          ],
+          "status": "extracted",
+          "text_sha256": "122d7043b88e036c966c46004ea719d33fffe19164ba1b59f573c30982e0e78f",
+          "groups": [
+            "live_unresolved_3"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000059558_2019-12-31_LNC_LINCOLN NATIONAL CORP_10-K_2020-02-20.html",
+      "offset": 103489531,
+      "sha256": "ecc446d190155afcfdebf641ff8b9227d51134a20e31a11a6f9de732d97faa76",
+      "items": {
+        "1B": {
+          "range": [
+            201118,
+            201159
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "live_unresolved_3"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000071180_2019-12-31_None_NEVADA POWER CO_10-K_2020-02-24.html",
+      "offset": 120390739,
+      "sha256": "d6e9c985b57ce1ee8532e858b68c2d3b81e657b0792a5dce2d4dfa613b5f5cad",
+      "items": {
+        "7": {
+          "range": [
+            1041397,
+            1074908
+          ],
+          "status": "extracted",
+          "text_sha256": "98bd876642cf207baec898897f3704d1b901127d22930375e51a0d3527e2b013",
+          "groups": [
+            "live_unresolved_3"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001669811_2019-12-31_DFIN_Donnelley Financial Solutions, Inc._10-K_2020-02-26.html",
+      "offset": 1253548558,
+      "sha256": "b7f0ff652fe0504c99661b93dda503092c80ee0414da77ca3a87c8acf16b736d",
+      "items": {
+        "1": {
+          "range": [
+            4970,
+            40117
+          ],
+          "status": "extracted",
+          "text_sha256": "ebf52f32bb0fa864e82d7e30ab404c25d04ed36a5c768d34774c1893cab11239",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            40117,
+            83392
+          ],
+          "status": "extracted",
+          "text_sha256": "3480f0cf183da267e72930e7856e4cfdfcb9057896f4110076f37c6bae00c998",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            83392,
+            83433
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            91741,
+            152893
+          ],
+          "status": "extracted",
+          "text_sha256": "69c2ed7226099480591b53203c09d7b59ff614f66b644c91b675bfe047b66cdb",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001828377_2020-12-31_FRTT_Fortitude Gold Corp_10-K_2021-03-24.html",
+      "offset": 1544795658,
+      "sha256": "ae953b29348fafd0b2e465ca87648e77624b3f13a882e1e73282c8273a487dbf",
+      "items": {
+        "1": {
+          "range": [
+            8507,
+            19055
+          ],
+          "status": "extracted",
+          "text_sha256": "e2d26711dbd17e674337a796a032bebed36035c8e9394efd80c9f58814737950",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            19055,
+            71142
+          ],
+          "status": "extracted",
+          "text_sha256": "e42023f22f11950145f27cc5671949f443789253d357d1177209e3ed08fbec31",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            71142,
+            71193
+          ],
+          "status": "not_applicable",
+          "text_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            94070,
+            122200
+          ],
+          "status": "extracted",
+          "text_sha256": "8224317c30ffaf35d3651d34cb00d1e6d0be5cf9b1c1804c15c822ca550b8ed1",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001841873_2021-12-31_KVSA_Khosla Ventures Acquisition Co._10-K_2022-04-01.html",
+      "offset": 1687989970,
+      "sha256": "52643a996ebcb14a0e2aa4e7b77c12ee16ab907f7a02eb6462477c151219d90e",
+      "items": {
+        "1": {
+          "range": [
+            13750,
+            106312
+          ],
+          "status": "extracted",
+          "text_sha256": "001b8f73f429ced114a8e368c5eb8768f91ade7e4d093e6d84f0be68a7051408",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            106312,
+            285614
+          ],
+          "status": "extracted",
+          "text_sha256": "ccdeaa5a44893134df7d87b8e95c8007058956321e34d8ab71741d40cdfbf678",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            285614,
+            285656
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            289853,
+            302509
+          ],
+          "status": "extracted",
+          "text_sha256": "e46bc73dbb72e46c4448c5e55d14a4c5df3652c1c980ed701723e4ea6fef75e4",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001839519_2022-12-31_CFFS_CF Acquisition Corp. VII_10-K_2023-03-31.html",
+      "offset": 1643529449,
+      "sha256": "94d23bab01141057f15524054929b9782fb9739e901d5a945412dab5cc4d21e6",
+      "items": {
+        "1": {
+          "range": [
+            17079,
+            119501
+          ],
+          "status": "extracted",
+          "text_sha256": "fba71660d0b14c77300f8f731a787a7c0a8c3fb47ad89d9e1cf327ca2b8b3aba",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            119501,
+            130697
+          ],
+          "status": "extracted",
+          "text_sha256": "5d5e179f72f3263400896db901af33bca70e862764f547fb6970e2225f103dcd",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            130697,
+            130749
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            133703,
+            152530
+          ],
+          "status": "extracted",
+          "text_sha256": "e0571cf747076d0637468ff5c0d4b0141f25d632d2c1cbdf41db359f3908ad9a",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0000931755_2023-12-31_XXAAU_AEI INCOME & GROWTH FUND XXI LTD PARTNERSHIP_10-K_2024-03-22.html",
+      "offset": 390748862,
+      "sha256": "b7b6bd1d801dab34268ad4d9d3ea1acef35e38bdcaf8361d9ecccfa5994f1e22",
+      "items": {
+        "1": {
+          "range": [
+            3944,
+            12831
+          ],
+          "status": "extracted",
+          "text_sha256": "2ea3fd2efd7a4697a0dc378302586dd097540f83d4b540fa1a70f095679401c3",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            12831,
+            12900
+          ],
+          "status": "not_applicable",
+          "text_sha256": "4acafeb35b168fd275170c7252afcb324d6f7be52698c7939fae552ca08b6c31",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            12900,
+            12982
+          ],
+          "status": "not_applicable",
+          "text_sha256": "49e7e783d20458031cc20f808e95b3e25600c6d2221cc3a184cd6fc088f374c6",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": [
+            12982,
+            15994
+          ],
+          "status": "extracted",
+          "text_sha256": "860a2dc2f577bd12ccb607228733cacbe8ec6b587241371bd396c54ffb0ea9f9",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            28078,
+            44384
+          ],
+          "status": "extracted",
+          "text_sha256": "f7560b50d6affac51e75b76d5a12b26ae8bfd85b3f362c6b6e5abfbdcf7372ad",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001909747_2024-12-31_JUSHF_Jushi Holdings Inc._10-K_2025-03-06.html",
+      "offset": 1338773178,
+      "sha256": "9501e9e8fb3decc41a357d3566d6a2b4a8b7568f529f019feb3f06026b90bfd0",
+      "items": {
+        "1": {
+          "range": [
+            12615,
+            150841
+          ],
+          "status": "extracted",
+          "text_sha256": "e94723ad8e3a635783cbadb24f545d0ad0d659749b9f5f8bab19cdaedac2bb29",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            150841,
+            247037
+          ],
+          "status": "extracted",
+          "text_sha256": "5c3c3965929645a7bd86113658acf14015811bc71c381df4fa07a6a1e0040551",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            247037,
+            247078
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": [
+            247078,
+            251672
+          ],
+          "status": "extracted",
+          "text_sha256": "2506b10032d3e085c5ad2c3382ea42333931e29d8e912d305a636e00ed2a040a",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            256699,
+            280310
+          ],
+          "status": "extracted",
+          "text_sha256": "507b51a83bedd96a1f4c62b11b789d2c12de5b773c64b1f2975f7a5dc8705e88",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001891856_2025-12-31_GENK_GEN Restaurant Group, Inc._10-K_2026-03-31.html",
+      "offset": 1260922587,
+      "sha256": "732903ed29644bfbd701d94ec9c1c435f585735ed572677c5a89f570b62f75e1",
+      "items": {
+        "1": {
+          "range": [
+            12092,
+            36121
+          ],
+          "status": "extracted",
+          "text_sha256": "06f2409b865cbf1b21fb8a85f9fa886179c0189057947ea38ad5ffa48e2c6675",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            36121,
+            180949
+          ],
+          "status": "extracted",
+          "text_sha256": "a3d7d1b6d7d1393b3bddd613bb5a8fe84e99acc5895be19106d44cd8b2615288",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            180949,
+            180991
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": [
+            180991,
+            184086
+          ],
+          "status": "extracted",
+          "text_sha256": "cf273a8663468773b52cd96111ebe1b9d632ba0d621d020562da3f8c98f6a942",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            187257,
+            237109
+          ],
+          "status": "extracted",
+          "text_sha256": "30f073bd06fd0d08e14f71af25fb713413370975d380ec0b086401624f664d4a",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001420720_2026-06-30_IBIO_iBio, Inc._10-K_2026-08-28.html",
+      "offset": 86813297,
+      "sha256": "b3b12ff718d8917bcd771ea7e845c75afbbd3128a83aa742385c8697c47281c7",
+      "items": {
+        "1": {
+          "range": [
+            8712,
+            125534
+          ],
+          "status": "extracted",
+          "text_sha256": "7ee9cd5a099652f5f7d2fa91f3472a83aa2ec53bbe91e11b01ed116c3bd7b9d7",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1A": {
+          "range": [
+            125534,
+            306669
+          ],
+          "status": "extracted",
+          "text_sha256": "9f989db8cfcd6b29a6ca9324ba1ef65f5cb28d894865fa2169bdfe2e0412f3e6",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1B": {
+          "range": [
+            306669,
+            306711
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "1C": {
+          "range": [
+            306711,
+            310184
+          ],
+          "status": "extracted",
+          "text_sha256": "eb1113e9ee40b8988faba2f0dc593516a9988f625c897178f87cf90fb40d5ae6",
+          "groups": [
+            "pilot"
+          ]
+        },
+        "7": {
+          "range": [
+            312840,
+            352011
+          ],
+          "status": "extracted",
+          "text_sha256": "618b186567f6683430ee6fe0ef1a63a60b47635cd3d2f7cb1169520e47951a02",
+          "groups": [
+            "pilot"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001464865_2019-12-31_GHMP_Good Hemp, Inc._10-K_2020-03-30.html",
+      "offset": 955958228,
+      "sha256": "8762140d226bbbaf7a4f3273b75c1fc9931b522a41a3095034f778b39d759d79",
+      "items": {
+        "1": {
+          "range": [
+            4912,
+            22762
+          ],
+          "status": "extracted",
+          "text_sha256": "dd5212f86d51ddf6be6f09279325c88c674d50e493f905040f3d0d261122a550",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            22762,
+            22801
+          ],
+          "status": "not_applicable",
+          "text_sha256": "28175074585180a1e2e5d7317c03e2024ce58ced1db442a8754daa1dc962d0d3",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            22801,
+            22853
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            25891,
+            28345
+          ],
+          "status": "extracted",
+          "text_sha256": "1e9d2d314d4ff7379784fb8a2a5dc6bc928cb60e6e7947fd7c00530f6446dbd1",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0000737758_2020-10-31_TTC_TORO CO_10-K_2020-12-18.html",
+      "offset": 294251428,
+      "sha256": "ea285d9ba87577b3dae40de066176d87e190620919ab876a02baccde0eea4e84",
+      "items": {
+        "1": {
+          "range": [
+            5876,
+            80635
+          ],
+          "status": "extracted",
+          "text_sha256": "ed3e61445331be7239aaf58ebfc42f29e1e355819f127797ec433dd70758bb37",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            80635,
+            169521
+          ],
+          "status": "extracted",
+          "text_sha256": "e8f8f451edeb1fe47acd272f79f24ca4033a7fae63515e81b83ab09b94b53fd6",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            169521,
+            169582
+          ],
+          "status": "none",
+          "text_sha256": "9c8a8f97286497248739314d7d16e991f5b1c9eb0602afa08e03cdac819b9ac0",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            194165,
+            324859
+          ],
+          "status": "extracted",
+          "text_sha256": "423f24489f154013733706e6576a6294ece3e0ffb8c4bc82d496eadeb8904ec0",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0000819913_2021-12-31_HALL_HALLMARK FINANCIAL SERVICES INC_10-K_2022-03-16.html",
+      "offset": 357071486,
+      "sha256": "0f2621d39407bb6c1366e9d0762c23d2c7ff0186ad3e32f7fae996f0fd9cec6a",
+      "items": {
+        "1": {
+          "range": [
+            7630,
+            86923
+          ],
+          "status": "extracted",
+          "text_sha256": "43d8d5e12fb8e16ab237754c0d2aef40861c1e073cb1113ef59d25feb65ce283",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            86923,
+            136695
+          ],
+          "status": "extracted",
+          "text_sha256": "f819d23706c04c7a5277c0e5c01e2d6e17eea4c1bc204d6157f0adc43b4eda86",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            136695,
+            136747
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            143411,
+            193138
+          ],
+          "status": "extracted",
+          "text_sha256": "c6d6bb8aef4e72261a86a503540285d468efc37491e3a172c0ccfd7733982998",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001394108_2022-12-31_SUIC_SUIC Worldwide Holdings Ltd._10-K_2023-06-30.html",
+      "offset": 928721218,
+      "sha256": "173b9329e5e7be03de6988e3e4856027c5fa18dad5a2223359f037f04e549f91",
+      "items": {
+        "1": {
+          "range": [
+            6868,
+            13281
+          ],
+          "status": "extracted",
+          "text_sha256": "a63a276cfaef9b8ce5bbf01f08dd9835b3c0f67b5dfaf9b0684e3b5ad489a9f7",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            13281,
+            25337
+          ],
+          "status": "extracted",
+          "text_sha256": "93a09a75617414fd3f3727f5e4f9d6ce6c617ec99863215926902c284290d84e",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            25337,
+            25420
+          ],
+          "status": "not_applicable",
+          "text_sha256": "35be51421c482d669aba78ec68cfb0c320a688f0a3ecd54d93bae833a59d4887",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            28287,
+            44300
+          ],
+          "status": "extracted",
+          "text_sha256": "d35d66edd548b52b48bc4da21e3a9e0371b150a7fd67f77a3bff6ab4bea119bd",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001719195_2023-12-31_None_UBS Commercial Mortgage Trust 2017-C5_10-K_2024-03-15.html",
+      "offset": 1101483693,
+      "sha256": "36c42b410ed00d045ba660cc106e86b4dad6592e3f12ad88f257b6a351e4a116",
+      "items": {
+        "1": {
+          "range": [
+            42178,
+            42205
+          ],
+          "status": "omitted",
+          "text_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            42205,
+            42237
+          ],
+          "status": "omitted",
+          "text_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            42237,
+            42279
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": [
+            42279,
+            42312
+          ],
+          "status": "omitted",
+          "text_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            42581,
+            42685
+          ],
+          "status": "omitted",
+          "text_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001583771_2024-12-31_HEPA_Hepion Pharmaceuticals, Inc._10-K_2025-04-08.html",
+      "offset": 889637600,
+      "sha256": "e4998b59ab029e219c5117baccc4433f7774db150fcd33063acc4721e21c7d4c",
+      "items": {
+        "1": {
+          "range": [
+            14090,
+            62858
+          ],
+          "status": "extracted",
+          "text_sha256": "08c0c4e8ac9a4550d7c9027eb302dbec2c37b09838c95d3b8f26048374264d11",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            62858,
+            200602
+          ],
+          "status": "extracted",
+          "text_sha256": "16d3ee36681097070ae8d10c0dcf4165677284198c24daec96ee333511ef8bbd",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            200602,
+            200643
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": [
+            200643,
+            204860
+          ],
+          "status": "extracted",
+          "text_sha256": "08fd981efcf9cf1b541768d90745f7a4402f431487f73aea0f85e90ba0d065c6",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            207137,
+            236365
+          ],
+          "status": "extracted",
+          "text_sha256": "83968fc8a934a94c93e6dde7df5a52ad707519433f599ed11c11b3d2046becc0",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0000918251_2025-03-31_MPAA_MOTORCAR PARTS OF AMERICA INC_10-K_2025-06-09.html",
+      "offset": 345141510,
+      "sha256": "7cacb7a30b5350a134a6352527766c03da7e84db3d2dd089d07702daaecd72db",
+      "items": {
+        "1": {
+          "range": [
+            9561,
+            37352
+          ],
+          "status": "extracted",
+          "text_sha256": "49efa25df4247d47eccb6122fd717c3efdae4c7493c678f53ec4e1fdf218cbb5",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            37352,
+            85653
+          ],
+          "status": "extracted",
+          "text_sha256": "da36222ffe7c04adf237f0b75be46befb35f07e083d3e7e9ff3fa3811ae20d44",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            85653,
+            85694
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": [
+            85694,
+            92218
+          ],
+          "status": "extracted",
+          "text_sha256": "239fdd0a22021ddec81eac87735f465d73bd3a820598e7af2f3cfb667136a897",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            97669,
+            170333
+          ],
+          "status": "extracted",
+          "text_sha256": "8cbdda83838a28b46f824c3d9e0e5ade1fb1d7d6be41efc23728e1d25f5c87c4",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001377936_2026-02-28_SAJ_SARATOGA INVESTMENT CORP._10-K_2026-05-05.html",
+      "offset": 82615135,
+      "sha256": "95ad1a494d65f1df1a533a057a682b1c5cf7b92dd512af22ea43b9f38f0b49fe",
+      "items": {
+        "1": {
+          "range": [
+            11980,
+            113343
+          ],
+          "status": "extracted",
+          "text_sha256": "915a99a601ec6c95e8884bc9cb953ecac272ad333384c32be627342204b8fd4e",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1A": {
+          "range": [
+            113343,
+            295365
+          ],
+          "status": "extracted",
+          "text_sha256": "e7b432adf1b7e436cc4b911ca8bdd82fc0af9ca3a06f339edc0b71be634efcf1",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1B": {
+          "range": [
+            295365,
+            295406
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "1C": {
+          "range": [
+            295406,
+            298902
+          ],
+          "status": "extracted",
+          "text_sha256": "c227702ebd3393a8610360ba4eeebfab467edbb0a7da7191280a6149eab4df23",
+          "groups": [
+            "status_regression"
+          ]
+        },
+        "7": {
+          "range": [
+            324564,
+            511534
+          ],
+          "status": "extracted",
+          "text_sha256": "15151e10ad4df76264c6f8c9b14868343d34d41ea3779188ab8ad579f5fd81a9",
+          "groups": [
+            "status_regression"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001724177_2019-12-31_None_UBS Commercial Mortgage Trust 2017-C7_10-K_2020-03-13.html",
+      "offset": 1325360009,
+      "sha256": "c2a63e3ee6e77220d792afdab4738486f7cd7d9d4ae900a1de7e8411a425593d",
+      "items": {
+        "1": {
+          "range": [
+            29184,
+            29211
+          ],
+          "status": "omitted",
+          "text_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            29211,
+            29243
+          ],
+          "status": "omitted",
+          "text_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            29243,
+            29285
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            29576,
+            29680
+          ],
+          "status": "omitted",
+          "text_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001061027_2020-12-31_SNSS_SUNESIS PHARMACEUTICALS INC_10-K_2021-02-24.html",
+      "offset": 636497877,
+      "sha256": "633898e7f2e938c9c923a950c3ab801ec8b1a5affd5b5c2b4480c0daa29044ef",
+      "items": {
+        "1": {
+          "range": [
+            13000,
+            76340
+          ],
+          "status": "extracted",
+          "text_sha256": "fc2b453f53b634ab73c2ab8e1a7951f7b20e38b5bef37221642b2d728c1e5ab9",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            76340,
+            189805
+          ],
+          "status": "extracted",
+          "text_sha256": "37f4c738d86c4ead81aba96ee9790134f81360efc7e4e967e03aa14ba41271fe",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            189805,
+            189846
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            194883,
+            235807
+          ],
+          "status": "extracted",
+          "text_sha256": "5344c9072ce10b33c19c878b3471833deaf2610dfb810a17dd88d239c9ed6293",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001572334_2021-12-31_VABK_Virginia National Bankshares Corp_10-K_2022-03-25.html",
+      "offset": 1183877247,
+      "sha256": "05e39b670af37122619b4c0bf7d90c3e6c48699194edf04a724064d8537a59df",
+      "items": {
+        "1": {
+          "range": [
+            13702,
+            75685
+          ],
+          "status": "extracted",
+          "text_sha256": "fe2824ec75f9f3c0fc3df6e6aa55d12c6fb2849e7b7a598f58a2c8b4dc5cac1a",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            75685,
+            143725
+          ],
+          "status": "extracted",
+          "text_sha256": "21d8e348008a013b718eb4f93ce4f8c4b3244a55e0856a069b64064af25fd4e4",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            143725,
+            143766
+          ],
+          "status": "none",
+          "text_sha256": "302205709f88051cc1fbd0552929abf39dfc44c73923dd9683232000acac79bd",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            148685,
+            241954
+          ],
+          "status": "extracted",
+          "text_sha256": "dceb145a88bbc384452cd70013d8d0f5f95f6d489e84ddba48a6dc344dba8c29",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001865174_2022-12-31_None_Goldman Sachs Middle Market Lending Corp. II_10-K_2023-03-02.html",
+      "offset": 1721544699,
+      "sha256": "dd38a213677077fee92a31ad57f01eb5e92b36f7fa07001fdaaa700346e37111",
+      "items": {
+        "1": {
+          "range": [
+            12219,
+            158379
+          ],
+          "status": "extracted",
+          "text_sha256": "7aa6fb6c642b9c62910a80bb10bf49727d5daa86a1ba409061182173d299dd4b",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            158379,
+            369494
+          ],
+          "status": "extracted",
+          "text_sha256": "c4ab5c07c1d8f3fdb7e7b0c86ab4574d6db6692c202826bd28d7b15d743a60eb",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            369494,
+            369536
+          ],
+          "status": "none",
+          "text_sha256": "d238a80fc1f226f3ec792657773c70bf8b5c908a3f54492d09310c57432f5a8b",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            376446,
+            430737
+          ],
+          "status": "extracted",
+          "text_sha256": "3aa11e8b7b2f7486e5af6176568b958b70e58dc58a912eee9415a1c57a21960a",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001591588_2023-06-30_AMRK_A-Mark Precious Metals, Inc._10-K_2023-09-12.html",
+      "offset": 936792186,
+      "sha256": "95d12aafcb50eb7d5ef89f98d63f3ad8fd36b1ff075676bf90870eeb59392694",
+      "items": {
+        "1": {
+          "range": [
+            5937,
+            52665
+          ],
+          "status": "extracted",
+          "text_sha256": "16a0ff9f822b26ea1dce57dbb0da6fa9f3cc9f3ee7df8eed35880f6bbfbc756f",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            52665,
+            130045
+          ],
+          "status": "extracted",
+          "text_sha256": "fa9669d03d9510d91c8565bc843861b02b06c5379884090d732123aa87946cbf",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            130045,
+            130086
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            139566,
+            247413
+          ],
+          "status": "extracted",
+          "text_sha256": "ed2a66b34fb5a10417b56822428cd721754f0534ee9a1a9be9bd27b397286957",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001851194_2024-12-31_VTYX_Ventyx Biosciences, Inc._10-K_2025-02-27.html",
+      "offset": 1265169430,
+      "sha256": "3b036cc3f98197b7adcbc1fb02f5217f06503bb1bd81c68e0273c1dd3ec35e4e",
+      "items": {
+        "1": {
+          "range": [
+            11346,
+            157696
+          ],
+          "status": "extracted",
+          "text_sha256": "c6764ec2ac8f13cd89983ace83f6a46453739f071f1de781a0ede75c2a2848ef",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            157696,
+            507685
+          ],
+          "status": "extracted",
+          "text_sha256": "e25b53e28ece3d9ebe0df9fd4f28b9942c5c2ecd40831f5ad3b8e9c2d50ad413",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            507685,
+            507726
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": [
+            507726,
+            512741
+          ],
+          "status": "extracted",
+          "text_sha256": "85b2a7459dca6d98b34d79c353fa91a81ee6e0f4c9c11db3644524cfc020a31b",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            515550,
+            560305
+          ],
+          "status": "extracted",
+          "text_sha256": "b38a2686d3be0c1add58e40c38c30593649a46b2c470d5cb5e1057faecd220ab",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001993004_2025-12-31_NWE_NorthWestern Energy Group, Inc._10-K_2026-02-12.html",
+      "offset": 1354094542,
+      "sha256": "b395a591b35bbb83c10b62accaa8808814653383a87737abfbb85c8d3431c5b4",
+      "items": {
+        "1": {
+          "range": [
+            25265,
+            82890
+          ],
+          "status": "extracted",
+          "text_sha256": "15c083f41f72b8764a6f1e96d5f6502387792fca6f0615c342758e06ada1694a",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            82890,
+            187644
+          ],
+          "status": "extracted",
+          "text_sha256": "7b2e70f691a36a1effc964cb1318814866e259dafdd154608f0428af63aab0ff",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            187644,
+            187684
+          ],
+          "status": "none",
+          "text_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": [
+            187684,
+            193037
+          ],
+          "status": "extracted",
+          "text_sha256": "44dedae4eb0192dc506c044cceea7c70583bf4dd84feaaabe41cc4098965c082",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            195032,
+            264668
+          ],
+          "status": "extracted",
+          "text_sha256": "8b6038fd24570b6394111ef80461a61c9adffd911c6b2a65a02afdb378da8603",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0000832988_2026-01-31_SIG_SIGNET JEWELERS LTD_10-K_2026-03-19.html",
+      "offset": 37217052,
+      "sha256": "c19e89f251c9d0d64ff965bdbe48cbcc2f88524a55357fafa1e5d3629ca32455",
+      "items": {
+        "1": {
+          "range": [
+            16896,
+            63097
+          ],
+          "status": "extracted",
+          "text_sha256": "9d50d466d202c7674a89372e9d72fc25fe1bd69288e4b9729bde51c2883b6de1",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1A": {
+          "range": [
+            63097,
+            146959
+          ],
+          "status": "extracted",
+          "text_sha256": "888de13634f1b89a18d7018a438aa634a7038dd9587fbe6021939dc687f5c4bd",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1B": {
+          "range": [
+            146959,
+            147000
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "1C": {
+          "range": [
+            147000,
+            154966
+          ],
+          "status": "extracted",
+          "text_sha256": "025342733ff9545e93eaa72fa314d56e249e7962f24bbb52ec21ce29114a24d3",
+          "groups": [
+            "final_holdout"
+          ]
+        },
+        "7": {
+          "range": [
+            166060,
+            236918
+          ],
+          "status": "extracted",
+          "text_sha256": "72b179966bf52ceae14d5e2ae71919f6570d4850b688e3738b6a611a906db7b4",
+          "groups": [
+            "final_holdout"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001560241_2019-12-31_GTHX_G1 Therapeutics, Inc._10-K_2020-02-26.html",
+      "offset": 1084837454,
+      "sha256": "4e5c57ec6424427c27ea5c01044c9502ee77bab281e62b5946250e03882461c3",
+      "items": {
+        "1": {
+          "range": [
+            7433,
+            112697
+          ],
+          "status": "extracted",
+          "text_sha256": "566718e3d425eba6e20ee3abac77e9db01bfc81e050cba04c2895205fa5e697f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            112697,
+            269152
+          ],
+          "status": "extracted",
+          "text_sha256": "72139cd683049d7546de3f2f2ee7e3878cf9374accc92e74215b17ecf6b23931",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            269152,
+            269194
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            274998,
+            331137
+          ],
+          "status": "extracted",
+          "text_sha256": "b4005f538c721dafa841f6df4f6ea66a09a42c5092ceb0f34b7758933f07c40c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000060977_2019-12-31_LDL_LYDALL INC DE_10-K_2020-02-26.html",
+      "offset": 106413511,
+      "sha256": "68f8c87e3c219392ff6f30f064077b9497907e82f96c04cb19e3c8893b259bf3",
+      "items": {
+        "1": {
+          "range": [
+            11067,
+            24614
+          ],
+          "status": "extracted",
+          "text_sha256": "09c0fec14acec063a1ee410504a1dde3f0d48f865ab3cb649ff1cf905a43d147",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            24614,
+            60823
+          ],
+          "status": "extracted",
+          "text_sha256": "ce2d81a62c18d837264102fa027af719e6d9133fcc7b50e32cb57dfa7301fffc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            60823,
+            60864
+          ],
+          "status": "none",
+          "text_sha256": "1dd78cf06801ab8708ea1d24b3bd69d83a67a560dbcf273f5aa37e29e2d5a3c6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            77409,
+            142533
+          ],
+          "status": "extracted",
+          "text_sha256": "0d286ff5a7e226eb0aac60a8ad620a41ed4f87932af9a8372bea2077cbfe1e6c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0000039020_2020-04-30_FEIM_FREQUENCY ELECTRONICS INC_10-K_2020-07-29.html",
+      "offset": 83462552,
+      "sha256": "9db3d49abd6d87201a180efadd662b6eae1e8654244383f340377c76a2d183ea",
+      "items": {
+        "1": {
+          "range": [
+            4565,
+            34339
+          ],
+          "status": "extracted",
+          "text_sha256": "f544fd4ab25184f03c789dd17e0c062e3a7fabc9ffaa7eb706c57dccd5357735",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            34339,
+            34420
+          ],
+          "status": "not_applicable",
+          "text_sha256": "30898b2621c568052a101558a2c0b54f73e64e564af546e170c7e2d24f8e53ab",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            34420,
+            34471
+          ],
+          "status": "not_applicable",
+          "text_sha256": "cd2d5d7551e795aaadef0fe3b644de6e006c2a20d859b06998debcd533caed13",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            43872,
+            77249
+          ],
+          "status": "extracted",
+          "text_sha256": "50ebdcb02e9b11549c8281c8ea148ff33d5fafbed63e37305675a8ea393bd8a7",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001089143_2020-06-30_CLCT_COLLECTORS UNIVERSE INC_10-K_2020-08-26.html",
+      "offset": 672846458,
+      "sha256": "9728a3c92a02f5c5d21e5c06c9ca56a5171861d2e639fc8edccdf822d0eaa007",
+      "items": {
+        "1": {
+          "range": [
+            9984,
+            66205
+          ],
+          "status": "extracted",
+          "text_sha256": "3a1cc12b05a819536799fd428c1dc0c6ed42113d8bf9759cd6d5f7e85fcf0ccd",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            66205,
+            113647
+          ],
+          "status": "extracted",
+          "text_sha256": "b0caef45b61b080d09e93053ead55762bbd000bb1c2892f25e2b38c7c2a7d39a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            113647,
+            113687
+          ],
+          "status": "none",
+          "text_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            126543,
+            221769
+          ],
+          "status": "extracted",
+          "text_sha256": "4b7fb0226c1ff04591518b13ed6a6dede0b55b6797b1f044d2cc63e42aaa4335",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001490054_2021-04-30_VBHI_VERDE BIO HOLDINGS, INC._10-K_2021-09-15.html",
+      "offset": 1059468889,
+      "sha256": "263800f92cb82e4c1bd31e4578c5663523b7844f9dadf8142f304fb168d20d1f",
+      "items": {
+        "1": {
+          "range": [
+            11368,
+            16188
+          ],
+          "status": "extracted",
+          "text_sha256": "a64f5b98cfe7241f06fbccdf523fc5be1aa4886f24c59a8135f1e87bbf362ba1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            16188,
+            16374
+          ],
+          "status": "not_applicable",
+          "text_sha256": "e59c0d937656f73d31b486706f7e6686d3349ca468793e31bf40a6c08746ae2d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            16374,
+            16415
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            70448,
+            81172
+          ],
+          "status": "extracted",
+          "text_sha256": "aa95319742d03992994b0f22e7f8a1786d3f3593d47c0fd7afdce4f4728eefba",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001437750_2021-06-30_TRXA_Trex Acquisition Corp._10-K_2021-10-06.html",
+      "offset": 998564388,
+      "sha256": "35042b43fe978be7e94a86807fda1880a7bd582087fed6f848aa20f9a191bcac",
+      "items": {
+        "1": {
+          "range": [
+            8288,
+            25527
+          ],
+          "status": "extracted",
+          "text_sha256": "1bea63537ee6df12a8bf41a39ca59fd0cfd5aaf3d7d49c3feb5cab7a81a1f830",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            25527,
+            25661
+          ],
+          "status": "not_applicable",
+          "text_sha256": "d210a866fef9bc4cca9180a69b37aefdb407a944335e539d3c85f187eddbc946",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            25661,
+            25702
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            38879,
+            59376
+          ],
+          "status": "extracted",
+          "text_sha256": "3cea8bc00265e7ff9e1b67b76ab96a4c81d8c4ee6ecd65d8fd5b3e54b997c65a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001857951_2022-09-30_WEBR_Weber Inc._10-K_2022-12-14.html",
+      "offset": 1707776009,
+      "sha256": "ef048d8f4d952e098e173d3083c6882236a1add36bb5322cfc591cd8989235d1",
+      "items": {
+        "1": {
+          "range": [
+            9405,
+            42334
+          ],
+          "status": "extracted",
+          "text_sha256": "b293d390cd718584ad0ce7c740838b2c129ce51ad320b0ed1af3fd82ebed7317",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            42334,
+            242104
+          ],
+          "status": "extracted",
+          "text_sha256": "777c9dfc493a17305abb5d079e5faf962cf6eaf967802e753cc8212cd1c062df",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            242104,
+            242144
+          ],
+          "status": "none",
+          "text_sha256": "97606dd63e6db93f119fd5d2b0d2a23a5fc48fc4f7f4d9d7c3260ed8369b8dd1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            249925,
+            316984
+          ],
+          "status": "extracted",
+          "text_sha256": "ffc3ef7f171ccb3f7396f77d72ced342838519ed117b828f3c12b1f16bec5247",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001759631_2022-12-31_HYLN_Hyliion Holdings Corp._10-K_2023-02-28.html",
+      "offset": 1472753057,
+      "sha256": "d1dec36d696a64627321da4e1b316160af88c1754e4cb61f1dad3dc4055c1827",
+      "items": {
+        "1": {
+          "range": [
+            10484,
+            71244
+          ],
+          "status": "extracted",
+          "text_sha256": "58614cab1a0eec501f2760369e1195f565861d7ff23dfa19e46dd43f68ab06a6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            71244,
+            142299
+          ],
+          "status": "extracted",
+          "text_sha256": "893b29f8f3ba076272640611220e0b7e343cf7864d9ea0809ed9f5ca3151b06c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            142299,
+            142340
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            146647,
+            182615
+          ],
+          "status": "extracted",
+          "text_sha256": "33c8481aacbda7791252ec6a268e1725dfd16b6147ad406825e70c2911496328",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001883085_2023-12-31_PGY_Pagaya Technologies Ltd._10-K_2024-04-25.html",
+      "offset": 1376628802,
+      "sha256": "fa98e43619945d7c6ba8ca9732482c2539aa5d24cf6ad82da57cba421b86da60",
+      "items": {
+        "1": {
+          "range": [
+            40670,
+            96520
+          ],
+          "status": "extracted",
+          "text_sha256": "3cd77ba620ad7b123bcf5b1074f99d28e177b3c8986f4f9297d72dd0b453b62c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            96520,
+            435625
+          ],
+          "status": "extracted",
+          "text_sha256": "b31ffe47f5f999fd088583a64ce21ccd6d987ee20633e481416b034f644f3c48",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            435625,
+            435666
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            435666,
+            440971
+          ],
+          "status": "extracted",
+          "text_sha256": "f56825ad273dc4dcd97ab224b9f1ef825edfbf1cacaaaea3ac55fc1103cf7a19",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            445421,
+            527900
+          ],
+          "status": "extracted",
+          "text_sha256": "a3701db9be02c2ddd5e35c194d0374312cd2c57d84683196b4e0fa4534344862",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001014052_2023-07-31_DTGI_Digerati Technologies, Inc._10-K_2023-11-24.html",
+      "offset": 423405136,
+      "sha256": "0660df36b91b027f106d79275a40986a352018047d4bd4fc9ceb58b347b7991d",
+      "items": {
+        "1": {
+          "range": [
+            5329,
+            37457
+          ],
+          "status": "extracted",
+          "text_sha256": "0badf2a3c1ce2126f1825dbf2725179dd0bb501e0a4e45e602b519cfbbd3dea9",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            37457,
+            37529
+          ],
+          "status": "not_applicable",
+          "text_sha256": "e6449764e693b473d3217c0fa70aca5e42ae8fbaf4973514c960c92f35b6f3cc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            37529,
+            37612
+          ],
+          "status": "not_applicable",
+          "text_sha256": "fb87833e7b3db257757fd27983139f8dcf4795be3d0f09bf45043cabb0c24030",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            42839,
+            83373
+          ],
+          "status": "extracted",
+          "text_sha256": "1b4921dd6e9813fd9e723e5b754a8d2e2c22e8f1a2ccb1d12326d2c488eed004",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001757925_2024-12-31_None_CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6_10-K_2025-03-31.html",
+      "offset": 1101844176,
+      "sha256": "7d31a665a5551ab65a14ee99b2d705709fbf4ad1fb55023aaa5c591dbd514e94",
+      "items": {
+        "1": {
+          "range": [
+            13631,
+            13658
+          ],
+          "status": "omitted",
+          "text_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            13658,
+            13690
+          ],
+          "status": "omitted",
+          "text_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            13690,
+            13732
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            13732,
+            13765
+          ],
+          "status": "omitted",
+          "text_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            14042,
+            14146
+          ],
+          "status": "omitted",
+          "text_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001683489_2024-12-31_None_Wells Fargo Commercial Mortgage Trust 2016-NXS6_10-K_2025-03-11.html",
+      "offset": 1015896270,
+      "sha256": "9c1d695dc8194e72888b5d37009f239c1e64a86f97efc4c6e6ccdf80059782f1",
+      "items": {
+        "1": {
+          "range": [
+            23050,
+            23077
+          ],
+          "status": "omitted",
+          "text_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            23077,
+            23109
+          ],
+          "status": "omitted",
+          "text_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            23109,
+            23151
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            23151,
+            23184
+          ],
+          "status": "omitted",
+          "text_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            23453,
+            23557
+          ],
+          "status": "omitted",
+          "text_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001631282_2025-06-30_DTSS_DATASEA INC._10-K_2025-09-26.html",
+      "offset": 896992543,
+      "sha256": "7a4eaee9dbf2d4003fd0a559d86d16f95493ac8a958859a98c668c46051c8afd",
+      "items": {
+        "1": {
+          "range": [
+            16030,
+            156357
+          ],
+          "status": "extracted",
+          "text_sha256": "c5763f478626e54e1395e4fd7207dc2f6ae6b31e9373f13e82b99c5f62b55ef5",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            156357,
+            268898
+          ],
+          "status": "extracted",
+          "text_sha256": "0f4c1e1fe187dc68c9b5854becc502aa330f459b5caf9bafc48a29039c1f8c1d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            268898,
+            268950
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            268950,
+            270105
+          ],
+          "status": "extracted",
+          "text_sha256": "5e66ae13c3449c9b986ee94a0d2c6918f74f8b10b864d654dec8a248cdf6af75",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            282201,
+            384718
+          ],
+          "status": "extracted",
+          "text_sha256": "272811610b0e63829a1b3cf8c6c1e42edf87051601f54bf27472011b9066fae7",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001871181_2025-12-31_FOFA_FAMILY OFFICE OF AMERICA, INC._10-K_2026-04-16.html",
+      "offset": 1239116492,
+      "sha256": "eeb2c7f0ae02469614e46b09dc03ba6b3c98441d6495726f257f653264a50788",
+      "items": {
+        "1": {
+          "range": [
+            8383,
+            23589
+          ],
+          "status": "extracted",
+          "text_sha256": "693ab4d838b2f82e3dc0434450dc092bfc6c7aaf0242ad6b23eff0e71119c432",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            23589,
+            23723
+          ],
+          "status": "not_applicable",
+          "text_sha256": "5afc7635e0da619839be5c8caaf4029622e58d934bcf64e4db8419b800023996",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            23723,
+            23774
+          ],
+          "status": "not_applicable",
+          "text_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            23774,
+            26114
+          ],
+          "status": "extracted",
+          "text_sha256": "d0eeda7197ad310db92ed0e43771aaa14be177a5e612cf72cbbe48b6b0c31a45",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            28381,
+            57558
+          ],
+          "status": "extracted",
+          "text_sha256": "df8c0c4ecc883c3db8cfe0c02ac8c6c3a9a82f2dbe9d8199054ef4023dce3251",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0000826253_2026-02-28_AUSI_AURA SYSTEMS INC_10-K_2026-09-10.html",
+      "offset": 36551701,
+      "sha256": "857b3f1db56034549dcf829d23a57b5921a056affde40aa688324e643c7c58f0",
+      "items": {
+        "1": {
+          "range": [
+            9083,
+            50604
+          ],
+          "status": "extracted",
+          "text_sha256": "601920b9af60427431a5b29229e32f4cf061d90a8350eadc5e2e61f847ea9107",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            50604,
+            79923
+          ],
+          "status": "extracted",
+          "text_sha256": "a19f973acd25915861d1c3ffe628ad423171a5d5b3ad6094a13af1a8b0dcf19d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            79923,
+            79963
+          ],
+          "status": "none",
+          "text_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            79963,
+            84154
+          ],
+          "status": "extracted",
+          "text_sha256": "46ef001a6bf7922db62760731ac06aa7b6a6540d32435cfa47d8a88823a12249",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            93857,
+            106088
+          ],
+          "status": "extracted",
+          "text_sha256": "e5bd97c87b86d7e2e3362ba69181238fc90c9ecfb7151c300a0409b5abd24a78",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001638826_2026-01-31_TTAN_ServiceTitan, Inc._10-K_2026-03-25.html",
+      "offset": 109809596,
+      "sha256": "db9ea46405a6adcba3395108ee0657ae64567945541eae29793e45c0c3787d4f",
+      "items": {
+        "1": {
+          "range": [
+            19095,
+            65464
+          ],
+          "status": "extracted",
+          "text_sha256": "f31e6ed9560e5e7c459b07c87f293b805ddf04822801dfc4ff3e89a49ae237bf",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            65464,
+            267448
+          ],
+          "status": "extracted",
+          "text_sha256": "86393bca9d4a37ee707f3d9ac257d3d9555a399b5ed934ee57522c60e747c1d4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            267448,
+            267490
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            267490,
+            272601
+          ],
+          "status": "extracted",
+          "text_sha256": "a7299e02c9b8145331f298824ad8d6a1093da1d3dd9418ee23b502e5be3f7500",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            280018,
+            339801
+          ],
+          "status": "extracted",
+          "text_sha256": "83dced6bdf3044698638601bc5ed4f26b15c28aa0c3ba0b137a18f9bf07dd787",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001640384_2019-12-31_LMFA_LM FUNDING AMERICA, INC._10-K_2020-04-14.html",
+      "offset": 1214825223,
+      "sha256": "db8e9cbd5daa01ed54a9a6d1be8b8de0727888165c2c68a142970aede0ba5058",
+      "items": {
+        "1": {
+          "range": [
+            4540,
+            31106
+          ],
+          "status": "extracted",
+          "text_sha256": "9fdc3b5aecc24c4e68623da9dcd816db29489df8d19730505d2d4b824a7a04f4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            31106,
+            80145
+          ],
+          "status": "extracted",
+          "text_sha256": "15d1dafbf8d9c6520bbef5aa6dde31de528045ff847697409e2ff26249239684",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            80145,
+            80187
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            82004,
+            111628
+          ],
+          "status": "extracted",
+          "text_sha256": "ca8f3117cd0b11440868fb995d07cf110eac011eb8a529a42677d5503f0d4d21",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0000025743_2020-12-31_TXMD_TherapeuticsMD, Inc._10-K_2021-03-04.html",
+      "offset": 57214882,
+      "sha256": "31c037ea7c08e04497b6defca7a8b57acd980efb1f63441a9d76609fd2b6bf43",
+      "items": {
+        "1": {
+          "range": [
+            10635,
+            141839
+          ],
+          "status": "extracted",
+          "text_sha256": "36f3f8250e8a43b9b4f97fe41bffb8b6a85a164569f4dcf0da94ccb7746fec5a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            141839,
+            314419
+          ],
+          "status": "extracted",
+          "text_sha256": "fa5161bc6a640f210b8996400a789928ff82678404926877869d6f59b86226e2",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            314419,
+            314459
+          ],
+          "status": "none",
+          "text_sha256": "df1095e37fa0e37c422505e3ef86a7466a7990907250acfca98d8929b4e6812b",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            323988,
+            406078
+          ],
+          "status": "extracted",
+          "text_sha256": "cef01cd7ea71fa72f2ee39a068079b033263d51b18b944faec29d95a6a2ef67f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001287032_2021-06-30_PBB_PROSPECT CAPITAL CORP_10-K_2021-08-25.html",
+      "offset": 813233654,
+      "sha256": "c9c0f3d930b762ba99ece02a23e193693e2f73668440ced9022fa4868734afcb",
+      "items": {
+        "1": {
+          "range": [
+            9852,
+            148881
+          ],
+          "status": "extracted",
+          "text_sha256": "44d69c2356cf96b3eca99d9e740cfacf91c4a2fcfc3cebdec3edc5ed7d1ab54d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            148881,
+            413057
+          ],
+          "status": "extracted",
+          "text_sha256": "8a8029755f6e1f12b50c86b9d52ac88464d2a58d7364d842a35dddfd3fde1df4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            413057,
+            413108
+          ],
+          "status": "not_applicable",
+          "text_sha256": "780510a762c3523cb2ff80f4be0a55708c571d128340a879c03538977c2f959c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            443624,
+            619952
+          ],
+          "status": "extracted",
+          "text_sha256": "ee5f4972403da0704343b45254d54fd37b305c11da4c2019530e5ca618b58acf",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0000882095_2022-12-31_GILD_GILEAD SCIENCES, INC._10-K_2023-02-22.html",
+      "offset": 420371873,
+      "sha256": "bce1283adfc034888e8f4ae45da8f19d25dc51dc8e83604e093bed7119e59401",
+      "items": {
+        "1": {
+          "range": [
+            9785,
+            75096
+          ],
+          "status": "extracted",
+          "text_sha256": "5adaffd953487d4515d262a4d7ee8e982b395eea6f5abcf9828ae0c3583de1c6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            75096,
+            144608
+          ],
+          "status": "extracted",
+          "text_sha256": "fcb70fecb03f65f5ac299dfd73e773a4c36ee2f65b1de8127202ea2aecfd0196",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            144608,
+            144662
+          ],
+          "status": "not_applicable",
+          "text_sha256": "3578b71b7177879777b39805004fb281ea3a07b1e98edef796aded8b480d5aa4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            151119,
+            185013
+          ],
+          "status": "extracted",
+          "text_sha256": "14e37e8f31268e056fff51452718d055d8ad4a4a464c4c448bccad5ad75f6c82",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001825384_2023-12-31_None_Stone Point Credit Corp_10-K_2024-03-22.html",
+      "offset": 1257810686,
+      "sha256": "be402929ee8256cb4dfea7dd4ddb0e564acc6f7a01e941a27b1a5203a5745762",
+      "items": {
+        "1": {
+          "range": [
+            18086,
+            108446
+          ],
+          "status": "extracted",
+          "text_sha256": "b77344be7f2c4c9894ea23e22a1c77d822bc33db85346b3a65bdf7793a74f803",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            108446,
+            257441
+          ],
+          "status": "extracted",
+          "text_sha256": "d8501c38ef79082b407870134234567e82b966879a933fa0b365e9e77f50f57e",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            257441,
+            257482
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            257482,
+            261266
+          ],
+          "status": "extracted",
+          "text_sha256": "5ec08a8153bd546b9733d61ae0264ee8e4544a6ac2a7f20bba6a4983bba43638",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            269226,
+            340472
+          ],
+          "status": "extracted",
+          "text_sha256": "77e65c6bfbbed785063bfc4cf88b614fbc7e4e713ab4ff9ca330498d5bbc3279",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001825079_2024-12-31_VLDX_Velo3D, Inc._10-K_2025-03-31.html",
+      "offset": 1203334111,
+      "sha256": "99e01940d2333fbcfa22dd1f2ca695ce5fa5b81cafab3a6e9764bf49fb3ea7f8",
+      "items": {
+        "1": {
+          "range": [
+            27072,
+            66274
+          ],
+          "status": "extracted",
+          "text_sha256": "086afe89d9a3f5196b781772fe9d4c87a242e2e157e28a088c12767bf540a804",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            66274,
+            212232
+          ],
+          "status": "extracted",
+          "text_sha256": "d355511cef9a272e5d5cd96c45f7a5b45bcdd278a07c8de787861a0ff297dd23",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            212232,
+            212284
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            212284,
+            219277
+          ],
+          "status": "extracted",
+          "text_sha256": "018c5d5da538f6f5758e9828e84ec4490e42358261a9d2793cf987be0532bd47",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            222265,
+            305398
+          ],
+          "status": "extracted",
+          "text_sha256": "62c09139ae75c71398bd7b51532376f80014768759c0f328979d41300a08b8ea",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001984086_2025-12-31_SEPN_Septerna, Inc._10-K_2026-03-09.html",
+      "offset": 1349145684,
+      "sha256": "338b7fcb21ee5f1387b3c51393e50298cbd11fca5d792dd0c6f9c350ea033da8",
+      "items": {
+        "1": {
+          "range": [
+            24603,
+            184452
+          ],
+          "status": "extracted",
+          "text_sha256": "83ffde8b73a678be1ed8959d8279179ce8afff701c5c83d2da3663e7dc7dfede",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            184452,
+            565785
+          ],
+          "status": "extracted",
+          "text_sha256": "38f64c91354d3f58d99918d5e4f47e59876558623dbdedfa468df5d2efbd1e3d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            565785,
+            565826
+          ],
+          "status": "none",
+          "text_sha256": "7d0f316c21ff85aedb0c15dfc7a867e2b8e3090faa6f851273aabe6a613a1d5a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            565826,
+            569554
+          ],
+          "status": "extracted",
+          "text_sha256": "5dc99de71105f022e88b3adcf01cc8c00066bcd4dac19a775464e5d44714cdcd",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            576163,
+            637044
+          ],
+          "status": "extracted",
+          "text_sha256": "164e8ba3e390e94b872c977a0e086347d18c47daac63a2e5c2c3ddeff816e311",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001006655_2026-06-30_EPM_EVOLUTION PETROLEUM CORP_10-K_2026-09-16.html",
+      "offset": 54745363,
+      "sha256": "fd7aea8c5fc1fd902185f2dbf77fbb97e75d81d605ec30eb8c368d4bebce6e81",
+      "items": {
+        "1": {
+          "range": [
+            26386,
+            89392
+          ],
+          "status": "extracted",
+          "text_sha256": "20d855b4349ca5d8b55d722c7285a4e955de7570dea8ed265acf4a221aef6f31",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            89392,
+            145670
+          ],
+          "status": "extracted",
+          "text_sha256": "43ea27ac9d39081f078f4c93a1bc20031e21a98b3b85957636f547e522a8a515",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            145670,
+            145711
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            145711,
+            148717
+          ],
+          "status": "extracted",
+          "text_sha256": "a902444223e7bd7ebe7850e87e72c91e442a2ca8a80e28f66231a1adfd8352bf",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            151950,
+            203472
+          ],
+          "status": "extracted",
+          "text_sha256": "c7a853a03f2bb2779aeb286d86c4ee9ad48a32296d1312cb0014f44075f0b897",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001777393_2019-12-31_SBE_Switchback Energy Acquisition Corp_10-K_2020-03-30.html",
+      "offset": 1374198189,
+      "sha256": "dc685eef5dd376d77d42a09775e0ea645b2a3765e83566ddecfab9e0635e2214",
+      "items": {
+        "1": {
+          "range": [
+            10787,
+            93928
+          ],
+          "status": "extracted",
+          "text_sha256": "68782f3b2597003ec577f6ae0c2f070f17ba3e153c465a2fe854f0cfff6175ee",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            93928,
+            225210
+          ],
+          "status": "extracted",
+          "text_sha256": "513820458e5b07cd86b88beeb76ac2f130bb3f5fb64bd1f278b46cc0f8e6af29",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            225210,
+            225262
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            231775,
+            251884
+          ],
+          "status": "extracted",
+          "text_sha256": "ec379d0025c0082005eb1858f8d6d2790afc6bab3813352aded243f34f4c07d3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001017491_2019-12-31_SEEL_SEELOS THERAPEUTICS, INC._10-K_2020-03-17.html",
+      "offset": 517300962,
+      "sha256": "08643c6e51d1359f39aeda6ca1d22d6d85f308521fa7b7cb9fe960d2ded564e0",
+      "items": {
+        "1": {
+          "range": [
+            7604,
+            94688
+          ],
+          "status": "extracted",
+          "text_sha256": "93aca872dfd384cab0b15a53af650709762d86173a6c1b264d58009df6b3aac7",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            94688,
+            247362
+          ],
+          "status": "extracted",
+          "text_sha256": "c78273173c7de5156e91d0a76ff9ae9df6ff798e16dc5c79d3005290cb481cbf",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            247362,
+            247403
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            251841,
+            296318
+          ],
+          "status": "extracted",
+          "text_sha256": "900599cece685e22f96326fa0730b8d54549f8fdf605008692ec121b65e43599",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0000744218_2020-12-31_CLDX_Celldex Therapeutics, Inc._10-K_2021-03-29.html",
+      "offset": 299991543,
+      "sha256": "5a8d0bc7216aabb5d633ef1a613a14b02becde2f7791eeae79e520d69b014e50",
+      "items": {
+        "1": {
+          "range": [
+            11404,
+            98864
+          ],
+          "status": "extracted",
+          "text_sha256": "29134ce328f3a2dcf9d9dbe4f867e7f0069e5ee4ae85ae9bcbacf45e7848b767",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            98864,
+            224244
+          ],
+          "status": "extracted",
+          "text_sha256": "b6570807a11483f42ae3b46f01e1c98f4a5301ef51e6e887c024e3265d5e4f91",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            224244,
+            224311
+          ],
+          "status": "none",
+          "text_sha256": "86bdb24ff7c0100af4a0eba21c8a5edaeaabe55739e480b2d761320cdab7df79",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            231858,
+            299113
+          ],
+          "status": "extracted",
+          "text_sha256": "6e198990df443892e98715da60a994e88ea272213f10bedfdd4e18144e227b97",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0000010456_2020-12-31_BAX_BAXTER INTERNATIONAL INC_10-K_2021-02-11.html",
+      "offset": 27892133,
+      "sha256": "44493a39125b7eb4288a315f68bab16959d889c820e316ad3cdf0891e9ddd543",
+      "items": {
+        "1": {
+          "range": [
+            5803,
+            32662
+          ],
+          "status": "extracted",
+          "text_sha256": "46bbe099220253efab354508fb02264e6efaeee7e7e0de8597bced4203c0255c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            32662,
+            101562
+          ],
+          "status": "extracted",
+          "text_sha256": "94a17efe7cecfe1644d42cabd4717ff96dd6351e78047cb1c8de45b8ed83c323",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            101562,
+            101604
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            115700,
+            207377
+          ],
+          "status": "extracted",
+          "text_sha256": "ebf7393faf1c339af4076871c120b90c21222ad57e82c06a21dd1fc4c6e055ce",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0000921183_2021-12-31_HMNF_HMN FINANCIAL INC_10-K_2022-03-04.html",
+      "offset": 496109722,
+      "sha256": "3cfb4934621b24bf0a76142ed0d8d15323e5ca31835ffb49fa37f3538b78dd37",
+      "items": {
+        "1": {
+          "range": [
+            10284,
+            89080
+          ],
+          "status": "extracted",
+          "text_sha256": "a38caaf391d7958fac2e383b7a601d852be975cefd443dbd44ea19e7102c6a2c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            89080,
+            132678
+          ],
+          "status": "extracted",
+          "text_sha256": "a1fea1e7c4063528a1b8385935f8ebac75de035eec948daaaaa7aad83974e974",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            132678,
+            132740
+          ],
+          "status": "none",
+          "text_sha256": "0162aa9780345a00cb8ee009a3a8ddc0276888c7be886e0a858648d389782ace",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            135486,
+            135856
+          ],
+          "status": "incorporated_by_reference",
+          "text_sha256": "3232de0023c1ff597d16559b8d35d2ae14f3391d8a4893037daf61c00af3b3fb",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001487931_2021-12-31_FSSN_FISION Corp_10-K_2023-01-03.html",
+      "offset": 1057111969,
+      "sha256": "ad1b03b64792b676e2a2ef8f1d563210be02f226d98baebb46e6782bb453f0aa",
+      "items": {
+        "1": {
+          "range": [
+            6460,
+            23941
+          ],
+          "status": "extracted",
+          "text_sha256": "9ef088f0482df4ba0a16b1f5bbdecfc94e1fffbbad3c7576287563a9ecbf22a3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            23941,
+            53031
+          ],
+          "status": "extracted",
+          "text_sha256": "498ab88d540ee6b31935b4bec8e2575f542e22e766618c9a9701a6a446358561",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            53031,
+            53102
+          ],
+          "status": "not_applicable",
+          "text_sha256": "a5c10491b7ac4ccc758f0eeded38d20959af78583542fcbdbaf1157e4c3f83b8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            66816,
+            91468
+          ],
+          "status": "extracted",
+          "text_sha256": "10ca2810b23777d199cb043aa0194301f0e7e7ff1c04fa835fa536a0ed771549",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001003815_2022-12-31_None_BCTC IV ASSIGNOR CORP_10-K_2023-03-22.html",
+      "offset": 542515794,
+      "sha256": "22e43510636d510e2ce49d72d804f6fe89ce9737ed03bd4ec747186888c187b3",
+      "items": {
+        "1": {
+          "range": [
+            5051,
+            13298
+          ],
+          "status": "extracted",
+          "text_sha256": "36fcc633bc9cbfd038d70a4884480f6d2f25daebf2f98f84df03a84656d05124",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            16029,
+            16218
+          ],
+          "status": "extracted",
+          "text_sha256": "28f652901fc08e305b5bf79bfc04c3316858a0d3977c7a1645b47056213721d3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001326706_2022-12-31_NAOV_NanoVibronix, Inc._10-K_2023-04-17.html",
+      "offset": 847633455,
+      "sha256": "e40f31b1f3f4fa8e8fee856518c936842f4ccdd5e05038912a6fc648ce182091",
+      "items": {
+        "1": {
+          "range": [
+            4287,
+            155232
+          ],
+          "status": "extracted",
+          "text_sha256": "8a504fc99405afd481bc491953f804297e032dc52b307c0d18a4e25e7dd6d265",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            155232,
+            241459
+          ],
+          "status": "extracted",
+          "text_sha256": "6b51c910f3dd91f032e0a86935f3b0ae3bdd200575dfc3531da42b10b883874f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            241459,
+            241499
+          ],
+          "status": "none",
+          "text_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            256609,
+            291367
+          ],
+          "status": "extracted",
+          "text_sha256": "57c54da5d10feaab9a42da67178500b73485870e0ba903c399dae07f6a3d5c3f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001850502_2023-12-31_NFYS_Enphys Acquisition Corp._10-K_2024-04-16.html",
+      "offset": 1323813952,
+      "sha256": "52d95dbe99c1a71b89be8f153b21b346af9e8d60af77d128441072786c851720",
+      "items": {
+        "1": {
+          "range": [
+            13262,
+            95268
+          ],
+          "status": "extracted",
+          "text_sha256": "ad7e090a4b51704bd6fbe8131dc1d459ce9f6b6287e8c33a4b14a9e7f39eb221",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            95268,
+            274858
+          ],
+          "status": "extracted",
+          "text_sha256": "b896ed2a57b8fe2c370aa09876a1d3a40c5e9833196c9a3e1281ac5e1cc86eb9",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            274858,
+            274920
+          ],
+          "status": "none",
+          "text_sha256": "74f8b8c32faef34602f16d881fd167ac907566864a34823ed623e5f79dc2689a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            274920,
+            276254
+          ],
+          "status": "extracted",
+          "text_sha256": "b841973fe6fbf7a4a1dbc76cc82475cef74c73d90ede0dc17f5ea86ce138c11f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            283975,
+            303390
+          ],
+          "status": "extracted",
+          "text_sha256": "aa4adc5fb95c686888b3eb1be398a94a0705d80999dcfad29a122ad42e9a927a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001735948_2023-12-31_GBNHF_Greenbrook TMS Inc._10-K_2024-04-26.html",
+      "offset": 1121435723,
+      "sha256": "52cf156822fc55eeee12fc35cbc0b07873e5868b4bf638a96ecffbbca8a91254",
+      "items": {
+        "1": {
+          "range": [
+            16899,
+            120509
+          ],
+          "status": "extracted",
+          "text_sha256": "95fe9ea8035ab2ff49969ca6ddccb1d4b673afad1f25e6e3d938b87a57a6821f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            120509,
+            274085
+          ],
+          "status": "extracted",
+          "text_sha256": "53db7382a1be8a2608f8ab477d86c9ec99ffbb3fceaa4473122b1710fab6d68f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            274085,
+            274125
+          ],
+          "status": "none",
+          "text_sha256": "652656ac158e661e5e65ff30b5d91d75b2170e21977a5be06bf0607adb04b983",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            274125,
+            276601
+          ],
+          "status": "extracted",
+          "text_sha256": "781f90548b843e00f56911054ff95820e224357b9e68e2a9fd2e369230d3ed19",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            292735,
+            379363
+          ],
+          "status": "extracted",
+          "text_sha256": "120643b53c72e36b3df0669fc8abf2eed33eefbd8cfd29ea025b98a739f91219",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0000881453_2024-12-31_None_FORTITUDE LIFE INSURANCE & ANNUITY CO_10-K_2025-03-27.html",
+      "offset": 305799384,
+      "sha256": "5e7ba0bb6eff8a4534d0fbb7779b0afd8a303b5d3023d4fe42e07de3f31603ff",
+      "items": {
+        "1": {
+          "range": [
+            8939,
+            58716
+          ],
+          "status": "extracted",
+          "text_sha256": "76e4e42287d7cfae6f1305e0602756c637dae10c8734b073dbac6963b52a68b4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            58716,
+            105514
+          ],
+          "status": "extracted",
+          "text_sha256": "5ffaa54692b205600e259cfd93dce38f41425862d027b87d86bac9124d008240",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            105514,
+            105555
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            105555,
+            114716
+          ],
+          "status": "extracted",
+          "text_sha256": "f7a2ebc3f4e05ae87a538e29d3d9c7dec88e79085889443bacb2405f7fabe1bc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            115471,
+            160192
+          ],
+          "status": "extracted",
+          "text_sha256": "81162917c2b3a6f759688ea939ec3c12956ed5ca3a895e2b576524937f3dd1fc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001494582_2024-12-31_BOC_BOSTON OMAHA Corp_10-K_2025-03-28.html",
+      "offset": 781339620,
+      "sha256": "4666de62cd9b1d23226f6953e294818998ebb01055de4be5741a1ede4ce20845",
+      "items": {
+        "1": {
+          "range": [
+            14443,
+            97443
+          ],
+          "status": "extracted",
+          "text_sha256": "5b7f16fd33fa497c3a73ed3a391f9eca6c3e99beaf0b729bb1d47fc503e94d51",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            97443,
+            221698
+          ],
+          "status": "extracted",
+          "text_sha256": "0f246fdaa97c01e83386e2bb945ccfd023b576b09c092da368c12f831223863d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            221698,
+            221740
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            221740,
+            228660
+          ],
+          "status": "extracted",
+          "text_sha256": "edfb05d274e8f493e25e09f3256e93ef45ee7e85059665d6b8b1ce806d73a0ca",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            236262,
+            317702
+          ],
+          "status": "extracted",
+          "text_sha256": "6a4565f8a4d63f3bdec819fc13c6057599c4b336ed93dc645e48a2f9736b64ec",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0002033362_2025-12-31_None_Audax Private Credit Fund, LLC_10-K_2026-03-24.html",
+      "offset": 1397516074,
+      "sha256": "09059011017bbd5940198e9cb206f4e49278cbafef9a0281ca3e146b9ec63e91",
+      "items": {
+        "1": {
+          "range": [
+            18826,
+            188490
+          ],
+          "status": "extracted",
+          "text_sha256": "ebee19cbf9502d298c33110deefe3554679885f19c180d7be9eefa55f73ef84f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            188490,
+            435988
+          ],
+          "status": "extracted",
+          "text_sha256": "305ce3fb1a9f62382f5ed85d6bacf6c5bc2fee61bff71e1b4793009118fc45c8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            435988,
+            436029
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            436029,
+            439646
+          ],
+          "status": "extracted",
+          "text_sha256": "ad1e547289edc9436c31bc0a9a36291b8c62946160f53eb38c2db3f4dd955ea8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            443532,
+            497738
+          ],
+          "status": "extracted",
+          "text_sha256": "3853b3646a91cca9da55f07f07fbb15814296db3d23ebffc73b0a8aeebf4be4f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0000845877_2025-12-31_AGM_FEDERAL AGRICULTURAL MORTGAGE CORP_10-K_2026-02-19.html",
+      "offset": 267428669,
+      "sha256": "7f10c88404b54499256b9215de6bb76790993444526b9a3ee1425d9bac0ad014",
+      "items": {
+        "1": {
+          "range": [
+            12670,
+            73522
+          ],
+          "status": "extracted",
+          "text_sha256": "90e0ccef5790a2d34e2bbe29cc3436ae6191c2a4e7e7c10ec02a997b47cc2ad5",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            73522,
+            128186
+          ],
+          "status": "extracted",
+          "text_sha256": "54ff09be513425d04170117e74a57cd426b077b4f0d0c156ceb8ff5b3db0c662",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            128186,
+            128226
+          ],
+          "status": "none",
+          "text_sha256": "dd7eaaba0425544318c3a17a47954b73f33cd73c2717768f48cbf1d850025c60",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            128226,
+            135449
+          ],
+          "status": "extracted",
+          "text_sha256": "fa51bc658342bb79854a509875c3496e20b5ed62119d951e315d380c378ca7d7",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            144299,
+            277486
+          ],
+          "status": "extracted",
+          "text_sha256": "6fe2483cc90828e8138f54486459edd6572effd5515af997895c1af53725b206",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001070524_2026-06-30_GCBC_GREENE COUNTY BANCORP INC_10-K_2026-09-09.html",
+      "offset": 64138246,
+      "sha256": "56381c959d81d97cbd349574aadd0ca26e1580408f7a01599a93659cf39776a2",
+      "items": {
+        "1": {
+          "range": [
+            5828,
+            110425
+          ],
+          "status": "extracted",
+          "text_sha256": "e029c14c40b1031020036b378738636d2a873f21c96a3fd43a824f587f9a357d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            110425,
+            110494
+          ],
+          "status": "not_applicable",
+          "text_sha256": "05b1327db7d9321083451cfd05e47a3c6b897ecb32ea819a3d849424674c9364",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            110494,
+            110544
+          ],
+          "status": "none",
+          "text_sha256": "06d5362e0282db5a6b78a00a7b73cea80cdc563e31e395bfcec28eafce63cf12",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            110544,
+            119685
+          ],
+          "status": "extracted",
+          "text_sha256": "f754a1d98a7d814f71a407c751be3de849aa07e346c66ef96b3e4fb389ce2e22",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            124292,
+            218274
+          ],
+          "status": "extracted",
+          "text_sha256": "384470440033397ab23187a2b3ee31797b93401ca11698dfb288e79bd36658d6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001603793_2026-02-28_NRIS_Norris Industries, Inc._10-K_2026-05-29.html",
+      "offset": 104066342,
+      "sha256": "989c84a060c628ef61ac70f608759bb3a53b596c25dfcbacc34bbe4e013f41d0",
+      "items": {
+        "1": {
+          "range": [
+            8950,
+            34621
+          ],
+          "status": "extracted",
+          "text_sha256": "e5dd8ace17a4e0d8cce08c4ac84c1e4e76621854d83da1dde2633d821a134ed4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            34621,
+            76784
+          ],
+          "status": "extracted",
+          "text_sha256": "f1ba56e6d0ff82888f25bf4e71c112a7d004f194c27fd43bf189d1bfca58f29e",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            76784,
+            76886
+          ],
+          "status": "not_applicable",
+          "text_sha256": "a6cf3fd641394889ac18114d68b302746bbba60545dc4af22c0e64f72fd36d4a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            76886,
+            77951
+          ],
+          "status": "extracted",
+          "text_sha256": "0c97cce3a4ea1bc9dde65b17e96c200dbdc1d15ad25bd6b1626324fe060b1e25",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            79759,
+            92359
+          ],
+          "status": "extracted",
+          "text_sha256": "d71607c1347d4d802d4731c3300e75739db62889d3599e0d63772b94cded5e18",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001746119_2019-07-31_MUGH_MU GLOBAL HOLDING Ltd_10-K_2019-10-25.html",
+      "offset": 1348106657,
+      "sha256": "549316a4fafc7a54a4f4e44c6f212710751acad95c8f239ee11960b578de408d",
+      "items": {
+        "1": {
+          "range": [
+            8056,
+            24093
+          ],
+          "status": "extracted",
+          "text_sha256": "2c6de8861a28270121212f60832a5afbd3bbb1b9ab81d9d3e69267c940ca4eff",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            24093,
+            24279
+          ],
+          "status": "not_applicable",
+          "text_sha256": "e59c0d937656f73d31b486706f7e6686d3349ca468793e31bf40a6c08746ae2d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            24279,
+            24478
+          ],
+          "status": "not_applicable",
+          "text_sha256": "37c0e723f9f34485171e61813462ba928535fb0dc2389994abee45ef1af0d939",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            30622,
+            47101
+          ],
+          "status": "extracted",
+          "text_sha256": "cdf07d6e9f849f219e192c607fdb1c0f55dba1e49ffae4eb4522b8b9632ba746",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001627475_2023-12-31_UPWK_UPWORK, INC_10-K_2024-02-15.html",
+      "offset": 983450015,
+      "sha256": "cfc7788522dd1ea6f967484de0c02d3ef2bdb47574300956d8272688ef8ecc87",
+      "items": {
+        "1": {
+          "range": [
+            9853,
+            48757
+          ],
+          "status": "extracted",
+          "text_sha256": "d94c5c567283dc2c0696f487e7b8fbff848d946335a3bb892847ea027e42080e",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            48764,
+            197236
+          ],
+          "status": "extracted",
+          "text_sha256": "7520a2aab48928eb36c70e7ffe18345b691d431663bff2055be1a0938c9d451b",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            197236,
+            197288
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            197288,
+            207026
+          ],
+          "status": "extracted",
+          "text_sha256": "f15f60acec305d8d9eeeec9b5fbab86ac3d7e489ad97891f8cd04fe7a7c2b6ab",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            210926,
+            275033
+          ],
+          "status": "extracted",
+          "text_sha256": "e7f4aaedacb24d4f1a873e16da56649b9f4d70545c7bc12edffc079fc6deb123",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001068851_2025-12-31_PB_PROSPERITY BANCSHARES INC_10-K_2026-02-26.html",
+      "offset": 450380085,
+      "sha256": "f77ae251637e87dec7dd365bad2f63130d8fba1f6b331c3ca8f50cad5047f997",
+      "items": {
+        "1": {
+          "range": [
+            5932,
+            81130
+          ],
+          "status": "extracted",
+          "text_sha256": "9bcf3eff7f09d64f121f96d2fb8615e2ad559898e6385beb45bec2e4d370ec91",
+          "groups": [
+            "historical_2019_plus",
+            "targeted_4"
+          ]
+        },
+        "1A": {
+          "range": [
+            81130,
+            162952
+          ],
+          "status": "extracted",
+          "text_sha256": "0aa6868f9f4c245688ab30b18d19aad07acc0ca3f302b1be7b3530b5ca2adc8d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            162952,
+            162993
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            162993,
+            170647
+          ],
+          "status": "extracted",
+          "text_sha256": "5f55393d0f444c898c16bf19099a71b69dcec491e345226541c23a9bd1a95d8d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            179175,
+            325698
+          ],
+          "status": "extracted",
+          "text_sha256": "7853899b556f75e5c916519f3ac937ba05d9fae0eb29acaff1e1f888cfb300dc",
+          "groups": [
+            "historical_2019_plus",
+            "targeted_4"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001363829_2019-12-31_ESGR_Enstar Group LTD_10-K_2020-02-27.html",
+      "offset": 836772250,
+      "sha256": "559d5e1315ca25199d3f5e591da6550d710783d2e76547ccd976f53869126ceb",
+      "items": {
+        "1": {
+          "range": [
+            10863,
+            121413
+          ],
+          "status": "extracted",
+          "text_sha256": "8cf44c5a3143807db8c73d41adb49ea3134bcd433b382993425901fbad5ef922",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            121413,
+            224174
+          ],
+          "status": "extracted",
+          "text_sha256": "bb58b54b9d752d7b86635bdbe3736c8b5108a62a796e1111ae9cebafb5c1c85f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            224174,
+            224225
+          ],
+          "status": "not_applicable",
+          "text_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            234847,
+            458535
+          ],
+          "status": "extracted",
+          "text_sha256": "73c4b8a51d5e32419089adff39fda54bb0c4fa3ef7a1d6c91aefa8b516738cd4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001356104_2019-12-31_MLNX_Mellanox Technologies, Ltd._10-K_2020-02-20.html",
+      "offset": 828783360,
+      "sha256": "7ccbe49bfb393ad9c67322654d902c354aacdce47ac053d9ae606db58ea1ff9d",
+      "items": {
+        "1": {
+          "range": [
+            8417,
+            67748
+          ],
+          "status": "extracted",
+          "text_sha256": "193787d3a1f7b603936f36765171e43449ad41dd0b9b79519f7a1892d8235ee0",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            67748,
+            165636
+          ],
+          "status": "extracted",
+          "text_sha256": "cd44e43f6af39d021a13e9b64d65f22f6b2ac9832faf8d7022af778d9f91d34f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            165636,
+            165676
+          ],
+          "status": "none",
+          "text_sha256": "94fbe8847eb47f3cf6b865cc83a501858338285d8eb55efb4caa44b64534b86b",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            172835,
+            226830
+          ],
+          "status": "extracted",
+          "text_sha256": "57d8988f96eeb7637faa6331cbf4310b40b1211afe85fdf04fd838b7ff197a1d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001173420_2019-11-30_NG_NOVAGOLD RESOURCES INC_10-K_2020-01-22.html",
+      "offset": 708231974,
+      "sha256": "13bc684ad6e51a9f0fb443d2199d4fef3be1922943a326623be4e679a11ce276",
+      "items": {
+        "1": {
+          "range": [
+            36349,
+            50510
+          ],
+          "status": "extracted",
+          "text_sha256": "aa0098b66f5083b662a4c8cd14e4108fa7dbe5c603074e43041a9640b8afc591",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            50510,
+            106794
+          ],
+          "status": "extracted",
+          "text_sha256": "0a68d9fd45fefee8f661894141aa82828a99e4f6afeb52239a4ea95d575e2c4c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            106794,
+            106862
+          ],
+          "status": "none",
+          "text_sha256": "f98d4b84db28d89e6c98c6060ae6a22545ed55e86b12a8e23951e9b2312f7449",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            175325,
+            196728
+          ],
+          "status": "extracted",
+          "text_sha256": "7f3a05bfc63ca47dc63fe6c6adc61d997fafbaa5b995fdf8b852c72443caac57",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001710495_2020-01-31_PNXP_MINARO CORP_10-K_2020-06-05.html",
+      "offset": 1391279468,
+      "sha256": "57ad6689eb0e520edcfccb968daeb1bbe17d711388f80d76d15242571ae4976e",
+      "items": {
+        "1": {
+          "range": [
+            3869,
+            17426
+          ],
+          "status": "extracted",
+          "text_sha256": "60e2c6ea7f0f5d50557b2feadcbe2ce981c02575838f20fd54d2caa6445335d2",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            17426,
+            17495
+          ],
+          "status": "not_applicable",
+          "text_sha256": "a31cc8e5fedd3c71b0e045da3b68571d595d2ac93a634443f16710583cf1f7a1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            17495,
+            17577
+          ],
+          "status": "not_applicable",
+          "text_sha256": "31479efe4a5effd456aaba31f5974723e12746b99a3a14962f77d0220f8928f4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            20737,
+            26248
+          ],
+          "status": "extracted",
+          "text_sha256": "ba6045027dfa19bd757a8621497a2eabed6f04979aaa075c074c207abb7088a4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0000764478_2020-02-01_BBY_BEST BUY CO INC_10-K_2020-03-23.html",
+      "offset": 315246661,
+      "sha256": "7e2e117579788be0ce2cac2d7cdfceb68f4b879509b3cf72ef9b44904e1e5bc1",
+      "items": {
+        "1": {
+          "range": [
+            6763,
+            21850
+          ],
+          "status": "extracted",
+          "text_sha256": "4c4bd76b90f3e7d4dc46be5f0eeedcd14cc3860b4f6a58745ee27568d3099ae7",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            21850,
+            73057
+          ],
+          "status": "extracted",
+          "text_sha256": "92dfe03c9be1904a7c0a7e614b24271f17138062d103265588a8321e6e3cd268",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            73057,
+            73132
+          ],
+          "status": "not_applicable",
+          "text_sha256": "83c1fcd3806a198d31e5c54df46c3e9a5eecb4f0d6df067d5b74c2728a7b3037",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            98356,
+            154371
+          ],
+          "status": "extracted",
+          "text_sha256": "9d13ac841878400d76333210975c5f7365ddfa10264378430120aded62bba980",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001700849_2020-11-30_VADP_VADO CORP._10-K_2021-02-03.html",
+      "offset": 1374593653,
+      "sha256": "876508d14af972ae38be2d74352724b1f3d85e8bd5ef52a62dfc28b3530e7a10",
+      "items": {
+        "1": {
+          "range": [
+            5125,
+            11628
+          ],
+          "status": "extracted",
+          "text_sha256": "2a60952e4a072d84f95d9e41396c1e27b05c3a3c75e78d4e725fad3c05fff0ce",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            11628,
+            47433
+          ],
+          "status": "extracted",
+          "text_sha256": "e5db6d748d565ac732e4f2b886a7a165554d2e6b93bf51ac5521194f21ba33de",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            47433,
+            47485
+          ],
+          "status": "not_applicable",
+          "text_sha256": "cfaa2ddd35e7d164e7e2eaa564b0b63f855b5670de798c928ff57b88d7706beb",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            49703,
+            61230
+          ],
+          "status": "extracted",
+          "text_sha256": "a2638a21c20b5ada2ad4783afbcbfb6552ba8c64fb09732d53a0f4227b7f3428",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001841925_2021-12-31_INDI_indie Semiconductor, Inc._10-K_2022-04-11.html",
+      "offset": 1688139455,
+      "sha256": "0111aa62b0dba08bc00b30c2b9db327d72fe86d973f4d67b324a2175eb7a9db1",
+      "items": {
+        "1": {
+          "range": [
+            8347,
+            45856
+          ],
+          "status": "extracted",
+          "text_sha256": "23416a8d23a53e0b1d0ab94c20bd20f83c3a8c9f2087756f3cfbf1d9322e2ec6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            45856,
+            163453
+          ],
+          "status": "extracted",
+          "text_sha256": "0eed7f7d029dd3db37f49ca8d9ca71de61a73642b8589c4cfad1d9cefd01c22c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            163453,
+            163504
+          ],
+          "status": "not_applicable",
+          "text_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            165956,
+            211270
+          ],
+          "status": "extracted",
+          "text_sha256": "197df9522eee13e2dfe59634a6eb672c3c859095fae7943d081a1767c4656892",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001863428_2021-12-31_SCMA_Seaport Calibre Materials Acquisition Corp._10-K_2022-03-31.html",
+      "offset": 1748054237,
+      "sha256": "a9aef5f92fa8ee05f22a97519743f2a891a1da2a81ff18bf192b0a3ce6c26772",
+      "items": {
+        "1": {
+          "range": [
+            12374,
+            134915
+          ],
+          "status": "extracted",
+          "text_sha256": "a1c1488d8ec7e3e55d03df88782595ce34ee8323ebca4d1c6be7f66a38c3ccd8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            134915,
+            142155
+          ],
+          "status": "extracted",
+          "text_sha256": "d43be2d3ba25592e956a61841627d91a71fab4b0492a5f58c6cd5c4e7a2c5cd1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            142155,
+            142196
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            145650,
+            170895
+          ],
+          "status": "extracted",
+          "text_sha256": "cd954a0f2145c114cb27b4bcd07a0c1c4919a25aa0fb046bb0b9b3ee79ebccfd",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0000045876_2021-12-31_HSC_HARSCO CORP_10-K_2022-02-24.html",
+      "offset": 87421667,
+      "sha256": "b3567af7aad35a254bfce09fb87f4880e1e1aecee8b3321890e1cc820aa67b07",
+      "items": {
+        "1": {
+          "range": [
+            7743,
+            45867
+          ],
+          "status": "extracted",
+          "text_sha256": "1b5dcfdbb5a23820417c376a1623103dfb062a1f931d84e565f08bbe71b72080",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            45867,
+            102302
+          ],
+          "status": "extracted",
+          "text_sha256": "de298a98ab94245e59d905ab35f013dd3ce60455a29f44ac569c446a0ea527c0",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            102302,
+            102347
+          ],
+          "status": "none",
+          "text_sha256": "7ce50ae15a57e7a72abce8d293cb1b706835ce30921a80c1b9e8ad2af05f0997",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            112112,
+            186743
+          ],
+          "status": "extracted",
+          "text_sha256": "f48b53352cd1a3e84e77585e5ce1d37c62663e5356c77d983cc58a66ad50b0f3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001061027_2022-12-31_VIRX_Viracta Therapeutics, Inc._10-K_2023-03-14.html",
+      "offset": 631919243,
+      "sha256": "7b8db978760f5b8c0088546081d468df99f9aa7f89a9221ffe2757ad79a7ede2",
+      "items": {
+        "1": {
+          "range": [
+            13403,
+            134254
+          ],
+          "status": "extracted",
+          "text_sha256": "abdf3d82ef096102db355ecfca60b2a3da95867e6959f67c788b7fce925c4365",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            134254,
+            451825
+          ],
+          "status": "extracted",
+          "text_sha256": "9b874f5ff710eb292a52ea76aeaa060227ceacd73825530417d3985739286c68",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            451825,
+            451877
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            454483,
+            485467
+          ],
+          "status": "extracted",
+          "text_sha256": "f7504d9368327445734242f7145dfcc5a3ad8f15fa967bede27455760912c6fd",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001793667_2022-12-31_None_Ally Auto Receivables Trust 2019-4_10-K_2023-03-24.html",
+      "offset": 1521543673,
+      "sha256": "995fa734f1df4f846a97da19ca497b974915db2e8a5864ccb3e598608000dbc6",
+      "items": {
+        "1": {
+          "range": [
+            4472,
+            4490
+          ],
+          "status": "omitted",
+          "text_sha256": "a18d9846689b7bde67a8909133235784c2f00e41152527aad845576310679ba4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            4490,
+            4513
+          ],
+          "status": "omitted",
+          "text_sha256": "c850c8b743b1c80d2df87cddee3c88a2cc2cc003a6312c1c40c4cdcd961aaba4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            5734,
+            5776
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus",
+            "targeted_4"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            4773,
+            4868
+          ],
+          "status": "omitted",
+          "text_sha256": "279bbf4134580369e9588072c10e656cb644e9f67f930feb16fde0bcdab48c48",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001481582_2022-12-31_RYI_Ryerson Holding Corp_10-K_2023-02-22.html",
+      "offset": 1040957433,
+      "sha256": "b89ae43a2e6d657a4b203120e4380b2e3989366853f8724920541092a10f34e4",
+      "items": {
+        "1": {
+          "range": [
+            9987,
+            52464
+          ],
+          "status": "extracted",
+          "text_sha256": "9b8a61a62e893845696eecf3459e3c41c3a89de5baf520b2082405ca43ab2705",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            52464,
+            107231
+          ],
+          "status": "extracted",
+          "text_sha256": "291e2c486b360c57fefea85c8d7df920243ba8c67309a90ec4e8833b6954c637",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            107231,
+            107286
+          ],
+          "status": "not_applicable",
+          "text_sha256": "7785e8ff81a60701a118d95c974873d10781a180ef69c42237aeeea5dd712e19",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            116555,
+            183878
+          ],
+          "status": "extracted",
+          "text_sha256": "dcc559eae69ebc301e164b53db048aef9c3a9845bd4d104880bde592f584f875",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001866368_2023-12-31_CWAN_Clearwater Analytics Holdings, Inc._10-K_2024-02-29.html",
+      "offset": 1355624977,
+      "sha256": "78a3590b4653c0a7242e1ad45da876f90306e8aa4151a329974336cce2038844",
+      "items": {
+        "1": {
+          "range": [
+            19823,
+            79113
+          ],
+          "status": "extracted",
+          "text_sha256": "edf05d8302c0caf8e0fd8ae11814dac5ccde92b5fa146e5ca449d1fd21dbfc3d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            79113,
+            206648
+          ],
+          "status": "extracted",
+          "text_sha256": "65d0436a731683e8b71217fc2fc54d22360ee43eb1a69bb7c0577193f8bb2f03",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            206648,
+            206690
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            206690,
+            211329
+          ],
+          "status": "extracted",
+          "text_sha256": "b4bc5d934e05fb18a75bfd2f048f6d8a291781040d3556f82efb8a9e337f1ecd",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            215993,
+            279662
+          ],
+          "status": "extracted",
+          "text_sha256": "e14334a90d6e79731e97572ee08b3a7e28fdc310bef114284a5fdc1c417dd911",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001326706_2023-12-31_NAOV_NanoVibronix, Inc._10-K_2024-04-08.html",
+      "offset": 647252932,
+      "sha256": "d2788d8948776a38a32a7e6c72f2797aa223f5d6f147798708936c009a13f8a7",
+      "items": {
+        "1": {
+          "range": [
+            5833,
+            154178
+          ],
+          "status": "extracted",
+          "text_sha256": "4042c2750ae2db8b46b00969d4265361ab7ce54bc7416ab7aa718c96f6bc7e73",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            154178,
+            242881
+          ],
+          "status": "extracted",
+          "text_sha256": "cc36934e52db5f0235d1f1f9dd9f0b317b7a70facc8b87e6f2bc0c7c63c79388",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            242881,
+            242921
+          ],
+          "status": "none",
+          "text_sha256": "bd7c018df2f9a3af990983a156a77a7e267bed966861581e720be80004a85454",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            242921,
+            248012
+          ],
+          "status": "extracted",
+          "text_sha256": "70f1b8b8b2cee26bf5cc14393e1c49ef2869a2b076ba45d6474a9f22e75f6998",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            259574,
+            294169
+          ],
+          "status": "extracted",
+          "text_sha256": "5c5ecc557ec22a28e8ed333b61cbfa6a4fa572397bef481c2ee9cc910e4cc9ea",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001847360_2023-12-31_BCOW_1895 Bancorp of Wisconsin, Inc. MD_10-K_2024-03-29.html",
+      "offset": 1314448701,
+      "sha256": "c20b7e8dc712c62d0c3caf96c47a7a0a319963b804798d156ad1cc28e5630850",
+      "items": {
+        "1": {
+          "range": [
+            6521,
+            131473
+          ],
+          "status": "extracted",
+          "text_sha256": "c6f601bdb04ce122e1255f2d44b06d7f8f0ea588918625f914f4a657e4e832b1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            131473,
+            189867
+          ],
+          "status": "extracted",
+          "text_sha256": "4656f5665639ed113bf320f5010860522bccf7b18bef8aceb95a58cae004c78a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            189867,
+            189911
+          ],
+          "status": "none",
+          "text_sha256": "e4074c45705b2b03b010b3c4ed27337b8c0e287c7284e97a3b3951dab16d6560",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            189911,
+            195939
+          ],
+          "status": "extracted",
+          "text_sha256": "c4a752457dac307d89706a108b30e232f56cd397353aded62ff2b4ff2bd48c3a",
+          "groups": [
+            "historical_2019_plus",
+            "targeted_4"
+          ]
+        },
+        "7": {
+          "range": [
+            199432,
+            256546
+          ],
+          "status": "extracted",
+          "text_sha256": "5712f5e1c48193825a1253d296df1294dacc557518c955c47ec987228b725b19",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0000923601_2024-12-31_RIME_Algorhythm Holdings, Inc._10-K_2025-04-15.html",
+      "offset": 367996396,
+      "sha256": "d6c6562dc2003680ac8a8a971f273590ff0fb2a7f1c03a47d98a0516c66db213",
+      "items": {
+        "1": {
+          "range": [
+            9014,
+            38912
+          ],
+          "status": "extracted",
+          "text_sha256": "52d24565376287eed18184f6dbbaee1a8fdc529197ec32eb1da5981e268708d1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            38912,
+            143403
+          ],
+          "status": "extracted",
+          "text_sha256": "55d55dd5eb8004dc16ffbd93ea3f224c12e79755b02a80efe14333a1fdb3498a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            143403,
+            143445
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            143445,
+            145771
+          ],
+          "status": "extracted",
+          "text_sha256": "8d29e97032fe54a01c8252a134cc290257a6bb151bb72e86246b4dac00332249",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            150653,
+            189852
+          ],
+          "status": "extracted",
+          "text_sha256": "045c0ad16cc96517307c1fe2e3ea890c4fa7e77fcd96ff1e4453eac5ddb4e947",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001885855_2024-12-31_None_Benchmark 2021-B30 Mortgage Trust_10-K_2025-03-13.html",
+      "offset": 1315503033,
+      "sha256": "cd89de17fd643c656029afd29e87436f65462f6ea059980babaa7f55bbea5c3e",
+      "items": {
+        "1": {
+          "range": [
+            24313,
+            24340
+          ],
+          "status": "omitted",
+          "text_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            24340,
+            24372
+          ],
+          "status": "omitted",
+          "text_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            24372,
+            24414
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            24414,
+            24447
+          ],
+          "status": "omitted",
+          "text_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            24715,
+            24819
+          ],
+          "status": "omitted",
+          "text_sha256": "cd0783afee6f176904149f59dd990ba0a7111714943015617384006df4b818a8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001402328_2024-12-31_SBFM_Sunshine Biopharma Inc._10-K_2025-04-01.html",
+      "offset": 693128369,
+      "sha256": "f2c515fdb8b0d68c4a557e25bc317da6e9c8cc30296ec94725b2b713166268f2",
+      "items": {
+        "1": {
+          "range": [
+            9738,
+            33150
+          ],
+          "status": "extracted",
+          "text_sha256": "83582426661f0c3b533a456b62889b897aae264d8afdf268999c0f861b116dae",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            33150,
+            74544
+          ],
+          "status": "extracted",
+          "text_sha256": "5757a568af20e63a882109380ed5a29e156e76cd1ccf41145f17874659d95058",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            74544,
+            74585
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            74585,
+            77129
+          ],
+          "status": "extracted",
+          "text_sha256": "038366e22f0aa865224303b1cd0c3403ba735fbf29c644dd9f5294babf329703",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            80338,
+            86842
+          ],
+          "status": "extracted",
+          "text_sha256": "2e4b59ef53734ed0a9cd6b93b7b448ae3b5b9bf4d58a115a745e7b8f8e968d0d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001441236_2025-12-31_CLW_Clearwater Paper Corp_10-K_2026-02-18.html",
+      "offset": 701476414,
+      "sha256": "a5ea3190bd6c24cd43138f4c3bad1a87d8392496d86f1d5565fd9938e5dc1488",
+      "items": {
+        "1": {
+          "range": [
+            10687,
+            26810
+          ],
+          "status": "extracted",
+          "text_sha256": "81bb2bce565ab291f9f9b39e930fa5c7d647f06fb5f6a9f408cfae5a26c6708f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            26810,
+            93284
+          ],
+          "status": "extracted",
+          "text_sha256": "9545cb9a6d333bcae2a8edf02f9cde5485c37663f12e3e1fced82551d4bfb0b0",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            93284,
+            93325
+          ],
+          "status": "none",
+          "text_sha256": "9f29d3db9ffc5707a3585084c7d95dd9ce287c94bdfb4c560d38ff4412e47ca1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            93325,
+            95114
+          ],
+          "status": "extracted",
+          "text_sha256": "ae0dda9797449955caa7e30065b28a8b6d5a8e8f879e7fcb27cddf844845901e",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            100569,
+            125114
+          ],
+          "status": "extracted",
+          "text_sha256": "54570987a5ea14e9828a2e9596a3f34b07f5b6fe8e1fb3c2ed1ebcffbf181151",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001895567_2025-12-31_None_BANK 2021-BNK38_10-K_2026-03-23.html",
+      "offset": 1265130140,
+      "sha256": "37f5ea8d7ab7f3e464d10582109d553fa373f4a9341b7d9a0e5fcab3ff5dce78",
+      "items": {
+        "1": {
+          "range": [
+            19876,
+            19903
+          ],
+          "status": "omitted",
+          "text_sha256": "4014893e737b736b70067f51cf2e72bd6770afdfdcc441e42362d080d07caeeb",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            19903,
+            19935
+          ],
+          "status": "omitted",
+          "text_sha256": "3e17dfa3cd2bdf395a34764bc0b5526ff277d7932670fa4c58d184b87c1b8670",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            19935,
+            19977
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            19977,
+            20010
+          ],
+          "status": "omitted",
+          "text_sha256": "12f47c5b9e06876d074d9a2dc5635497155db20a3e4bd7583c0535d663b72d6c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            20271,
+            20375
+          ],
+          "status": "omitted",
+          "text_sha256": "dcbad5f156281b20306d90f560663dee545275581c4a0354ec96bd46dc641be6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001532619_2025-12-31_PW_Power REIT_10-K_2026-03-31.html",
+      "offset": 788623078,
+      "sha256": "8a44f4cb94f32f48f7abbed1e8127b510aa6d028ffe3d7641206a30f2d1b618f",
+      "items": {
+        "1": {
+          "range": [
+            15130,
+            79065
+          ],
+          "status": "extracted",
+          "text_sha256": "260e25e636570eb94eaf76d3e441b4804e71b38530baba7528e764867167ea07",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            79065,
+            212125
+          ],
+          "status": "extracted",
+          "text_sha256": "f9fc2928bfc3f30f0b1adf60bb065415aa3de3243046e076855a69cab24be27e",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            212125,
+            212166
+          ],
+          "status": "none",
+          "text_sha256": "7d0f316c21ff85aedb0c15dfc7a867e2b8e3090faa6f851273aabe6a613a1d5a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            212166,
+            216387
+          ],
+          "status": "extracted",
+          "text_sha256": "904d94a64f364a9b4541e9eb841ce6ef8b697736873875f85d44bc1cecddad3a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            233063,
+            273848
+          ],
+          "status": "extracted",
+          "text_sha256": "63d6ab5578d75ecbe1e889339bb43454574b9d7fe2490e43a511b5c5ba5125f9",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0000110621_2026-05-31_RPM_RPM INTERNATIONAL INCDE_10-K_2026-07-22.html",
+      "offset": 21383464,
+      "sha256": "903eafdc2b53410c7061841a38319e5525986780132cb8603d5f01a421bdc3b9",
+      "items": {
+        "1": {
+          "range": [
+            5507,
+            47637
+          ],
+          "status": "extracted",
+          "text_sha256": "dfd0b206bf71e5574b463f24a0379f631bfc627b246f729edca509bff036658c",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            47637,
+            94748
+          ],
+          "status": "extracted",
+          "text_sha256": "3c771fd3e1617adc818ad75c7fb546abbbf3b708f994d0379b192b406ed08436",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            94748,
+            94803
+          ],
+          "status": "not_applicable",
+          "text_sha256": "1b4d1873f84571246d8aeb7f1640e457f5d5a064bff0a36969d0e8cf4273b8ae",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            94803,
+            99831
+          ],
+          "status": "extracted",
+          "text_sha256": "5e909bf9ef9215d67d5b35817c302f5504cce340f58d3e664bc88b0487554c4a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            107248,
+            151862
+          ],
+          "status": "extracted",
+          "text_sha256": "18a29626861c658876c1c8599e1b6238e08a53b6a5864463e442eba44043bff2",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0002003263_2026-02-28_None_CarMax Auto Owner Trust 2024-1_10-K_2026-05-27.html",
+      "offset": 143787163,
+      "sha256": "0fc9a03ea13aacea97e063d994875739eaf6a2ab8a88e269c0f1896689545bae",
+      "items": {
+        "1": {
+          "range": [
+            5074,
+            5092
+          ],
+          "status": "omitted",
+          "text_sha256": "eef72009050cbc1e403e87cb40ae1e55526166dccf48aaf4bdfaa7f0656de9e6",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            5092,
+            5115
+          ],
+          "status": "omitted",
+          "text_sha256": "d1d9cd00bf66aa01666c4114c70eb6e4f52e80330fcbbaa59987d792f434e38a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            5162,
+            5204
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            7010,
+            7105
+          ],
+          "status": "omitted",
+          "text_sha256": "766cf015e35e340f590c13455c8dd9728695c7c53c38d5fd50fef55270ff622a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001697884_2026-01-31_None_VITASPRING BIOMEDICAL CO. LTD._10-K_2026-06-17.html",
+      "offset": 115563396,
+      "sha256": "12e595e74235947f4e9f899c9f91917de2d5f1bc87215ec87c69c3a5b128e2cc",
+      "items": {
+        "1": {
+          "range": [
+            9045,
+            32906
+          ],
+          "status": "extracted",
+          "text_sha256": "8132fbab1f040975fd6bcd31042780c8a956a9214dee1dd9e26a1fa3f62b2f3e",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            32906,
+            51522
+          ],
+          "status": "extracted",
+          "text_sha256": "5aec9d27f76794d17ea6f712a97bb799dbb243fd2bca74eb72eb5c7bc734e737",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            51522,
+            51564
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            51564,
+            54175
+          ],
+          "status": "extracted",
+          "text_sha256": "bd8fe6665c9357b09e5778676234462f54805f77457a3b0a910a133879231ae3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            59643,
+            78540
+          ],
+          "status": "extracted",
+          "text_sha256": "543be32d4b15a455d5c74b809c4a78ab0493181247d89c6acebd5631638a0093",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0001686850_2019-12-31_MOTS_Motus GI Holdings, Inc._10-K_2020-03-30.html",
+      "offset": 1274663355,
+      "sha256": "db7583efbc0b467ce581616486e476505b7da7c87d378efb29c2ea4e90ff2e4e",
+      "items": {
+        "1": {
+          "range": [
+            9025,
+            108003
+          ],
+          "status": "extracted",
+          "text_sha256": "08c8cfdd33de17827ba5efae39a4f55032aad2457e8c64f9e78353e3b918de34",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            108003,
+            223671
+          ],
+          "status": "extracted",
+          "text_sha256": "cb172f32365654340d9d7f4a9dacbaac873b228924c944c8edbd8bcceb74af70",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            223671,
+            223722
+          ],
+          "status": "not_applicable",
+          "text_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            228017,
+            259892
+          ],
+          "status": "extracted",
+          "text_sha256": "dea7c3a19a5b5fd797a006189e927cc2bb194f224715863cbee93a37f4907b99",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001813756_2020-12-31_BOWX_BowX Acquisition Corp._10-K_2021-03-24.html",
+      "offset": 1511847719,
+      "sha256": "17b2f5e9db15ba27b25e24b045aef04485a1e5f7aa3365986ea077367022fce0",
+      "items": {
+        "1": {
+          "range": [
+            9463,
+            69495
+          ],
+          "status": "extracted",
+          "text_sha256": "19448266ea28140f80648073b9d1e1cc0d0a1dad979949ce84e34337353ba36a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            69495,
+            226522
+          ],
+          "status": "extracted",
+          "text_sha256": "32da26362d803de772cb697d56966296d8e5d895cace137b32f8ea2868512fa8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            226522,
+            226573
+          ],
+          "status": "not_applicable",
+          "text_sha256": "26ff0cf98ec5d30f89ab03cbc3458ca3f63c68b978cb4eb050c0a5609191d1ae",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            231540,
+            254435
+          ],
+          "status": "extracted",
+          "text_sha256": "f453418bdaca7b8ab147e76a5efab1bb1ffefbed3e05f0e664fb9fe0a5017597",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001831964_2021-12-31_NRAC_Noble Rock Acquisition Corp_10-K_2022-03-11.html",
+      "offset": 1649857186,
+      "sha256": "f18c1f602f22ae74dea862328532caff0e2a9ef07a6257f7ac1c65c1ac24bc38",
+      "items": {
+        "1": {
+          "range": [
+            9977,
+            35258
+          ],
+          "status": "extracted",
+          "text_sha256": "069a2c9430ecd0ab4dd0b174ee66359a1f497be3c7a3256287a9d02471cdb069",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            35258,
+            209757
+          ],
+          "status": "extracted",
+          "text_sha256": "92ebe2cfa143817b7b46375063c60010494497c9e1ada5483c15820e3ed4a474",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            209757,
+            209800
+          ],
+          "status": "none",
+          "text_sha256": "829d1b681ad91671de80aa0ddded7a592bd8fb2c5965d26ba6e8a4c4ff834bfe",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            217688,
+            249909
+          ],
+          "status": "extracted",
+          "text_sha256": "852dd85a25e27159f216dc52105b61c4711e4c114a2f5b683edf473ce42c624d",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0001814974_2022-12-31_BBXIA_BBX Capital, Inc._10-K_2023-03-15.html",
+      "offset": 1560027453,
+      "sha256": "b8fafd61a843c0a1e8c6959b8fac32c7cb911b490b5ce599f6d1d758bb734863",
+      "items": {
+        "1": {
+          "range": [
+            5650,
+            73760
+          ],
+          "status": "extracted",
+          "text_sha256": "007410ae61fad99f69a5e12e95a84cb33eed1946b758f70a7bd2f4b41cb2d670",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            73760,
+            141000
+          ],
+          "status": "extracted",
+          "text_sha256": "5fec959be60413e437a8fe2d666d5e3de0a9ccff65e50406a1e291cf275e0e02",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            141000,
+            141041
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": null,
+          "status": "absent",
+          "text_sha256": null,
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            153322,
+            289209
+          ],
+          "status": "extracted",
+          "text_sha256": "a3156ef0114db9d6808c7d70d51fc8f6db450e914dd879f754d2aa6dc3d7a855",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0000715446_2023-10-31_ANIX_Anixa Biosciences Inc_10-K_2024-01-16.html",
+      "offset": 188625187,
+      "sha256": "7545438835daf6e5e3f75656e0174db654c0b7348853f3e178f9e11508732f57",
+      "items": {
+        "1": {
+          "range": [
+            7163,
+            40409
+          ],
+          "status": "extracted",
+          "text_sha256": "82fed57b4216c82a976f9b6b00c6009b183b8ee12bfe343b473eaabdde939687",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            40409,
+            119780
+          ],
+          "status": "extracted",
+          "text_sha256": "7e357094b7fa9fd92ba913112d4950d435dcbff7e02c02a4e22a1c82788636f8",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            119780,
+            119822
+          ],
+          "status": "none",
+          "text_sha256": "f52062efc19a3048b4c8aee2e719be545cf85b531b5803e062ee56c828821526",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            119822,
+            120129
+          ],
+          "status": "extracted",
+          "text_sha256": "f95967467ebd60d9cb2041fd07b1a87c5a503954e1f022b949afbe0e450b8653",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            124856,
+            142702
+          ],
+          "status": "extracted",
+          "text_sha256": "0ba9c7c1ff1e32ccaf6cf54eb5bf674b6415c4c9228c9c4b0bce28f6a6d7c897",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001551271_2024-12-31_None_SLM Student Loan Trust 2012-5_10-K_2025-03-31.html",
+      "offset": 847837969,
+      "sha256": "6165b8e7d7264567a18deb87dbbb0b8209f9ce492616a81b1001f30385f4f2e7",
+      "items": {
+        "1": {
+          "range": [
+            4412,
+            4429
+          ],
+          "status": "omitted",
+          "text_sha256": "a25af894bdd8896ffa5cec95dee2346261cdd14ad3effabc1302f1d1a1a59636",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            4429,
+            4451
+          ],
+          "status": "omitted",
+          "text_sha256": "073ff5c623abbc00e44641e8d46d538d63096ef4cfccff86ec80bd980a98d24a",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            4519,
+            4570
+          ],
+          "status": "not_applicable",
+          "text_sha256": "cd2d5d7551e795aaadef0fe3b644de6e006c2a20d859b06998debcd533caed13",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            4451,
+            4474
+          ],
+          "status": "omitted",
+          "text_sha256": "b75c4f52e6b0903b49c601e089802f140985434dc1c7fe22899e88b3cebe0e46",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            24443,
+            24536
+          ],
+          "status": "omitted",
+          "text_sha256": "16fe2ba0f4e7301fe00e9f374ec0d7d546191778be44b89e8399aaff5087e6d1",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001567892_2025-12-31_MNK_Keenova Therapeutics plc_10-K_2026-04-15.html",
+      "offset": 822922291,
+      "sha256": "3fef60edc25744c0756e2f27e125e88436cd7f4ef36663c509396fb80b366781",
+      "items": {
+        "1": {
+          "range": [
+            16101,
+            156536
+          ],
+          "status": "extracted",
+          "text_sha256": "cd26ad175d1f140681a932c5c41022d0aaaff429b138f87f77448f8a071e222f",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            156536,
+            324981
+          ],
+          "status": "extracted",
+          "text_sha256": "41a4846135e43c4094de0872e827e0a0a2cb62a2a546f178a492104225310758",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            324981,
+            325033
+          ],
+          "status": "not_applicable",
+          "text_sha256": "ae898737cdf65d14b17f6db6ea5f2c8fa87372d3bc520cd8ec09a1291078fcdc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            325033,
+            332490
+          ],
+          "status": "extracted",
+          "text_sha256": "16dc68c159c39b7ed37c96ffa5b2c572c437b891cc68a8c6318b8a948d1144a3",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            335505,
+            423447
+          ],
+          "status": "extracted",
+          "text_sha256": "f271624fed302df2ba6163ca55da779f59ae6d64e707bee473078dc972726156",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0000070502_2026-05-31_NRUC_NATIONAL RURAL UTILITIES COOPERATIVE FINANCE CORP DC_10-K_2026-07-31.html",
+      "offset": 12761230,
+      "sha256": "804b9b5978df722d04c3cf52c08e92a0c329a6148526d2d87543e379bdc7636c",
+      "items": {
+        "1": {
+          "range": [
+            11664,
+            69274
+          ],
+          "status": "extracted",
+          "text_sha256": "7932c525f9a5e9d0e7a6a30a8b032a88404ce2e3c28e07d737acc28c7f7e6aac",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1A": {
+          "range": [
+            69274,
+            109549
+          ],
+          "status": "extracted",
+          "text_sha256": "b0035651d01458168530e849a72c83bc20a41e124da0d1050084dc12f4e057dc",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1B": {
+          "range": [
+            109549,
+            109611
+          ],
+          "status": "none",
+          "text_sha256": "5febb64b6dbf567f180f7b834d559e85b781d69042563882a76a6402aa12b6d4",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "1C": {
+          "range": [
+            109611,
+            117227
+          ],
+          "status": "extracted",
+          "text_sha256": "55a181e0a0292d0fb6259d358038ecdd0185da85325d222a4a44b46bca6f6909",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        },
+        "7": {
+          "range": [
+            118290,
+            308539
+          ],
+          "status": "extracted",
+          "text_sha256": "cfd69997065756f76dc66909715189d40996caec5b4aa1f27ac13eb601ca247b",
+          "groups": [
+            "historical_2019_plus"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000869531_2019-12-31_ADGO_Advantego Corp_10-K_2022-09-12.html",
+      "offset": 370395526,
+      "sha256": "26306523c87ee4de29bc1a3cc4ba745a997681f8c909cf357b8df71116db9858",
+      "items": {
+        "1A": {
+          "range": [
+            12020,
+            12059
+          ],
+          "status": "not_applicable",
+          "text_sha256": "28175074585180a1e2e5d7317c03e2024ce58ced1db442a8754daa1dc962d0d3",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000837010_2019-12-31_None_VOYA RETIREMENT INSURANCE & ANNUITY Co_10-K_2020-03-19.html",
+      "offset": 343840619,
+      "sha256": "c54cab004b23a4d13801b836b6d1e7083ad1f251cf8fd93fda1095d787255bbd",
+      "items": {
+        "7": {
+          "range": [
+            176958,
+            281252
+          ],
+          "status": "extracted",
+          "text_sha256": "f21f6c55823e6d034b193fc00c681f3585fec5454d0ef65f7780bb0bda178c87",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000821189_2019-12-31_EOG_EOG RESOURCES INC_10-K_2020-02-27.html",
+      "offset": 328209694,
+      "sha256": "7e659022140e3a3e4e6584ce74455cd82ac30b895bfa2b9a88da57df52aacac4",
+      "items": {
+        "1": {
+          "range": [
+            5144,
+            58822
+          ],
+          "status": "extracted",
+          "text_sha256": "ec1b9f9ee72a1158d37cfbf1227d84aa5cb77cfae5a4e275b47fbf0b6b324939",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000783280_2019-12-31_DRE_DUKE REALTY CORP_10-K_2020-02-25.html",
+      "offset": 289834613,
+      "sha256": "2516aa209ad5dc762b6af516f78cb2f0f43e962c82570610802f1d8876406261",
+      "items": {
+        "1B": {
+          "range": [
+            56561,
+            56717
+          ],
+          "status": "none",
+          "text_sha256": "e73500033a444dc6ebd94fc03f16894641d59fe5402b4cdd05c51248b83242d8",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000874766_2019-12-31_HGH_HARTFORD FINANCIAL SERVICES GROUP, INC._10-K_2020-02-21.html",
+      "offset": 375431420,
+      "sha256": "b05d7a2dce3183565a23a8c78ea32d694f2538ff64a68740aa817021b67d0589",
+      "items": {
+        "1A": {
+          "range": [
+            70010,
+            149294
+          ],
+          "status": "extracted",
+          "text_sha256": "e5051182f40772bbbab13c342a0d95cd526709e0555c50954b865178320093c7",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000739421_2019-12-31_CZFS_CITIZENS FINANCIAL SERVICES INC_10-K_2020-03-12.html",
+      "offset": 261112820,
+      "sha256": "0b7d63765964889dfc73ab821be2881c41f6b7ae21aa5936301c137d8d391a91",
+      "items": {
+        "7": {
+          "range": [
+            86195,
+            198652
+          ],
+          "status": "extracted",
+          "text_sha256": "ec9e0408a3f44a3ab2222493f09767c57e252856a4e4eb61cea918b042750596",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000886982_2019-12-31_GS_GOLDMAN SACHS GROUP INC_10-K_2020-02-21.html",
+      "offset": 398590657,
+      "sha256": "553ea5d82c758cde606e7c8fc1fcf53817c2cbfbe6e946948e526921d8661206",
+      "items": {
+        "1": {
+          "range": [
+            8703,
+            121240
+          ],
+          "status": "extracted",
+          "text_sha256": "980d76a31d91259c8237180377e55b6b0b7c35581164ce6f32eb78bef2517b58",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000876523_2019-09-30_EZPW_EZCORP INC_10-K_2019-12-05.html",
+      "offset": 380082150,
+      "sha256": "5eabd4973b61a657425f70c82f6afc3411f1dcd8b161b49b3eb056b515f54584",
+      "items": {
+        "1B": {
+          "range": [
+            77404,
+            77446
+          ],
+          "status": "none",
+          "text_sha256": "4892a8bcff70dd702b894e2fabb3f0d492c004fe6c51e89431acc4482226001d",
+          "groups": [
+            "first_fresh_8"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0001474098_2024-12-31_PEB_Pebblebrook Hotel Trust_10-K_2025-02-26.html",
+      "offset": 760358352,
+      "sha256": "e2a9472b62a4ddcf248ee10a094519427e4f82899c81913240455dc74335d722",
+      "items": {
+        "1C": {
+          "range": [
+            145818,
+            150369
+          ],
+          "status": "extracted",
+          "text_sha256": "e7e36856c07da2f95b5f36c6e12fc51100a517c0a1eb4baa74d045b4346b676e",
+          "groups": [
+            "first_later_1c_3"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001730300_2025-12-31_None_PSNH FUNDING LLC 3_10-K_2026-03-30.html",
+      "offset": 1017211354,
+      "sha256": "92e476150295879a18e5f71237666c7313f035181e34bf3005e3972f49634cb9",
+      "items": {
+        "1C": {
+          "range": [
+            4201,
+            4223
+          ],
+          "status": "omitted",
+          "text_sha256": "b75c4f52e6b0903b49c601e089802f140985434dc1c7fe22899e88b3cebe0e46",
+          "groups": [
+            "first_later_1c_3"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0002029406_2026-03-31_None_Nissan Auto Lease Trust 2024-B_10-K_2026-06-26.html",
+      "offset": 144855726,
+      "sha256": "1115a652b963c7f2125ba7c5fbeb82d0b5a5e24bce506f609676b40d486f201a",
+      "items": {
+        "1C": {
+          "range": [
+            4545,
+            4568
+          ],
+          "status": "omitted",
+          "text_sha256": "178624e49e1aca036db5cdb4aee4e0b0744764df8a0275fe9038007ae91d9080",
+          "groups": [
+            "first_later_1c_3"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000899045_2019-12-31_None_LAMAR MEDIA CORPDE_10-K_2020-02-20.html",
+      "offset": 421351304,
+      "sha256": "c6a78786ef1e2846185bdd80b9337e884b5e07979cc2d57329db69995273dbe7",
+      "items": {
+        "1": {
+          "range": [
+            11934,
+            48941
+          ],
+          "status": "extracted",
+          "text_sha256": "8b4adb90b0bed001c55a9db0276c3bc6404c0c3c26841b39251baf07dc89188f",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000910612_2019-12-31_CBL_CBL & ASSOCIATES PROPERTIES INC_10-K_2020-03-09.html",
+      "offset": 435324820,
+      "sha256": "7a6e1d314080706bc321292b7c5efd372fde46b07af5c0f6af4d14cf2f28c41b",
+      "items": {
+        "1B": {
+          "range": [
+            143360,
+            143401
+          ],
+          "status": "none",
+          "text_sha256": "a14cca03a4738ee45c84522f46e82258b7c041db5584fcb72160f43b4a62938f",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000898171_2019-12-31_UWHR_UWHARRIE CAPITAL CORP_10-K_2020-03-04.html",
+      "offset": 420086335,
+      "sha256": "a5661e050b8649dff3dec7cff17308d6a797980b3b1b1a74a30b467fcb606ca2",
+      "items": {
+        "1A": {
+          "range": [
+            67392,
+            67466
+          ],
+          "status": "not_applicable",
+          "text_sha256": "3c47cc2d04f261a5052ccc2c3d05399e2884259f7f09e7684ae4be92a8e5f587",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000908259_2019-12-31_MATN_MATEON THERAPEUTICS INC_10-K_2020-05-14.html",
+      "offset": 431623978,
+      "sha256": "b609febc0db8d4dfb2db2bf0e52bbece555c5bd02dc990a0e328e11eb4cdb895",
+      "items": {
+        "1": {
+          "range": [
+            11893,
+            106503
+          ],
+          "status": "extracted",
+          "text_sha256": "a9d7c417b8b56527abb340da03f078819b73f5fb67f39b97a7c09cdddd636597",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000899689_2019-12-31_VNO_VORNADO REALTY TRUST_10-K_2020-02-18.html",
+      "offset": 423301491,
+      "sha256": "d8a33e2bb76a35f2a450fea4fc6ad4b1dec0dee521562352fb7c002abe350b11",
+      "items": {
+        "7": {
+          "range": [
+            128690,
+            253276
+          ],
+          "status": "extracted",
+          "text_sha256": "29bd091ac403ba4234f4035d5532c67d0d7109f90e30d5a86624caf05f02c90c",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000914712_2019-07-31_STCN_Steel Connect, Inc._10-K_2019-10-15.html",
+      "offset": 444626203,
+      "sha256": "2d25e198ab55e5265f03d1169915f6a6aa2a900a553ce7a263bd5870ce730617",
+      "items": {
+        "1B": {
+          "range": [
+            83281,
+            83323
+          ],
+          "status": "none",
+          "text_sha256": "f962c7503dd6291cf3b0fe920c01d81a4b9c7bbb57456b78657986f50ded57a6",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000912595_2019-12-31_MAA_MID AMERICA APARTMENT COMMUNITIES INC._10-K_2020-02-20.html",
+      "offset": 439425905,
+      "sha256": "162e1b407d3d3674dbeed8816163d3cd43fd64671e8997052c504a081243f0ec",
+      "items": {
+        "1B": {
+          "range": [
+            112502,
+            112547
+          ],
+          "status": "none",
+          "text_sha256": "7ce50ae15a57e7a72abce8d293cb1b706835ce30921a80c1b9e8ad2af05f0997",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2019_6685份.zip",
+      "member": "0000910606_2019-12-31_REG_REGENCY CENTERS CORP_10-K_2020-02-18.html",
+      "offset": 434765494,
+      "sha256": "f90d2623f7f12697c0d13308679e9367a6273ace142b26562b8a84f9d4f3861b",
+      "items": {
+        "1B": {
+          "range": [
+            97045,
+            97086
+          ],
+          "status": "none",
+          "text_sha256": "c6aa94b987c8d98ff57a08e1f64f4d83ef8904ea33a1c3295e22290feef7c2c3",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0000004962_2024-12-31_AXP_AMERICAN EXPRESS CO_10-K_2025-02-07.html",
+      "offset": 5761885,
+      "sha256": "e0657fec7166213db6d9ca2fff916cbc6eb454d3418c837f3891c30f5d791fc3",
+      "items": {
+        "1C": {
+          "range": [
+            203444,
+            211727
+          ],
+          "status": "extracted",
+          "text_sha256": "b4eec99435ae724a32b4fc3a266922143e13597a43fb9138c801a4e5f4f2599b",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001993328_2025-12-31_None_Bridgecrest Lending Auto Securitization Trust 2023-1_10-K_2026-03-26.html",
+      "offset": 1354357908,
+      "sha256": "a09d6b6f0f866f5f7f296852d46e974308355cefed6e4042c8192157f9d3f81e",
+      "items": {
+        "1C": {
+          "range": [
+            4780,
+            4803
+          ],
+          "status": "omitted",
+          "text_sha256": "178624e49e1aca036db5cdb4aee4e0b0744764df8a0275fe9038007ae91d9080",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001962487_2026-03-31_None_Honda Auto Receivables 2023-1 Owner Trust_10-K_2026-06-22.html",
+      "offset": 141219377,
+      "sha256": "d915ab367241ccdc5eedc7ca1597d7f572993674a91de3257db2fa3e435fd974",
+      "items": {
+        "1C": {
+          "range": [
+            3994,
+            4017
+          ],
+          "status": "omitted",
+          "text_sha256": "5d89d78191c0cde2d585da20a5b681942770ca208c5587c8fdb3ada979dcb50d",
+          "groups": [
+            "new_blind_11"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2020_6904份.zip",
+      "member": "0001084765_2020-05-30_RGP_RESOURCES CONNECTION INC_10-K_2020-07-27.html",
+      "offset": 668726587,
+      "sha256": "53f468cd7f6ebf19392faf787004907c673b0bb1ae5f0cf913f7a3db70164602",
+      "items": {
+        "1": {
+          "range": [
+            7764,
+            34674
+          ],
+          "status": "extracted",
+          "text_sha256": "1b8dcee84fb5534466fdd71a957ae2a4551933f570cac0ded1268d12db8cb609",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2021_7633份.zip",
+      "member": "0001754784_2021-12-31_None_Ford Credit Auto Owner Trust 2018-B_10-K_2022-03-23.html",
+      "offset": 1478603799,
+      "sha256": "72d0a092370e786da98284a59649b01b01ab14d156d685fe8f8968a98d5ce096",
+      "items": {
+        "1A": {
+          "ranges": [
+            [
+              4018,
+              4026
+            ],
+            [
+              4052,
+              4064
+            ]
+          ],
+          "status": "omitted",
+          "text_sha256": "073ff5c623abbc00e44641e8d46d538d63096ef4cfccff86ec80bd980a98d24a",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2022_7368份.zip",
+      "member": "0000894315_2022-12-31_SITC_SITE Centers Corp._10-K_2023-02-23.html",
+      "offset": 445787887,
+      "sha256": "6262ba58b76301a51ee2b01e8b9b75047919eb30cae16e7a2c37340dec57c77a",
+      "items": {
+        "1B": {
+          "range": [
+            101285,
+            101326
+          ],
+          "status": "none",
+          "text_sha256": "1dd78cf06801ab8708ea1d24b3bd69d83a67a560dbcf273f5aa37e29e2d5a3c6",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2023_6833份.zip",
+      "member": "0001730300_2023-12-31_None_PSNH FUNDING LLC 3_10-K_2024-03-28.html",
+      "offset": 1115179257,
+      "sha256": "2252b785a5f264f46676c0170dcb37e0bad4c4876de85d64962964739e74f493",
+      "items": {
+        "7": {
+          "range": [
+            4594,
+            4688
+          ],
+          "status": "omitted",
+          "text_sha256": "7a885a390930b63bdaf1f9c54dc82ce1b383605ad3c395ebb72072bc60693ffb",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2024_6578份.zip",
+      "member": "0002010414_2024-12-31_None_Volkswagen Auto Lease Trust 2024-A_10-K_2025-03-28.html",
+      "offset": 1409720170,
+      "sha256": "3fc99041c90c6ee899dde4715b6d7a3a6c207d8fae76ca755b8fe0d4b1921408",
+      "items": {
+        "1C": {
+          "range": [
+            4757,
+            4780
+          ],
+          "status": "omitted",
+          "text_sha256": "16b9fd1fa57b88eaef5c1d149e60ec172dd6fe29ec9c31fcfc55d81ad514d19d",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2025_6518份.zip",
+      "member": "0001889539_2025-12-31_CRBD_Corebridge Financial, Inc._10-K_2026-02-11.html",
+      "offset": 1258205570,
+      "sha256": "cef366c3c7aadcbe7bef41b296b530553f06652536cc4fa0080c856c6a3516e8",
+      "items": {
+        "1C": {
+          "range": [
+            329056,
+            338202
+          ],
+          "status": "extracted",
+          "text_sha256": "86f347441150548c9b04f3f07e7e7fdfcde7e31d94d0a0f50c4433cf6b5943ea",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    },
+    {
+      "archive": "2026_807份.zip",
+      "member": "0001688568_2026-03-31_DXC_DXC Technology Co_10-K_2026-05-08.html",
+      "offset": 114959597,
+      "sha256": "986b314cf30f84e10692ea20f9bc5b23740dd1458622243f9610776d9bdef33c",
+      "items": {
+        "1C": {
+          "range": [
+            149466,
+            155693
+          ],
+          "status": "extracted",
+          "text_sha256": "b5c0f9ecefa4aa975dfa66136eada22281dca958604ff456ec925eac3f968544",
+          "groups": [
+            "second_blind_7"
+          ]
+        }
+      }
+    }
+  ]
+}

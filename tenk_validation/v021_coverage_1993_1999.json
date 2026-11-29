@@ -1,0 +1,224 @@
+{
+  "1993": {
+    "files": 1,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 1
+      },
+      "1A": {
+        "absent": 1
+      },
+      "1B": {
+        "absent": 1
+      },
+      "1C": {
+        "absent": 1
+      },
+      "7": {
+        "extracted": 1
+      }
+    },
+    "review_reasons": {
+      "1": {},
+      "1A": {},
+      "1B": {},
+      "1C": {},
+      "7": {}
+    }
+  },
+  "1994": {
+    "files": 2,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 2
+      },
+      "1A": {
+        "absent": 2
+      },
+      "1B": {
+        "absent": 2
+      },
+      "1C": {
+        "absent": 2
+      },
+      "7": {
+        "extracted": 2
+      }
+    },
+    "review_reasons": {
+      "1": {},
+      "1A": {},
+      "1B": {},
+      "1C": {},
+      "7": {}
+    }
+  },
+  "1995": {
+    "files": 2,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 1,
+        "none": 1
+      },
+      "1A": {
+        "absent": 2
+      },
+      "1B": {
+        "absent": 2
+      },
+      "1C": {
+        "absent": 2
+      },
+      "7": {
+        "extracted": 2
+      }
+    },
+    "review_reasons": {
+      "1": {},
+      "1A": {},
+      "1B": {},
+      "1C": {},
+      "7": {}
+    }
+  },
+  "1996": {
+    "files": 4,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 4
+      },
+      "1A": {
+        "absent": 4
+      },
+      "1B": {
+        "absent": 4
+      },
+      "1C": {
+        "absent": 4
+      },
+      "7": {
+        "extracted": 2,
+        "not_applicable": 2
+      }
+    },
+    "review_reasons": {
+      "1": {},
+      "1A": {},
+      "1B": {},
+      "1C": {},
+      "7": {}
+    }
+  },
+  "1997": {
+    "files": 5,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 5
+      },
+      "1A": {
+        "absent": 5
+      },
+      "1B": {
+        "absent": 5
+      },
+      "1C": {
+        "absent": 5
+      },
+      "7": {
+        "extracted": 5
+      }
+    },
+    "review_reasons": {
+      "1": {},
+      "1A": {},
+      "1B": {},
+      "1C": {},
+      "7": {}
+    }
+  },
+  "1998": {
+    "files": 16,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 10,
+        "omitted": 6
+      },
+      "1A": {
+        "absent": 15,
+        "extracted": 1
+      },
+      "1B": {
+        "absent": 16
+      },
+      "1C": {
+        "absent": 16
+      },
+      "7": {
+        "extracted": 10,
+        "omitted": 6
+      }
+    },
+    "review_reasons": {
+      "1": {},
+      "1A": {},
+      "1B": {},
+      "1C": {},
+      "7": {}
+    }
+  },
+  "1999": {
+    "files": 195,
+    "files_with_error": 0,
+    "section_statuses": {
+      "1": {
+        "extracted": 128,
+        "review": 39,
+        "not_applicable": 2,
+        "omitted": 26
+      },
+      "1A": {
+        "absent": 137,
+        "review": 56,
+        "extracted": 2
+      },
+      "1B": {
+        "absent": 140,
+        "review": 55
+      },
+      "1C": {
+        "absent": 140,
+        "review": 55
+      },
+      "7": {
+        "extracted": 124,
+        "review": 39,
+        "incorporated_by_reference": 5,
+        "not_applicable": 2,
+        "omitted": 25
+      }
+    },
+    "review_reasons": {
+      "1": {
+        "unverified_boundaries": 39
+      },
+      "1A": {
+        "unverified_boundaries": 56
+      },
+      "1B": {
+        "unverified_boundaries": 55
+      },
+      "1C": {
+        "unverified_boundaries": 55
+      },
+      "7": {
+        "unverified_boundaries": 39
+      }
+    }
+  }
+}
